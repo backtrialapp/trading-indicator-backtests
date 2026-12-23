@@ -1,0 +1,125 @@
+
+Bitcoin and Ether
+  gaps, 5 minutes: 124,176; price came back in the next candle 45.0%, within 10 78.2%, within 100 93.1%, and filled it 86.0%
+    1:1  103,653 trades 48.5% won (20.5% after fees), average +0.001%; without a signal 404,154 trades 47.9% won; difference +0.6 points (give or take 0.5)
+    1:2  103,650 trades 35.5% won (24.1% after fees), average +0.013%; without a signal 404,126 trades 35.4% won; difference +0.1 points (give or take 0.4)
+    1:3  103,645 trades 28.2% won (22.0% after fees), average +0.019%; without a signal 404,112 trades 28.2% won; difference -0.1 points (give or take 0.4)
+  gaps, 15 minutes: 27,168; price came back in the next candle 45.7%, within 10 78.9%, within 100 92.9%, and filled it 85.3%
+    1:1   24,540 trades 51.2% won (38.3% after fees), average +0.015%; without a signal 95,742 trades 49.6% won; difference +1.6 points (give or take 0.7)
+    1:2   24,538 trades 36.3% won (32.9% after fees), average +0.037%; without a signal 95,729 trades 34.8% won; difference +1.5 points (give or take 0.8)
+    1:3   24,535 trades 28.0% won (26.5% after fees), average +0.048%; without a signal 95,722 trades 27.1% won; difference +0.9 points (give or take 0.8)
+  gaps, 60 minutes: 4,492; price came back in the next candle 40.6%, within 10 76.0%, within 100 92.1%, and filled it 83.8%
+    1:1    4,112 trades 52.3% won (51.2% after fees), average +0.045%; without a signal 16,075 trades 49.0% won; difference +3.3 points (give or take 2.0)
+    1:2    4,111 trades 35.9% won (35.7% after fees), average +0.082%; without a signal 16,068 trades 33.6% won; difference +2.2 points (give or take 2.0)
+    1:3    4,109 trades 26.9% won (26.8% after fees), average +0.071%; without a signal 16,045 trades 26.0% won; difference +0.9 points (give or take 2.0)
+  blocks, 5 minutes: 19,639; price came back in the next candle 12.2%, within 10 48.9%, within 100 81.8%
+    1:1   11,417 trades 46.0% won (11.4% after fees), average -0.005%; without a signal 44,571 trades 45.8% won; difference +0.2 points (give or take 1.2)
+    1:2   11,416 trades 34.8% won (17.3% after fees), average +0.006%; without a signal 44,570 trades 35.3% won; difference -0.5 points (give or take 1.1)
+    1:3   11,415 trades 28.2% won (17.3% after fees), average +0.012%; without a signal 44,570 trades 28.7% won; difference -0.4 points (give or take 1.0)
+  blocks, 15 minutes: 6,690; price came back in the next candle 16.4%, within 10 53.2%, within 100 82.9%
+    1:1    4,824 trades 47.9% won (23.9% after fees), average -0.004%; without a signal 18,814 trades 48.1% won; difference -0.2 points (give or take 1.6)
+    1:2    4,824 trades 34.6% won (25.6% after fees), average +0.006%; without a signal 18,812 trades 34.8% won; difference -0.2 points (give or take 1.6)
+    1:3    4,824 trades 26.9% won (21.9% after fees), average +0.010%; without a signal 18,810 trades 27.8% won; difference -1.0 points (give or take 1.5)
+  blocks, 60 minutes: 1,638; price came back in the next candle 18.6%, within 10 52.5%, within 100 84.1%
+    1:1    1,312 trades 51.0% won (43.2% after fees), average +0.021%; without a signal 5,120 trades 50.1% won; difference +0.9 points (give or take 2.8)
+    1:2    1,312 trades 35.2% won (33.4% after fees), average +0.051%; without a signal 5,118 trades 34.7% won; difference +0.5 points (give or take 2.5)
+    1:3    1,312 trades 27.4% won (26.4% after fees), average +0.072%; without a signal 5,115 trades 27.3% won; difference +0.1 points (give or take 2.5)
+  gaps made and traded in the three silver bullet hours, 1:1    7,419 trades 48.5% won (24.0% after fees), average +0.005%; without a signal 28,974 trades 48.1% won; difference +0.4 points (give or take 1.5)
+  gaps made and traded in the three silver bullet hours, 1:2    7,419 trades 35.0% won (25.3% after fees), average +0.014%; without a signal 28,972 trades 35.6% won; difference -0.6 points (give or take 1.3)
+  gaps made and traded in the three silver bullet hours, 1:3    7,418 trades 27.9% won (22.4% after fees), average +0.024%; without a signal 28,969 trades 28.4% won; difference -0.5 points (give or take 1.2)
+  gaps made and traded in the other 21 hours, 1:1   54,623 trades 47.8% won (20.0% after fees), average -0.003%; without a signal 212,985 trades 47.9% won; difference -0.2 points (give or take 0.6)
+  gaps made and traded in the other 21 hours, 1:2   54,621 trades 34.9% won (23.8% after fees), average +0.008%; without a signal 212,966 trades 35.2% won; difference -0.4 points (give or take 0.6)
+  gaps made and traded in the other 21 hours, 1:3   54,618 trades 27.7% won (21.8% after fees), average +0.017%; without a signal 212,960 trades 28.1% won; difference -0.4 points (give or take 0.6)
+  1:2 by hour in New York: 0: 33% of 2,747, 1: 36% of 2,705, 2: 35% of 2,749, 3: 35% of 2,681, 4: 35% of 2,653, 5: 33% of 2,667, 6: 35% of 2,531, 7: 34% of 2,620, 8: 35% of 2,615, 9: 37% of 2,603, 10: 36% of 2,392, 11: 35% of 2,229, 12: 35% of 2,363, 13: 35% of 2,418, 14: 35% of 2,346, 15: 33% of 2,470, 16: 34% of 2,576, 17: 35% of 2,663, 18: 35% of 2,582, 19: 34% of 2,657, 20: 35% of 2,717, 21: 37% of 2,722, 22: 37% of 2,646, 23: 34% of 2,688
+
+BTC
+  gaps, 5 minutes: 53,717; price came back in the next candle 45.9%, within 10 79.5%, within 100 93.6%, and filled it 86.8%
+    1:1   45,614 trades 49.2% won (17.7% after fees), average +0.003%; without a signal 177,560 trades 47.6% won; difference +1.6 points (give or take 0.6)
+    1:2   45,612 trades 35.3% won (22.4% after fees), average +0.008%; without a signal 177,550 trades 34.3% won; difference +1.0 points (give or take 0.6)
+    1:3   45,610 trades 27.4% won (20.4% after fees), average +0.009%; without a signal 177,541 trades 26.9% won; difference +0.5 points (give or take 0.6)
+  gaps, 15 minutes: 11,409; price came back in the next candle 46.0%, within 10 79.5%, within 100 93.0%, and filled it 85.3%
+    1:1   10,365 trades 51.8% won (36.3% after fees), average +0.017%; without a signal 40,389 trades 49.3% won; difference +2.4 points (give or take 1.1)
+    1:2   10,365 trades 35.8% won (31.7% after fees), average +0.030%; without a signal 40,382 trades 33.9% won; difference +1.9 points (give or take 1.1)
+    1:3   10,363 trades 27.3% won (25.6% after fees), average +0.031%; without a signal 40,380 trades 26.2% won; difference +1.2 points (give or take 1.1)
+  gaps, 60 minutes: 2,001; price came back in the next candle 39.2%, within 10 74.8%, within 100 92.2%, and filled it 83.8%
+    1:1    1,834 trades 53.1% won (51.7% after fees), average +0.063%; without a signal 7,167 trades 49.3% won; difference +3.8 points (give or take 2.7)
+    1:2    1,834 trades 37.0% won (36.8% after fees), average +0.124%; without a signal 7,166 trades 33.6% won; difference +3.4 points (give or take 2.5)
+    1:3    1,832 trades 26.7% won (26.6% after fees), average +0.073%; without a signal 7,157 trades 25.8% won; difference +0.9 points (give or take 2.5)
+  blocks, 5 minutes: 10,109; price came back in the next candle 15.1%, within 10 52.6%, within 100 83.6%
+    1:1    6,376 trades 46.9% won (10.3% after fees), average -0.002%; without a signal 24,890 trades 45.5% won; difference +1.4 points (give or take 1.5)
+    1:2    6,375 trades 34.6% won (16.3% after fees), average +0.004%; without a signal 24,890 trades 34.3% won; difference +0.3 points (give or take 1.4)
+    1:3    6,374 trades 27.6% won (16.4% after fees), average +0.007%; without a signal 24,890 trades 27.3% won; difference +0.3 points (give or take 1.3)
+  blocks, 15 minutes: 3,301; price came back in the next candle 19.4%, within 10 56.1%, within 100 83.8%
+    1:1    2,499 trades 47.9% won (22.0% after fees), average -0.005%; without a signal 9,747 trades 48.4% won; difference -0.5 points (give or take 2.1)
+    1:2    2,499 trades 33.8% won (24.6% after fees), average -0.002%; without a signal 9,747 trades 34.5% won; difference -0.7 points (give or take 2.1)
+    1:3    2,499 trades 25.4% won (20.3% after fees), average -0.010%; without a signal 9,745 trades 27.3% won; difference -2.0 points (give or take 2.0)
+  blocks, 60 minutes: 830; price came back in the next candle 20.3%, within 10 54.0%, within 100 85.2%
+    1:1      680 trades 50.9% won (42.5% after fees), average +0.019%; without a signal 2,653 trades 50.4% won; difference +0.4 points (give or take 4.2)
+    1:2      680 trades 34.1% won (32.5% after fees), average +0.030%; without a signal 2,652 trades 33.7% won; difference +0.4 points (give or take 3.9)
+    1:3      680 trades 26.9% won (26.0% after fees), average +0.072%; without a signal 2,651 trades 26.1% won; difference +0.8 points (give or take 3.6)
+  gaps made and traded in the three silver bullet hours, 1:1    3,329 trades 48.6% won (20.9% after fees), average +0.001%; without a signal 12,982 trades 48.2% won; difference +0.4 points (give or take 2.0)
+  gaps made and traded in the three silver bullet hours, 1:2    3,329 trades 33.9% won (23.3% after fees), average +0.001%; without a signal 12,982 trades 35.0% won; difference -1.1 points (give or take 1.8)
+  gaps made and traded in the three silver bullet hours, 1:3    3,328 trades 26.1% won (20.0% after fees), average -0.001%; without a signal 12,979 trades 27.3% won; difference -1.1 points (give or take 1.7)
+  gaps made and traded in the other 21 hours, 1:1   24,285 trades 48.4% won (17.0% after fees), average +0.000%; without a signal 94,496 trades 47.6% won; difference +0.8 points (give or take 0.8)
+  gaps made and traded in the other 21 hours, 1:2   24,284 trades 34.7% won (22.2% after fees), average +0.006%; without a signal 94,488 trades 34.1% won; difference +0.6 points (give or take 0.8)
+  gaps made and traded in the other 21 hours, 1:3   24,283 trades 27.0% won (20.3% after fees), average +0.008%; without a signal 94,485 trades 26.7% won; difference +0.3 points (give or take 0.8)
+  1:2 by hour in New York: 0: 34% of 1,244, 1: 37% of 1,199, 2: 34% of 1,237, 3: 34% of 1,191, 4: 36% of 1,181, 5: 35% of 1,170, 6: 34% of 1,126, 7: 34% of 1,150, 8: 35% of 1,170, 9: 36% of 1,142, 10: 35% of 1,091, 11: 35% of 975, 12: 36% of 1,070, 13: 33% of 1,077, 14: 33% of 1,047, 15: 32% of 1,100, 16: 32% of 1,150, 17: 34% of 1,188, 18: 35% of 1,128, 19: 34% of 1,188, 20: 36% of 1,207, 21: 37% of 1,221, 22: 37% of 1,192, 23: 34% of 1,169
+
+ETH
+  gaps, 5 minutes: 70,459; price came back in the next candle 44.2%, within 10 77.2%, within 100 92.7%, and filled it 85.4%
+    1:1   58,039 trades 47.9% won (22.7% after fees), average +0.000%; without a signal 226,594 trades 48.1% won; difference -0.2 points (give or take 0.5)
+    1:2   58,038 trades 35.7% won (25.5% after fees), average +0.017%; without a signal 226,576 trades 36.2% won; difference -0.6 points (give or take 0.4)
+    1:3   58,035 trades 28.8% won (23.2% after fees), average +0.028%; without a signal 226,571 trades 29.3% won; difference -0.5 points (give or take 0.4)
+  gaps, 15 minutes: 15,759; price came back in the next candle 45.5%, within 10 78.5%, within 100 92.8%, and filled it 85.4%
+    1:1   14,175 trades 50.8% won (39.8% after fees), average +0.013%; without a signal 55,353 trades 49.8% won; difference +1.0 points (give or take 0.8)
+    1:2   14,173 trades 36.6% won (33.7% after fees), average +0.042%; without a signal 55,347 trades 35.4% won; difference +1.2 points (give or take 0.9)
+    1:3   14,172 trades 28.5% won (27.1% after fees), average +0.060%; without a signal 55,342 trades 27.8% won; difference +0.7 points (give or take 1.0)
+  gaps, 60 minutes: 2,491; price came back in the next candle 41.7%, within 10 76.9%, within 100 92.1%, and filled it 83.8%
+    1:1    2,278 trades 51.6% won (50.7% after fees), average +0.030%; without a signal 8,908 trades 48.7% won; difference +2.9 points (give or take 2.2)
+    1:2    2,277 trades 35.0% won (34.8% after fees), average +0.049%; without a signal 8,902 trades 33.7% won; difference +1.3 points (give or take 2.2)
+    1:3    2,277 trades 27.1% won (27.0% after fees), average +0.069%; without a signal 8,888 trades 26.2% won; difference +0.9 points (give or take 2.3)
+  blocks, 5 minutes: 9,530; price came back in the next candle 9.1%, within 10 45.0%, within 100 79.9%
+    1:1    5,041 trades 44.9% won (12.9% after fees), average -0.008%; without a signal 19,681 trades 46.1% won; difference -1.2 points (give or take 1.6)
+    1:2    5,041 trades 35.1% won (18.6% after fees), average +0.009%; without a signal 19,680 trades 36.5% won; difference -1.4 points (give or take 1.6)
+    1:3    5,041 trades 29.0% won (18.5% after fees), average +0.018%; without a signal 19,680 trades 30.3% won; difference -1.3 points (give or take 1.3)
+  blocks, 15 minutes: 3,389; price came back in the next candle 13.6%, within 10 50.4%, within 100 82.1%
+    1:1    2,325 trades 47.9% won (26.0% after fees), average -0.003%; without a signal 9,067 trades 47.8% won; difference +0.1 points (give or take 2.0)
+    1:2    2,325 trades 35.4% won (26.7% after fees), average +0.015%; without a signal 9,065 trades 35.1% won; difference +0.3 points (give or take 2.1)
+    1:3    2,325 trades 28.5% won (23.7% after fees), average +0.031%; without a signal 9,065 trades 28.4% won; difference +0.1 points (give or take 1.8)
+  blocks, 60 minutes: 808; price came back in the next candle 16.8%, within 10 50.9%, within 100 82.9%
+    1:1      632 trades 51.1% won (44.0% after fees), average +0.022%; without a signal 2,467 trades 49.8% won; difference +1.3 points (give or take 4.1)
+    1:2      632 trades 36.4% won (34.3% after fees), average +0.074%; without a signal 2,466 trades 35.8% won; difference +0.6 points (give or take 3.7)
+    1:3      632 trades 27.8% won (26.9% after fees), average +0.071%; without a signal 2,464 trades 28.6% won; difference -0.8 points (give or take 3.5)
+  gaps made and traded in the three silver bullet hours, 1:1    4,090 trades 48.4% won (26.5% after fees), average +0.009%; without a signal 15,992 trades 48.0% won; difference +0.3 points (give or take 1.6)
+  gaps made and traded in the three silver bullet hours, 1:2    4,090 trades 36.0% won (26.9% after fees), average +0.024%; without a signal 15,990 trades 36.1% won; difference -0.1 points (give or take 1.5)
+  gaps made and traded in the three silver bullet hours, 1:3    4,090 trades 29.3% won (24.3% after fees), average +0.045%; without a signal 15,990 trades 29.3% won; difference -0.0 points (give or take 1.6)
+  gaps made and traded in the other 21 hours, 1:1   30,338 trades 47.2% won (22.4% after fees), average -0.005%; without a signal 118,489 trades 48.2% won; difference -0.9 points (give or take 0.7)
+  gaps made and traded in the other 21 hours, 1:2   30,337 trades 35.0% won (25.1% after fees), average +0.010%; without a signal 118,478 trades 36.1% won; difference -1.1 points (give or take 0.6)
+  gaps made and traded in the other 21 hours, 1:3   30,335 trades 28.2% won (22.9% after fees), average +0.023%; without a signal 118,475 trades 29.1% won; difference -0.9 points (give or take 0.6)
+  1:2 by hour in New York: 0: 33% of 1,503, 1: 36% of 1,506, 2: 35% of 1,512, 3: 35% of 1,490, 4: 35% of 1,472, 5: 31% of 1,497, 6: 37% of 1,405, 7: 34% of 1,470, 8: 36% of 1,445, 9: 37% of 1,461, 10: 36% of 1,301, 11: 35% of 1,254, 12: 35% of 1,293, 13: 37% of 1,341, 14: 36% of 1,299, 15: 33% of 1,370, 16: 35% of 1,426, 17: 35% of 1,475, 18: 36% of 1,454, 19: 34% of 1,469, 20: 35% of 1,510, 21: 37% of 1,501, 22: 36% of 1,454, 23: 35% of 1,519
+
+Pure chance
+  gaps, 5 minutes: 195,409; price came back in the next candle 41.8%, within 10 76.6%, within 100 92.3%, and filled it 85.3%
+    1:1  178,037 trades 49.3% won (41.8% after fees), average -0.001%; without a signal 694,898 trades 49.3% won; difference -0.0 points (give or take 0.3)
+    1:2  178,028 trades 33.5% won (32.3% after fees), average +0.003%; without a signal 694,869 trades 33.6% won; difference -0.1 points (give or take 0.2)
+    1:3  178,025 trades 25.3% won (24.8% after fees), average +0.004%; without a signal 694,849 trades 25.5% won; difference -0.2 points (give or take 0.2)
+  gaps, 15 minutes: 58,155; price came back in the next candle 41.7%, within 10 76.4%, within 100 92.1%, and filled it 84.9%
+    1:1   53,528 trades 49.8% won (49.3% after fees), average -0.001%; without a signal 208,980 trades 50.0% won; difference -0.2 points (give or take 0.4)
+    1:2   53,524 trades 33.4% won (33.4% after fees), average +0.002%; without a signal 208,960 trades 33.7% won; difference -0.3 points (give or take 0.4)
+    1:3   53,521 trades 25.1% won (25.1% after fees), average +0.006%; without a signal 208,952 trades 25.4% won; difference -0.2 points (give or take 0.5)
+  gaps, 60 minutes: 13,352; price came back in the next candle 41.8%, within 10 76.5%, within 100 92.3%, and filled it 85.3%
+    1:1   12,309 trades 50.3% won (50.3% after fees), average +0.011%; without a signal 48,013 trades 49.5% won; difference +0.8 points (give or take 1.0)
+    1:2   12,305 trades 33.7% won (33.7% after fees), average +0.013%; without a signal 48,002 trades 33.4% won; difference +0.3 points (give or take 0.9)
+    1:3   12,303 trades 25.4% won (25.4% after fees), average +0.022%; without a signal 47,990 trades 25.0% won; difference +0.4 points (give or take 0.9)
+  blocks, 5 minutes: 60,469; price came back in the next candle 20.0%, within 10 56.7%, within 100 84.5%
+    1:1   47,825 trades 46.7% won (24.8% after fees), average -0.004%; without a signal 186,578 trades 47.0% won; difference -0.4 points (give or take 0.5)
+    1:2   47,825 trades 32.8% won (28.2% after fees), average +0.002%; without a signal 186,578 trades 33.0% won; difference -0.2 points (give or take 0.5)
+    1:3   47,824 trades 25.0% won (23.2% after fees), average +0.003%; without a signal 186,575 trades 25.4% won; difference -0.3 points (give or take 0.4)
+  blocks, 15 minutes: 20,057; price came back in the next candle 21.4%, within 10 57.6%, within 100 85.0%
+    1:1   16,888 trades 48.8% won (42.8% after fees), average -0.003%; without a signal 65,942 trades 49.5% won; difference -0.8 points (give or take 0.8)
+    1:2   16,888 trades 33.2% won (32.4% after fees), average +0.001%; without a signal 65,940 trades 33.7% won; difference -0.5 points (give or take 0.8)
+    1:3   16,888 trades 25.3% won (25.0% after fees), average +0.005%; without a signal 65,938 trades 25.3% won; difference -0.0 points (give or take 0.7)
+  blocks, 60 minutes: 4,963; price came back in the next candle 21.3%, within 10 56.9%, within 100 85.2%
+    1:1    4,227 trades 49.8% won (49.7% after fees), average -0.003%; without a signal 16,495 trades 49.8% won; difference +0.0 points (give or take 1.7)
+    1:2    4,226 trades 34.0% won (33.9% after fees), average +0.017%; without a signal 16,494 trades 33.4% won; difference +0.6 points (give or take 1.7)
+    1:3    4,226 trades 26.2% won (26.2% after fees), average +0.038%; without a signal 16,494 trades 24.9% won; difference +1.3 points (give or take 1.5)

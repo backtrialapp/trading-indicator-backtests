@@ -1,0 +1,158 @@
+
+5 minutes: how often the price went the way the signal said, 10 candles later
+  RSI              11,431 signals  53.2% right (give or take 1.0)  average move +0.000% (give or take 0.013%)  weeks later 50.3%  acting a candle late 52.2%   candles later 1: 54.3%, 5: 53.4%, 20: 52.4%, 50: 52.1%   BTC 50.4% then 52.7%, ETH 54.6% then 54.2%
+  Stochastic       32,791 signals  53.1% right (give or take 0.7)  average move +0.007% (give or take 0.008%)  weeks later 50.1%  acting a candle late 52.3%   candles later 1: 54.5%, 5: 53.6%, 20: 52.8%, 50: 52.4%   BTC 51.1% then 53.6%, ETH 53.5% then 54.1%
+  Bollinger Bands  24,800 signals  53.6% right (give or take 0.7)  average move +0.007% (give or take 0.010%)  weeks later 50.3%  acting a candle late 52.8%   candles later 1: 54.0%, 5: 53.6%, 20: 53.3%, 50: 52.7%   BTC 52.9% then 53.4%, ETH 53.3% then 55.0%
+  MACD             33,599 signals  49.1% right (give or take 0.5)  average move +0.001% (give or take 0.005%)  weeks later 49.8%  acting a candle late 49.2%   candles later 1: 49.8%, 5: 49.1%, 20: 49.4%, 50: 49.8%   BTC 48.5% then 48.9%, ETH 48.6% then 50.4%
+  EMA 9 and 21     19,864 signals  49.0% right (give or take 0.7)  average move -0.002% (give or take 0.006%)  weeks later 49.6%  acting a candle late 48.6%   candles later 1: 49.2%, 5: 48.5%, 20: 49.0%, 50: 49.4%   BTC 48.6% then 49.7%, ETH 49.4% then 48.4%
+  Golden cross      2,708 signals  49.0% right (give or take 2.1)  average move -0.004% (give or take 0.020%)  weeks later 50.1%  acting a candle late 49.4%   candles later 1: 47.7%, 5: 48.3%, 20: 49.3%, 50: 49.4%   BTC 50.1% then 50.1%, ETH 48.4% then 47.4%
+  Supertrend       19,240 signals  48.2% right (give or take 0.8)  average move -0.000% (give or take 0.007%)  weeks later 49.6%  acting a candle late 48.2%   candles later 1: 49.3%, 5: 47.8%, 20: 48.5%, 50: 49.3%   BTC 47.2% then 47.6%, ETH 48.6% then 49.0%
+  Parabolic SAR    34,944 signals  48.9% right (give or take 0.6)  average move -0.001% (give or take 0.006%)  weeks later 49.8%  acting a candle late 48.8%   candles later 1: 49.5%, 5: 49.0%, 20: 49.1%, 50: 49.7%   BTC 48.4% then 48.8%, ETH 49.3% then 49.2%
+  ADX               6,039 signals  47.5% right (give or take 1.3)  average move -0.006% (give or take 0.014%)  weeks later 49.9%  acting a candle late 48.9%   candles later 1: 46.9%, 5: 47.9%, 20: 48.5%, 50: 49.2%   BTC 46.1% then 46.7%, ETH 47.4% then 49.2%
+  Ichimoku         19,797 signals  49.2% right (give or take 0.7)  average move +0.000% (give or take 0.008%)  weeks later 49.7%  acting a candle late 48.8%   candles later 1: 48.5%, 5: 49.0%, 20: 49.2%, 50: 49.5%   BTC 49.6% then 49.9%, ETH 48.5% then 49.1%
+5 minutes: traded from every signal to the next one the other way
+  RSI               3,211 trades  66.0% won (57.2% after fees)  average win 0.87%, loss 1.86%, trade -0.055%  10,000 after fees: BTC 365, ETH 37
+  Stochastic       12,498 trades  64.8% won (44.1% after fees)  average win 0.46%, loss 0.81%, trade +0.009%  10,000 after fees: BTC 0, ETH 0
+  Bollinger Bands   9,361 trades  66.4% won (48.1% after fees)  average win 0.52%, loss 1.00%, trade +0.011%  10,000 after fees: BTC 1, ETH 1
+  MACD             33,601 trades  33.7% won (20.6% after fees)  average win 0.53%, loss 0.27%, trade +0.002%  10,000 after fees: BTC 0, ETH 0
+  EMA 9 and 21     19,863 trades  27.7% won (18.2% after fees)  average win 0.77%, loss 0.28%, trade +0.009%  10,000 after fees: BTC 0, ETH 0
+  Golden cross      2,706 trades  33.6% won (27.8% after fees)  average win 2.01%, loss 0.90%, trade +0.079%  10,000 after fees: BTC 844, ETH 2,269
+  Supertrend       19,240 trades  34.9% won (22.0% after fees)  average win 0.67%, loss 0.35%, trade +0.007%  10,000 after fees: BTC 0, ETH 0
+  Parabolic SAR    34,945 trades  37.6% won (22.4% after fees)  average win 0.49%, loss 0.29%, trade +0.002%  10,000 after fees: BTC 0, ETH 0
+  ADX               4,372 trades  42.5% won (33.3% after fees)  average win 1.16%, loss 0.79%, trade +0.040%  10,000 after fees: BTC 227, ETH 207
+  Ichimoku         19,796 trades  36.4% won (21.0% after fees)  average win 0.61%, loss 0.34%, trade +0.004%  10,000 after fees: BTC 0, ETH 0
+5 minutes: signals that a second indicator agreed with, 88 pairs with 100 signals or more in the first year
+  RSI when Ichimoku agrees: first year 57.3% of 124 right, second year 52.0% of 173 (give or take 7.1); both 54.2% (give or take 5.3), average move +0.005% (give or take 0.081%)
+  Bollinger Bands when Parabolic SAR agrees: first year 56.4% of 195 right, second year 48.1% of 262 (give or take 6.7); both 51.6% (give or take 5.0), average move +0.000% (give or take 0.074%)
+  Bollinger Bands when ADX agrees: first year 54.5% of 5,351 right, second year 54.2% of 5,224 (give or take 1.4); both 54.4% (give or take 0.9), average move +0.011% (give or take 0.013%)
+  RSI when MACD agrees: first year 48.9% of 399 right, second year 50.2% of 550 (give or take 4.8); both 49.6% (give or take 3.7), average move -0.049% (give or take 0.050%)
+  MACD when RSI agrees: first year 49.7% of 9,323 right, second year 51.6% of 9,058 (give or take 1.2); both 50.6% (give or take 0.8), average move -0.002% (give or take 0.008%)
+  the ten best of the first year: 54.3%, then 53.3%; all pairs 49.7%, then 49.8%
+  on the same side: Supertrend and EMA 9 and 21 83%, Ichimoku and EMA 9 and 21 85%, Supertrend and Ichimoku 77%, Supertrend and Parabolic SAR 75%, MACD and Supertrend 72%, RSI and MACD 57%, RSI and Bollinger Bands 68%, RSI and Stochastic 59%
+
+15 minutes: how often the price went the way the signal said, 10 candles later
+  RSI               3,689 signals  52.1% right (give or take 1.8)  average move -0.003% (give or take 0.048%)  weeks later 49.6%  acting a candle late 52.6%   candles later 1: 51.3%, 5: 51.2%, 20: 52.7%, 50: 53.0%   BTC 53.1% then 50.5%, ETH 51.7% then 53.0%
+  Stochastic        9,272 signals  52.1% right (give or take 1.2)  average move -0.004% (give or take 0.021%)  weeks later 49.7%  acting a candle late 51.6%   candles later 1: 52.3%, 5: 52.1%, 20: 52.4%, 50: 52.0%   BTC 50.7% then 53.3%, ETH 51.6% then 52.9%
+  Bollinger Bands   8,518 signals  51.7% right (give or take 1.4)  average move -0.006% (give or take 0.028%)  weeks later 49.6%  acting a candle late 51.8%   candles later 1: 51.8%, 5: 51.0%, 20: 52.5%, 50: 52.9%   BTC 52.9% then 50.9%, ETH 51.9% then 51.2%
+  MACD             11,057 signals  48.9% right (give or take 1.0)  average move -0.004% (give or take 0.019%)  weeks later 49.5%  acting a candle late 49.3%   candles later 1: 46.1%, 5: 48.2%, 20: 49.4%, 50: 49.5%   BTC 49.0% then 49.0%, ETH 48.2% then 49.3%
+  EMA 9 and 21      6,443 signals  48.2% right (give or take 1.4)  average move +0.008% (give or take 0.021%)  weeks later 49.7%  acting a candle late 48.9%   candles later 1: 46.9%, 5: 49.1%, 20: 49.1%, 50: 49.3%   BTC 48.7% then 48.2%, ETH 47.8% then 48.1%
+  Golden cross        894 signals  46.9% right (give or take 3.2)  average move +0.031% (give or take 0.056%)  weeks later 49.8%  acting a candle late 48.3%   candles later 1: 45.0%, 5: 45.6%, 20: 47.3%, 50: 48.4%   BTC 45.7% then 40.7%, ETH 51.3% then 49.8%
+  Supertrend        4,520 signals  47.7% right (give or take 1.7)  average move +0.011% (give or take 0.036%)  weeks later 49.5%  acting a candle late 48.8%   candles later 1: 43.4%, 5: 47.7%, 20: 48.4%, 50: 48.3%   BTC 47.1% then 47.1%, ETH 47.6% then 48.9%
+  Parabolic SAR    11,697 signals  48.8% right (give or take 0.9)  average move +0.004% (give or take 0.015%)  weeks later 49.6%  acting a candle late 49.0%   candles later 1: 47.0%, 5: 48.3%, 20: 48.9%, 50: 49.2%   BTC 48.6% then 48.8%, ETH 49.0% then 49.0%
+  ADX               2,006 signals  47.6% right (give or take 2.3)  average move -0.009% (give or take 0.043%)  weeks later 50.1%  acting a candle late 48.2%   candles later 1: 45.3%, 5: 47.6%, 20: 47.7%, 50: 49.6%   BTC 44.3% then 52.4%, ETH 46.8% then 46.5%
+  Ichimoku          6,747 signals  50.1% right (give or take 1.2)  average move +0.003% (give or take 0.021%)  weeks later 50.0%  acting a candle late 49.7%   candles later 1: 47.9%, 5: 48.8%, 20: 49.4%, 50: 49.8%   BTC 49.6% then 49.4%, ETH 51.5% then 50.1%
+15 minutes: traded from every signal to the next one the other way
+  RSI               1,030 trades  66.4% won (64.0% after fees)  average win 1.82%, loss 3.28%, trade +0.105%  10,000 after fees: BTC 5,704, ETH 3,049
+  Stochastic        3,507 trades  62.6% won (53.0% after fees)  average win 0.91%, loss 1.58%, trade -0.016%  10,000 after fees: BTC 199, ETH 121
+  Bollinger Bands   3,207 trades  65.0% won (55.4% after fees)  average win 0.89%, loss 1.76%, trade -0.042%  10,000 after fees: BTC 407, ETH 52
+  MACD             11,056 trades  32.9% won (24.9% after fees)  average win 0.98%, loss 0.49%, trade -0.006%  10,000 after fees: BTC 0, ETH 0
+  EMA 9 and 21      6,442 trades  27.9% won (22.1% after fees)  average win 1.43%, loss 0.51%, trade +0.033%  10,000 after fees: BTC 21, ETH 55
+  Golden cross        892 trades  34.2% won (30.7% after fees)  average win 3.47%, loss 1.67%, trade +0.083%  10,000 after fees: BTC 2,902, ETH 6,321
+  Supertrend        4,519 trades  35.5% won (28.8% after fees)  average win 1.49%, loss 0.74%, trade +0.049%  10,000 after fees: BTC 179, ETH 317
+  Parabolic SAR    11,696 trades  37.6% won (27.6% after fees)  average win 0.88%, loss 0.52%, trade +0.010%  10,000 after fees: BTC 0, ETH 0
+  ADX               1,482 trades  42.4% won (36.2% after fees)  average win 1.97%, loss 1.48%, trade -0.018%  10,000 after fees: BTC 2,339, ETH 789
+  Ichimoku          6,746 trades  37.1% won (26.5% after fees)  average win 1.08%, loss 0.61%, trade +0.017%  10,000 after fees: BTC 9, ETH 24
+15 minutes: signals that a second indicator agreed with, 84 pairs with 100 signals or more in the first year
+  Bollinger Bands when MACD agrees: first year 58.2% of 165 right, second year 61.3% of 160 (give or take 7.9); both 59.7% (give or take 5.9), average move +0.095% (give or take 0.125%)
+  Bollinger Bands when RSI agrees: first year 54.4% of 2,567 right, second year 51.8% of 2,543 (give or take 2.4); both 53.1% (give or take 1.6), average move +0.008% (give or take 0.041%)
+  Bollinger Bands when Ichimoku agrees: first year 54.2% of 640 right, second year 50.4% of 625 (give or take 5.2); both 52.3% (give or take 3.2), average move -0.011% (give or take 0.059%)
+  RSI when MACD agrees: first year 49.7% of 179 right, second year 54.2% of 203 (give or take 7.7); both 52.1% (give or take 6.0), average move -0.045% (give or take 0.134%)
+  MACD when RSI agrees: first year 50.1% of 3,026 right, second year 51.3% of 2,995 (give or take 2.1); both 50.7% (give or take 1.6), average move +0.008% (give or take 0.036%)
+  the ten best of the first year: 53.6%, then 53.7%; all pairs 48.9%, then 49.9%
+  on the same side: Supertrend and EMA 9 and 21 85%, Ichimoku and EMA 9 and 21 85%, Supertrend and Ichimoku 79%, Supertrend and Parabolic SAR 67%, MACD and Supertrend 63%, RSI and MACD 58%, RSI and Bollinger Bands 67%, RSI and Stochastic 58%
+
+60 minutes: how often the price went the way the signal said, 10 candles later
+  RSI               1,068 signals  51.5% right (give or take 3.5)  average move -0.041% (give or take 0.143%)  weeks later 49.2%  acting a candle late 53.5%   candles later 1: 49.3%, 5: 49.0%, 20: 52.0%, 50: 50.6%   BTC 49.2% then 49.5%, ETH 53.3% then 54.1%
+  Stochastic        2,152 signals  51.8% right (give or take 2.6)  average move -0.075% (give or take 0.115%)  weeks later 50.0%  acting a candle late 51.8%   candles later 1: 49.1%, 5: 48.9%, 20: 49.7%, 50: 47.7%   BTC 50.9% then 50.4%, ETH 52.7% then 53.2%
+  Bollinger Bands   2,125 signals  53.0% right (give or take 2.3)  average move -0.006% (give or take 0.103%)  weeks later 50.7%  acting a candle late 52.8%   candles later 1: 52.1%, 5: 52.4%, 20: 53.1%, 50: 49.4%   BTC 53.3% then 51.3%, ETH 51.9% then 55.6%
+  MACD              2,634 signals  49.6% right (give or take 2.3)  average move +0.012% (give or take 0.082%)  weeks later 49.8%  acting a candle late 49.3%   candles later 1: 48.6%, 5: 50.6%, 20: 49.5%, 50: 49.1%   BTC 49.7% then 48.6%, ETH 51.7% then 48.2%
+  EMA 9 and 21      1,565 signals  48.5% right (give or take 2.4)  average move +0.032% (give or take 0.093%)  weeks later 49.2%  acting a candle late 48.8%   candles later 1: 47.5%, 5: 48.6%, 20: 48.8%, 50: 50.6%   BTC 50.7% then 44.0%, ETH 51.3% then 47.9%
+  Golden cross        236 signals  47.5% right (give or take 6.5)  average move +0.055% (give or take 0.261%)  weeks later 49.7%  acting a candle late 47.0%   candles later 1: 48.3%, 5: 50.0%, 20: 49.6%, 50: 47.5%   BTC 51.6% then 39.0%, ETH 55.4% then 44.1%
+  Supertrend          968 signals  46.1% right (give or take 3.4)  average move -0.053% (give or take 0.137%)  weeks later 50.7%  acting a candle late 46.5%   candles later 1: 46.1%, 5: 46.5%, 20: 47.5%, 50: 50.3%   BTC 45.5% then 44.3%, ETH 44.7% then 49.6%
+  Parabolic SAR     2,860 signals  50.1% right (give or take 1.8)  average move -0.001% (give or take 0.068%)  weeks later 49.9%  acting a candle late 50.0%   candles later 1: 48.4%, 5: 50.9%, 20: 49.4%, 50: 48.8%   BTC 49.3% then 49.7%, ETH 52.7% then 48.5%
+  ADX                 534 signals  46.6% right (give or take 4.2)  average move -0.107% (give or take 0.136%)  weeks later 50.2%  acting a candle late 48.7%   candles later 1: 47.2%, 5: 44.0%, 20: 47.6%, 50: 49.6%   BTC 43.3% then 45.8%, ETH 49.6% then 47.5%
+  Ichimoku          1,702 signals  49.0% right (give or take 2.6)  average move +0.043% (give or take 0.090%)  weeks later 49.3%  acting a candle late 49.5%   candles later 1: 48.3%, 5: 48.4%, 20: 49.3%, 50: 52.2%   BTC 45.3% then 49.1%, ETH 50.8% then 50.7%
+60 minutes: traded from every signal to the next one the other way
+  RSI                 271 trades  60.9% won (60.2% after fees)  average win 3.38%, loss 6.37%, trade -0.438%  10,000 after fees: BTC 3,375, ETH 2,223
+  Stochastic          782 trades  60.0% won (55.2% after fees)  average win 1.99%, loss 3.68%, trade -0.283%  10,000 after fees: BTC 1,925, ETH 481
+  Bollinger Bands     804 trades  64.7% won (62.7% after fees)  average win 1.94%, loss 3.26%, trade +0.102%  10,000 after fees: BTC 2,697, ETH 8,877
+  MACD              2,634 trades  34.5% won (30.7% after fees)  average win 2.09%, loss 1.06%, trade +0.026%  10,000 after fees: BTC 791, ETH 700
+  EMA 9 and 21      1,564 trades  29.5% won (26.4% after fees)  average win 2.94%, loss 1.13%, trade +0.067%  10,000 after fees: BTC 2,885, ETH 2,270
+  Golden cross        234 trades  33.8% won (32.9% after fees)  average win 7.19%, loss 3.51%, trade +0.101%  10,000 after fees: BTC 8,354, ETH 5,076
+  Supertrend          966 trades  34.5% won (31.4% after fees)  average win 3.46%, loss 1.93%, trade -0.069%  10,000 after fees: BTC 2,550, ETH 1,433
+  Parabolic SAR     2,860 trades  39.6% won (34.7% after fees)  average win 1.83%, loss 1.12%, trade +0.046%  10,000 after fees: BTC 432, ETH 1,456
+  ADX                 393 trades  38.9% won (35.6% after fees)  average win 4.23%, loss 2.74%, trade -0.025%  10,000 after fees: BTC 7,775, ETH 2,717
+  Ichimoku          1,703 trades  37.6% won (30.9% after fees)  average win 2.27%, loss 1.28%, trade +0.053%  10,000 after fees: BTC 2,036, ETH 2,082
+60 minutes: signals that a second indicator agreed with, 69 pairs with 100 signals or more in the first year
+  Bollinger Bands when Golden cross agrees: first year 55.3% of 508 right, second year 49.8% of 477 (give or take 5.4); both 52.6% (give or take 3.7), average move +0.055% (give or take 0.129%)
+  Bollinger Bands when Ichimoku agrees: first year 54.0% of 150 right, second year 55.6% of 153 (give or take 8.3); both 54.8% (give or take 5.8), average move +0.222% (give or take 0.227%)
+  Stochastic when Bollinger Bands agrees: first year 53.5% of 782 right, second year 51.7% of 805 (give or take 4.0); both 52.6% (give or take 2.7), average move -0.032% (give or take 0.118%)
+  MACD when RSI agrees: first year 50.8% of 727 right, second year 51.9% of 722 (give or take 4.5); both 51.4% (give or take 3.2), average move -0.019% (give or take 0.122%)
+  the ten best of the first year: 53.0%, then 49.9%; all pairs 49.1%, then 47.8%
+  on the same side: Supertrend and EMA 9 and 21 85%, Ichimoku and EMA 9 and 21 85%, Supertrend and Ichimoku 79%, Supertrend and Parabolic SAR 64%, MACD and Supertrend 57%, RSI and MACD 58%, RSI and Bollinger Bands 69%, RSI and Stochastic 64%
+
+240 minutes: how often the price went the way the signal said, 10 candles later
+  RSI                 265 signals  53.2% right (give or take 7.9)  average move -0.016% (give or take 0.702%)  weeks later 48.4%  acting a candle late 53.6%   candles later 1: 56.2%, 5: 55.5%, 20: 57.4%, 50: 51.3%   BTC 56.1% then 50.7%, ETH 47.7% then 58.2%
+  Stochastic          516 signals  55.0% right (give or take 5.9)  average move -0.069% (give or take 0.515%)  weeks later 48.9%  acting a candle late 53.3%   candles later 1: 51.0%, 5: 53.3%, 20: 55.5%, 50: 48.8%   BTC 55.6% then 57.2%, ETH 51.7% then 55.2%
+  Bollinger Bands     518 signals  57.5% right (give or take 5.6)  average move +0.257% (give or take 0.410%)  weeks later 52.8%  acting a candle late 54.2%   candles later 1: 54.3%, 5: 52.6%, 20: 57.7%, 50: 49.9%   BTC 53.5% then 61.3%, ETH 56.7% then 58.2%
+  MACD                620 signals  51.5% right (give or take 4.4)  average move +0.240% (give or take 0.295%)  weeks later 50.0%  acting a candle late 52.1%   candles later 1: 48.8%, 5: 49.8%, 20: 47.4%, 50: 50.3%   BTC 53.4% then 56.4%, ETH 45.6% then 50.3%
+  EMA 9 and 21        414 signals  46.1% right (give or take 5.3)  average move -0.171% (give or take 0.345%)  weeks later 50.1%  acting a candle late 45.2%   candles later 1: 45.4%, 5: 48.7%, 20: 45.4%, 50: 49.8%   BTC 48.2% then 44.8%, ETH 46.8% then 45.1%
+  Golden cross         48 signals  43.8% right (give or take 15.6)  average move -0.204% (give or take 1.192%)  weeks later 51.0%  acting a candle late 45.8%   candles later 1: 43.8%, 5: 45.8%, 20: 52.1%, 50: 52.1%   BTC 46.7% then 46.2%, ETH 71.4% then 23.1%
+  Supertrend          218 signals  44.5% right (give or take 8.4)  average move +0.040% (give or take 0.653%)  weeks later 52.1%  acting a candle late 43.6%   candles later 1: 49.8%, 5: 52.1%, 20: 45.4%, 50: 49.5%   BTC 42.2% then 47.5%, ETH 40.8% then 46.2%
+  Parabolic SAR       702 signals  50.6% right (give or take 3.9)  average move +0.074% (give or take 0.261%)  weeks later 51.4%  acting a candle late 51.9%   candles later 1: 45.9%, 5: 49.7%, 20: 48.0%, 50: 49.3%   BTC 47.5% then 55.9%, ETH 43.3% then 55.1%
+  ADX                 145 signals  47.6% right (give or take 8.8)  average move -0.043% (give or take 0.491%)  weeks later 49.7%  acting a candle late 48.3%   candles later 1: 46.9%, 5: 49.7%, 20: 46.2%, 50: 50.7%   BTC 47.4% then 45.5%, ETH 38.7% then 59.4%
+  Ichimoku            398 signals  46.0% right (give or take 4.7)  average move +0.043% (give or take 0.318%)  weeks later 50.7%  acting a candle late 50.3%   candles later 1: 51.2%, 5: 49.1%, 20: 46.2%, 50: 49.2%   BTC 47.5% then 42.6%, ETH 47.4% then 46.5%
+240 minutes: traded from every signal to the next one the other way
+  RSI                  63 trades  63.5% won (63.5% after fees)  average win 7.71%, loss 15.50%, trade -0.763%  10,000 after fees: BTC 5,559, ETH 2,007
+  Stochastic          221 trades  64.2% won (62.4% after fees)  average win 4.37%, loss 6.62%, trade +0.443%  10,000 after fees: BTC 12,830, ETH 6,232
+  Bollinger Bands     201 trades  67.7% won (66.2% after fees)  average win 4.59%, loss 7.40%, trade +0.716%  10,000 after fees: BTC 11,697, ETH 11,620
+  MACD                623 trades  36.3% won (34.4% after fees)  average win 4.36%, loss 2.11%, trade +0.234%  10,000 after fees: BTC 6,395, ETH 10,381
+  EMA 9 and 21        414 trades  26.8% won (24.6% after fees)  average win 5.70%, loss 2.38%, trade -0.211%  10,000 after fees: BTC 5,810, ETH 1,776
+  Golden cross         46 trades  32.6% won (32.6% after fees)  average win 22.50%, loss 6.45%, trade +2.994%  10,000 after fees: BTC 9,794, ETH 30,622
+  Supertrend          217 trades  40.1% won (38.2% after fees)  average win 6.52%, loss 3.84%, trade +0.313%  10,000 after fees: BTC 8,921, ETH 8,382
+  Parabolic SAR       702 trades  37.5% won (34.3% after fees)  average win 3.81%, loss 2.29%, trade -0.004%  10,000 after fees: BTC 4,430, ETH 2,750
+  ADX                 110 trades  41.8% won (38.2% after fees)  average win 7.08%, loss 6.98%, trade -1.097%  10,000 after fees: BTC 4,865, ETH 1,745
+  Ichimoku            398 trades  37.2% won (32.7% after fees)  average win 4.61%, loss 2.68%, trade +0.032%  10,000 after fees: BTC 5,254, ETH 5,345
+240 minutes: signals that a second indicator agreed with, 39 pairs with 100 signals or more in the first year
+  Bollinger Bands when Golden cross agrees: first year 57.9% of 107 right, second year 63.2% of 125 (give or take 12.1); both 60.8% (give or take 8.8), average move +0.543% (give or take 0.598%)
+  MACD when RSI agrees: first year 56.7% of 171 right, second year 57.1% of 170 (give or take 8.7); both 56.9% (give or take 5.8), average move +0.406% (give or take 0.363%)
+  Bollinger Bands when RSI agrees: first year 55.2% of 134 right, second year 56.8% of 162 (give or take 9.3); both 56.1% (give or take 6.6), average move -0.015% (give or take 0.587%)
+  MACD when RSI agrees: first year 56.7% of 171 right, second year 57.1% of 170 (give or take 8.7); both 56.9% (give or take 5.8), average move +0.406% (give or take 0.363%)
+  the ten best of the first year: 54.2%, then 56.4%; all pairs 48.4%, then 50.7%
+  on the same side: Supertrend and EMA 9 and 21 83%, Ichimoku and EMA 9 and 21 84%, Supertrend and Ichimoku 78%, Supertrend and Parabolic SAR 64%, MACD and Supertrend 58%, RSI and MACD 58%, RSI and Bollinger Bands 64%, RSI and Stochastic 60%
+
+Seven currency pairs: how often the price went the way the signal said, 10 candles later
+  RSI               1,291 signals  49.9% right (give or take 3.7)  average move -0.062% (give or take 0.187%)  weeks later 50.4%  acting a candle late 50.6%   candles later 1: 48.5%, 5: 50.6%, 20: 49.3%, 50: 49.9%
+  Bollinger Bands   2,894 signals  50.6% right (give or take 2.6)  average move +0.008% (give or take 0.119%)  weeks later 51.2%  acting a candle late 50.9%   candles later 1: 49.8%, 5: 50.7%, 20: 51.5%, 50: 52.8%
+  MACD              3,890 signals  51.1% right (give or take 1.7)  average move +0.008% (give or take 0.062%)  weeks later 50.3%  acting a candle late 50.7%   candles later 1: 50.3%, 5: 50.9%, 20: 50.6%, 50: 50.0%
+  EMA 9 and 21      2,182 signals  50.5% right (give or take 2.2)  average move +0.003% (give or take 0.092%)  weeks later 49.9%  acting a candle late 50.9%   candles later 1: 49.3%, 5: 51.1%, 20: 50.0%, 50: 49.0%
+  Golden cross        300 signals  49.7% right (give or take 5.6)  average move +0.063% (give or take 0.223%)  weeks later 46.0%  acting a candle late 51.3%   candles later 1: 50.8%, 5: 55.5%, 20: 49.5%, 50: 48.8%
+Seven currency pairs: traded from every signal to the next one the other way
+  RSI                 314 trades  66.2% won (64.6% after fees)  average win 3.88%, loss 7.97%, trade -0.120%
+  Bollinger Bands   1,069 trades  62.6% won (59.4% after fees)  average win 2.31%, loss 3.56%, trade +0.114%
+  MACD              3,886 trades  41.0% won (35.7% after fees)  average win 1.83%, loss 1.20%, trade +0.041%
+  EMA 9 and 21      2,184 trades  34.4% won (30.2% after fees)  average win 2.60%, loss 1.34%, trade +0.017%
+  Golden cross        293 trades  32.1% won (31.1% after fees)  average win 7.53%, loss 3.55%, trade +0.003%
+
+Pure chance: how often the price went the way the signal said, 10 candles later
+  RSI              33,910 signals  50.0% right (give or take 0.6)  average move +0.002% (give or take 0.015%)  weeks later 49.8%  acting a candle late 50.1%   candles later 1: 49.8%, 5: 49.9%, 20: 49.9%, 50: 50.4%
+  Stochastic      101,019 signals  50.0% right (give or take 0.3)  average move -0.000% (give or take 0.009%)  weeks later 49.8%  acting a candle late 49.8%   candles later 1: 50.0%, 5: 49.9%, 20: 50.0%, 50: 50.3%
+  Bollinger Bands  77,087 signals  49.8% right (give or take 0.4)  average move -0.008% (give or take 0.011%)  weeks later 49.9%  acting a candle late 49.8%   candles later 1: 49.8%, 5: 49.9%, 20: 49.8%, 50: 50.2%
+  MACD            103,042 signals  49.9% right (give or take 0.3)  average move -0.002% (give or take 0.006%)  weeks later 50.1%  acting a candle late 49.9%   candles later 1: 50.0%, 5: 49.9%, 20: 50.0%, 50: 50.1%
+  EMA 9 and 21     57,955 signals  50.0% right (give or take 0.4)  average move +0.003% (give or take 0.008%)  weeks later 50.1%  acting a candle late 50.3%   candles later 1: 49.8%, 5: 50.1%, 20: 50.5%, 50: 50.0%
+  Golden cross      7,972 signals  50.0% right (give or take 1.1)  average move -0.001% (give or take 0.026%)  weeks later 49.8%  acting a candle late 49.8%   candles later 1: 50.5%, 5: 50.6%, 20: 49.7%, 50: 50.0%
+  Supertrend       38,276 signals  50.2% right (give or take 0.5)  average move +0.004% (give or take 0.012%)  weeks later 50.3%  acting a candle late 50.2%   candles later 1: 49.7%, 5: 49.8%, 20: 50.1%, 50: 49.8%
+  Parabolic SAR   127,408 signals  49.9% right (give or take 0.2)  average move -0.003% (give or take 0.005%)  weeks later 50.1%  acting a candle late 50.0%   candles later 1: 50.1%, 5: 49.9%, 20: 50.1%, 50: 50.0%
+  ADX              16,581 signals  49.9% right (give or take 0.8)  average move +0.002% (give or take 0.016%)  weeks later 50.0%  acting a candle late 49.9%   candles later 1: 49.7%, 5: 49.9%, 20: 50.1%, 50: 49.5%
+  Ichimoku         54,265 signals  50.2% right (give or take 0.4)  average move +0.011% (give or take 0.010%)  weeks later 50.1%  acting a candle late 50.5%   candles later 1: 50.3%, 5: 50.3%, 20: 50.2%, 50: 50.1%
+Pure chance: traded from every signal to the next one the other way
+  RSI               8,712 trades  62.7% won (61.0% after fees)  average win 2.74%, loss 4.56%, trade +0.015%
+  Stochastic       32,877 trades  63.0% won (59.5% after fees)  average win 1.37%, loss 2.36%, trade -0.011%
+  Bollinger Bands  28,174 trades  62.6% won (59.2% after fees)  average win 1.48%, loss 2.51%, trade -0.016%
+  MACD            103,039 trades  34.2% won (30.1% after fees)  average win 1.46%, loss 0.76%, trade +0.003%
+  EMA 9 and 21     57,951 trades  29.2% won (26.1% after fees)  average win 2.08%, loss 0.84%, trade +0.008%
+  Golden cross      7,967 trades  34.4% won (32.9% after fees)  average win 5.00%, loss 2.60%, trade +0.014%
+  Supertrend       38,273 trades  36.7% won (33.5% after fees)  average win 2.23%, loss 1.29%, trade +0.002%
+  Parabolic SAR   127,411 trades  37.7% won (32.4% after fees)  average win 1.23%, loss 0.74%, trade +0.000%
+  ADX              11,781 trades  44.4% won (40.9% after fees)  average win 2.97%, loss 2.38%, trade -0.003%
+  Ichimoku         54,261 trades  37.4% won (32.3% after fees)  average win 1.76%, loss 1.03%, trade +0.015%

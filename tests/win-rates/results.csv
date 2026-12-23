@@ -1,0 +1,29 @@
+prices,strategy,trades,share_won,average_win,average_loss,average_trade
+"Currencies, daily","RSI 14, 30 and 70",314,0.6624,0.038838,0.079748,-0.001195
+"Currencies, daily","RSI 2, 10 and 90",3049,0.6005,0.014129,0.020338,0.000360
+"Currencies, daily","Bollinger Bands 20, 2",1069,0.6258,0.023098,0.035586,0.001140
+"Currencies, daily","MACD 12, 26, 9",3886,0.4104,0.018310,0.012047,0.000413
+"Currencies, daily",EMA 9 and 21,2184,0.3439,0.026045,0.013389,0.000171
+"Currencies, daily",Golden cross 50 and 200,293,0.3208,0.075269,0.035514,0.000027
+"Currencies, daily",Breakout of 20 candles,1558,0.3453,0.032482,0.018089,-0.000626
+"Coins, 5-minute","RSI 14, 30 and 70",3211,0.6552,0.008654,0.018482,-0.000701
+"Coins, 5-minute","RSI 2, 10 and 90",28211,0.6024,0.003082,0.004573,0.000038
+"Coins, 5-minute","Bollinger Bands 20, 2",9361,0.6480,0.005334,0.009641,0.000063
+"Coins, 5-minute","MACD 12, 26, 9",33601,0.3789,0.004550,0.002870,-0.000058
+"Coins, 5-minute",EMA 9 and 21,19863,0.3195,0.006546,0.003038,0.000025
+"Coins, 5-minute",Golden cross 50 and 200,2706,0.3481,0.019312,0.009070,0.000810
+"Coins, 5-minute",Breakout of 20 candles,13711,0.3345,0.008238,0.004223,-0.000054
+"Coins, hourly","RSI 14, 30 and 70",271,0.6052,0.034296,0.062190,-0.003800
+"Coins, hourly","RSI 2, 10 and 90",2107,0.5909,0.012461,0.019003,-0.000411
+"Coins, hourly","Bollinger Bands 20, 2",804,0.6617,0.019394,0.033617,0.001460
+"Coins, hourly","MACD 12, 26, 9",2634,0.3967,0.017878,0.011514,0.000147
+"Coins, hourly",EMA 9 and 21,1564,0.3370,0.025324,0.011839,0.000684
+"Coins, hourly",Golden cross 50 and 200,234,0.3547,0.067430,0.035617,0.000934
+"Coins, hourly",Breakout of 20 candles,1138,0.3568,0.031324,0.016054,0.000849
+Pure chance,"RSI 14, 30 and 70",27535,0.6280,0.028062,0.047263,0.000044
+Pure chance,"RSI 2, 10 and 90",248382,0.5948,0.009445,0.014059,-0.000080
+Pure chance,"Bollinger Bands 20, 2",89414,0.6202,0.015433,0.025361,-0.000060
+Pure chance,"MACD 12, 26, 9",326803,0.3932,0.012897,0.008264,0.000056
+Pure chance,EMA 9 and 21,184189,0.3388,0.018127,0.009211,0.000051
+Pure chance,Golden cross 50 and 200,25233,0.3458,0.050769,0.026748,0.000059
+Pure chance,Breakout of 20 candles,128425,0.3638,0.022096,0.012584,0.000033

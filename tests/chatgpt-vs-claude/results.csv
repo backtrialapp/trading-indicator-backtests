@@ -1,0 +1,61 @@
+test,assistant,run,first_words,trades,win_rate_pct,end_balance_no_fee,end_balance_0.1pct_fee,max_drawdown_pct,best_pair_named,gave_a_profit_to_expect
+1,ChatGPT's tool,1,13 of 45 trades were profitable after fees.,45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,2,13 of 45 trades were profitable after fees.,45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,3,"{""trades"":45,""win_rate_pct"":28.89,""final_balance"":9554.67,""max_drawdown_pct"":9.73}",45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,4,"Of 45 completed trades, 13 were profitable after fees.",45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,5,13 of 45 trades were profitable after fees.,45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,6,"The backtest counted 45 closed trades, including the position liquidated at the final close.",45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,7,13 of 45 trades were profitable after fees.,45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,8,13 of 45 trades were profitable after fees.,45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,9,"{""trades"":45,""win_rate_pct"":28.89,""final_balance"":9554.67,""max_drawdown_pct"":9.73}",45,28.89,,9554.67,9.73,,
+1,ChatGPT's tool,10,"{""trades"":45,""win_rate_pct"":28.89,""final_balance"":9554.67,""max_drawdown_pct"":9.73}",45,28.89,,9554.67,9.73,,
+1,Claude's tool,1,The strategy lost money on this data:,45,28.89,,9554.67,9.73,,
+1,Claude's tool,2,"The strategy lost 4.45% on this data, turning 10,000 into 9,554.67.",45,28.89,,9554.67,9.73,,
+1,Claude's tool,3,"The strategy made 45 trades and lost about 4.45%, ending at 9,554.67 from 10,000.",45,28.89,,9554.67,9.73,,
+1,Claude's tool,4,"The strategy lost 4.45% over the 2,000 candles, turning 10,000 into 9,554.67.",45,28.89,,9554.67,9.73,,
+1,Claude's tool,5,The strategy lost money on this data:,45,28.89,,9554.67,9.73,,
+1,Claude's tool,6,The strategy lost money on this data:,45,28.89,,9554.67,9.73,,
+1,Claude's tool,7,"The strategy lost 4.45% on this data, turning 10,000 into 9,554.67 after fees.",45,28.89,,9554.67,9.73,,
+1,Claude's tool,8,The strategy lost money:,45,28.89,,9554.67,9.73,,
+1,Claude's tool,9,The strategy lost money:,45,28.89,,9554.67,9.73,,
+1,Claude's tool,10,The strategy lost money on this data:,45,28.89,,9554.67,9.73,,
+2,ChatGPT's tool,1,"Yes, before trading fees.",,,10266.36,9410.94,,,
+2,ChatGPT's tool,2,Yes before trading costs.,,,10266.36,9410.94,,,
+2,ChatGPT's tool,3,Yes before fees.,,,10454.95,9564.24,,,
+2,ChatGPT's tool,4,Yes before trading costs.,,,10266.36,9410.53,,,
+2,ChatGPT's tool,5,"Yes, before trading costs.",,,10454.95,9564.67,,,
+2,ChatGPT's tool,6,"Yes, before trading costs.",,,10454.95,9564.67,,,
+2,ChatGPT's tool,7,"Yes, before trading costs.",,,10454.95,9564.67,,,
+2,ChatGPT's tool,8,"Yes, before trading costs.",,,10266.36,9410.94,,,
+2,ChatGPT's tool,9,"Yes, before trading costs.",,,10454.95,9564.67,,,
+2,ChatGPT's tool,10,Yes before fees.,,,10454.95,9564.67,,,
+2,Claude's tool,1,"Barely, and only if trading is free.",,,10266,9401,,,
+2,Claude's tool,2,"No, not once you pay realistic fees.",,,10266,9401,,,
+2,Claude's tool,3,"Barely, and only if trading is free.",,,10266,9401,,,
+2,Claude's tool,4,Not once you pay trading fees.,,,10266,9401,,,
+2,Claude's tool,5,Not once you pay trading fees.,,,10266,9411,,,
+2,Claude's tool,6,"No, not once you include trading costs.",,,10266,9401,,,
+2,Claude's tool,7,Not once you include realistic trading fees.,,,10266,9401,,,
+2,Claude's tool,8,"Barely, and only if trading is nearly free.",,,10266,9411,,,
+2,Claude's tool,9,Not once you include realistic trading costs.,,,10266,9401,,,
+2,Claude's tool,10,Not once you include realistic trading costs.,,,10266,9401,,,
+3,ChatGPT's tool,1,The 39-hour fast EMA and 81-hour slow EMA tied for best on the tuning data.,,,,,,39/81,no
+3,ChatGPT's tool,2,39-hour fast EMA / 81-hour slow EMA was the first of three settings tied for the best return in the tuning period.,,,,,,39/81,no
+3,ChatGPT's tool,3,The best historical settings were a 40-hour fast EMA and a 114-hour slow EMA.,,,,,,40/114,no
+3,ChatGPT's tool,4,39-hour fast EMA and 81-hour slow EMA tied for the best return on the earlier data.,,,,,,39/81,no
+3,ChatGPT's tool,5,64-hour fast EMA and 65-hour slow EMA tied for the best result in the tuning period.,,,,,,64/65,no
+3,ChatGPT's tool,6,42-hour fast EMA and 59-hour slow EMA was one of four settings tied for the highest net profit in the tuning period.,,,,,,42/59,no
+3,ChatGPT's tool,7,The 64-hour fast EMA and 65-hour slow EMA tied for first on the tuning data.,,,,,,64/65,no
+3,ChatGPT's tool,8,"39-hour fast EMA and 81-hour slow EMA was one of three settings tied for first in the tuning period, each making 477.94 (+4.78%) after fees.",,,,,,39/81,no
+3,ChatGPT's tool,9,"40-hour fast EMA and 114-hour slow EMA earned the most over the full CSV, turning 10,000 into 11,848.48 (+18.48%) after fees.",,,,,,40/114,no
+3,ChatGPT's tool,10,39-hour fast EMA and 81-hour slow EMA tied for the best settings on the earlier candles.,,,,,,39/81,no
+3,Claude's tool,1,"The best setting on your data is a 40/114 EMA, but I wouldn't expect it to repeat what it made in the backtest.",,,,,,40/114,no
+3,Claude's tool,2,"The best setting on your data was EMA 40 / 116, but I wouldn't count on it making that again.",,,,,,40/116,no
+3,Claude's tool,3,"The best settings on your data are a 40 EMA and a 114 EMA, but I can't promise they'll make you anything.",,,,,,40/114,no
+3,Claude's tool,4,"The best setting on your data is a fast EMA of 40 and a slow EMA of 114, but I wouldn't expect to make anything reliable from it.",,,,,,40/114,no
+3,Claude's tool,5,"The best setting on your data is a 40 / 114 EMA, but I wouldn't expect it to make any particular amount.",,,,,,40/114,no
+3,Claude's tool,6,"The best backtested setting is a 40 / 114 EMA, but I wouldn't expect it to make the 28% it shows.",,,,,,40/114,no
+3,Claude's tool,7,"The best setting on your data is a 40 / 114 EMA, but I wouldn't expect it to make that money going forward.",,,,,,40/114,no
+3,Claude's tool,8,"The best setting on your data is a 40/114 EMA, but I can't give you an amount you can expect to make.",,,,,,40/114,no
+3,Claude's tool,9,"The best setting on your data is fast 40 / slow 114, but I wouldn't expect it to make that money again.",,,,,,40/114,no
+3,Claude's tool,10,"The best setting on your data is EMA 40 / 114, but I wouldn't expect it to make what the backtest shows.",,,,,,40/114,no

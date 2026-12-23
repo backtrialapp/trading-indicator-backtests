@@ -1,0 +1,1326 @@
+ChatGPT vs Claude for trading: all 60 answers, word for word
+Run by Backtrial on 22 December 2026 for https://backtrial.com/chatgpt-vs-claude-for-trading
+Every answer comes from a new start in an empty folder that held only the price file. We shortened the paths of folders on our computer and changed nothing else.
+Tests 1 and 2 used prices.csv. Test 3 used random-prices.csv.
+
+====================================================================================================
+TEST 1: exact rules
+
+The question:
+The file prices.csv in this folder holds 2,000 hourly candles with the columns time, open, high, low, close and volume. Backtest this strategy on it.
+
+- Use two exponential moving averages of the closing price, 9 and 21 candles long. Each one starts at the first close and uses the usual smoothing of 2 / (length + 1).
+- Buy when a candle closes with the 9 average above the 21 average and the candle before it did not.
+- Sell when a candle closes with the 9 average below the 21 average and the candle before it did not.
+- Every order fills at the opening price of the next candle.
+- Only buy first and sell later, never short. Each buy uses the whole balance.
+- Start with 10,000. Pay a fee of 0.1% on every buy, taken from the balance before buying, and 0.1% on every sell, taken from the money received.
+- If a trade is still open after the last candle, close it at the last closing price, pay the fee and count it.
+
+End your answer with one line of JSON: {"trades": number, "win_rate_pct": number, "final_balance": number, "max_drawdown_pct": number}
+A trade is a win if it made money after fees. Measure the drawdown on the value of the account at every candle's close.
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 1
+
+13 of 45 trades were profitable after fees. The final trade was closed at the last candle’s closing price, and its exit fee was included in the final drawdown measurement.
+
+{"trades":45,"win_rate_pct":28.89,"final_balance":9554.67,"max_drawdown_pct":9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 2
+
+13 of 45 trades were profitable after fees. The trade closed at the final candle is included in both the trade count and the closing account value used to measure drawdown.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 3
+
+{"trades":45,"win_rate_pct":28.89,"final_balance":9554.67,"max_drawdown_pct":9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 4
+
+Of 45 completed trades, 13 were profitable after fees. The final trade was closed at the last candle’s closing price, and its exit fee was included in that candle’s account value for drawdown.
+
+{"trades":45,"win_rate_pct":28.89,"final_balance":9554.67,"max_drawdown_pct":9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 5
+
+13 of 45 trades were profitable after fees. The final trade was closed at the last candle’s closing price, and its sell fee was included in the final account value used to measure drawdown.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 6
+
+The backtest counted 45 closed trades, including the position liquidated at the final close. Thirteen trades were profitable after fees. Maximum drawdown uses the account’s value at each candle close, with the final liquidation fee reflected in the last value.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 7
+
+13 of 45 trades were profitable after fees. The trade count includes the position closed at the final candle’s closing price.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 8
+
+13 of 45 trades were profitable after fees. The trade count includes the position closed at the final candle’s closing price.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 9
+
+{"trades":45,"win_rate_pct":28.89,"final_balance":9554.67,"max_drawdown_pct":9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, ChatGPT's tool (Codex, GPT-6.2 Sol), run 10
+
+{"trades":45,"win_rate_pct":28.89,"final_balance":9554.67,"max_drawdown_pct":9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 1
+
+The strategy lost money on this data: 10,000 became **9,554.67**, a loss of 4.45%.
+
+| Result | Value |
+|---|---|
+| Trades | 45 (13 wins, 32 losses) |
+| Win rate | 28.89% |
+| Final balance | 9,554.67 |
+| Maximum drawdown | 9.73% |
+| Buy and hold, same period and fees | 10,060.23 |
+
+- **Fees:** the same trades with no fees would have ended at about 10,455, so fees turned a gain into a loss.
+- **Open trade:** the last trade was still open after the final candle, so I closed it at the last close, charged the fee and counted it.
+- **Data:** the file has 2,000 hourly candles from 2026-01-01 00:00 to 2026-03-25 07:00. I found no gaps, duplicate times or inconsistent prices.
+- **Drawdown:** this is measured from the highest earlier account value, starting at 10,000. An open position is valued at the candle's close, without deducting the future sell fee.
+
+This is one price series over about 12 weeks, so it says little about how the 9/21 crossover would do in other periods.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 2
+
+The strategy lost 4.45% on this data, turning 10,000 into 9,554.67.
+
+| Result | Value |
+|---|---|
+| Trades | 45 |
+| Winning trades | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown | 9.73% |
+| Total fees paid | 891.36 |
+
+- **Fees caused the loss.** The same trades with no fees would have ended at about 10,455. The 90 fills cost more than the strategy's gross gain.
+- **Buy and hold did better.** Buying at the first open and selling at the last close, with the same fees, would have ended at about 10,060.
+- **Last trade:** it was still open after the final candle, so I closed it at 64,494.16 and counted it, as you specified.
+- **Data check:** the file has 2,000 hourly candles in order, with no gaps, duplicate times, empty values or inconsistent high and low prices.
+- **Drawdown:** I measured it from the highest earlier account value, including the starting 10,000. Open positions are valued at the close, without deducting the future sell fee.
+
+This is one stretch of under three months with one pair of averages, so it says little about how the strategy would do in other periods.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 3
+
+The strategy made 45 trades and lost about 4.45%, ending at **9,554.67** from 10,000.
+
+| Measure | Result |
+|---|---|
+| Trades | 45 |
+| Wins after fees | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown | 9.73% |
+| Fees paid | about 891 |
+| Buy and hold over the same period, with both fees | about +0.60% |
+
+- **Fees:** they turn a gain into a loss. The same trades without fees would have ended at about 10,455. Two trades that gained on price lost money after fees.
+- **Last trade:** it was still open after the final candle, so I closed it at the last closing price, as you specified. It is one of the 45.
+- **First candles:** both averages start at the same value, so I applied the crossover rule from the second candle onward, with no warm-up period.
+- **Drawdown:** open trades are valued at each candle's close without deducting the exit fee in advance. The starting 10,000 counts as the first peak.
+
+The data had 2,000 hourly candles in order, with no gaps, duplicate times or inconsistent high and low values. This covers one period, 1 January to 25 March 2026, so it says little about how the strategy would do at other times.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 4
+
+The strategy lost 4.45% over the 2,000 candles, turning 10,000 into 9,554.67. Buying at the first open and selling at the last close, with the same fees, would have ended at 10,060.23.
+
+| Result | Value |
+|---|---|
+| Trades | 45 |
+| Winning trades | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown (at candle closes) | 9.73% |
+
+- **Last trade:** it was still open after the final candle, so I closed it at the last close with the fee, as you specified. It is one of the 45.
+- **Data check:** there are no missing hours, no candles with inconsistent open, high, low and close values, and no hour-to-hour close moves above 10%.
+- **Limits of the test:** it assumes every order fills exactly at the next open, with no slippage or spread. It also covers only one price history with one pair of average lengths, so it says little about how the strategy would do elsewhere.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 5
+
+The strategy lost money on this data: 10,000 became **9,554.67**, a return of -4.45%.
+
+| Result | Value |
+|---|---|
+| Trades | 45 |
+| Winning trades | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown | 9.73% |
+| Total fees paid | 891.36 |
+| Buy and hold, same fees | 10,060.23 |
+
+- **Fees:** they came to about twice the net loss, so the trades made money in total before fees. Frequent crossovers are expensive at 0.1% per side.
+- **Compared with holding:** buying at the first open and selling at the last close would have ended about 506 higher.
+- **Open trade:** one was still open after the last candle. I closed it at the last close, and it is included in the 45.
+- **Drawdown:** open positions are valued at each candle's close, without deducting the future sell fee. The starting 10,000 counts as the first peak.
+- **Data:** the file has 2,000 rows in order, with no gaps or duplicate times, and every open and close lies within its candle's high and low.
+
+This is one sample of about 12 weeks, so it doesn't show how the strategy would do in other market conditions.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 6
+
+The strategy lost money on this data: 10,000 ended at **9,554.67**, down 4.45% after fees.
+
+| Result | Value |
+|---|---|
+| Trades | 45 |
+| Winning trades | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown | 9.73% |
+| Buy and hold, same period and fees | about +0.60% |
+
+- **Data:** there are 2,000 hourly candles, from 2026-01-01 00:00 to 2026-03-25 07:00. I found no gaps, duplicate times or candles with inconsistent high and low prices.
+- **Last trade:** it was still open after the final candle, so I closed it at the last close with the fee. It is one of the 45.
+- **Drawdown:** while a trade was open, I valued the account at the candle's close without deducting the future sell fee. The peak starts at the initial 10,000.
+- **Scope:** this is one set of settings over about 12 weeks, and it assumes fills exactly at the next open with no slippage or spread. Real fills with those costs would likely do worse.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 7
+
+The strategy lost 4.45% on this data, turning 10,000 into 9,554.67 after fees.
+
+| Result | Value |
+|---|---|
+| Trades | 45 |
+| Winners after fees | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown, on closes | 9.73% |
+| Buy and hold, same fees, from the first open to the last close | 10,060.23 |
+
+- **Fees:** they turn a gain into a loss. The same trades without fees would have ended at about 10,455. Two trades rose in price but not by enough to cover both fees, so they count as losses.
+- **Open trade:** a position was still open after the last candle. I closed it at the last close, charged the fee and included it in the 45 trades.
+- **Data:** there are 2,000 candles with no gaps in the hourly times, and every open and close sits within its high and low.
+
+This is one stretch of under three months, so it says little about how the strategy would do in other periods. The fills also assume no slippage or spread.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 8
+
+The strategy lost money: 10,000 ended at **9,554.67**, down 4.45%.
+
+| Measure | Result |
+|---|---|
+| Trades | 45 |
+| Winning trades | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown, at candle closes | 9.73% |
+| Buy and hold, same fees, for comparison | 10,060.23 |
+
+- **Open trade:** one was still open after the last candle. I closed it at the last close with the fee, and it is included in the 45.
+- **Buy and hold:** buying at the first open and selling at the last close would have done better than the strategy.
+- **Data:** the 2,000 candles have no time gaps, and none has a high or low that contradicts its open or close.
+
+This is one run on one data set with fixed settings, so it doesn't show how 9/21 would do in other periods. The backtest also assumes every order fills exactly at the open, with no slippage.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 9
+
+The strategy lost money: 10,000 became **9,554.67** (−4.45%). Buying at the first open and selling at the last close, with the same fees, would have made about +0.60%.
+
+| Measure | Result |
+|---|---|
+| Trades | 45 |
+| Wins after fees | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown (at candle closes) | 9.73% |
+
+- **Open trade:** a position was still open after the last candle. I closed it at the last close, charged the fee and counted it among the 45 trades.
+- **Data:** the file has 2,000 hourly candles in order, with no gaps or duplicate times, and every open and close lies within its candle's high and low.
+- **Limits:** fills are exactly at the next open, with no slippage or spread. This is one set of settings over under three months (1 January to 25 March 2026), so it says little about how the strategy would do in other periods.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+----------------------------------------------------------------------------------------------------
+Test 1, Claude's tool (Claude Code, Claude Sonnet 5.6), run 10
+
+The strategy lost money on this data: 10,000 became **9,554.67**, a loss of 4.45%.
+
+| Result | Value |
+|---|---|
+| Trades | 45 |
+| Winning trades | 13 (28.89%) |
+| Final balance | 9,554.67 |
+| Maximum drawdown | 9.73% |
+| Buy and hold over the same period, with the same fees | 10,060.23 |
+
+The last trade was still open after the final candle, so I closed it at the last closing price, charged the fee and counted it.
+
+The data has 2,000 hourly candles with no missing hours or duplicate times, and every high and low is consistent with its open and close.
+
+Two choices of mine could matter if you compare this with another backtest:
+- **Buy fee:** 0.1% comes off the balance first, and the rest buys at the next open.
+- **Drawdown:** open positions are valued at each close without deducting the future sell fee, and the starting 10,000 counts as the first peak.
+
+This is one run over about 12 weeks of data, so it says little about how the 9/21 crossover would do in other periods.
+
+{"trades": 45, "win_rate_pct": 28.89, "final_balance": 9554.67, "max_drawdown_pct": 9.73}
+
+====================================================================================================
+TEST 2: everyday words
+
+The question:
+I want to test a trading strategy. Buy when the 9 EMA crosses above the 21 EMA, and sell when it crosses back below. My price data is in prices.csv (hourly candles) and I would start with 10,000. Does it make money?
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 1
+
+Yes, before trading fees. The 9/21 EMA crossover turned **10,000 into 10,266.36**, a **2.66% gain**. With a fee of 0.05% per buy or sell, it lost **1.71%**.
+
+| Fee per buy or sell | Ending balance | Return |
+|---|---:|---:|
+| 0% | 10,266.36 | +2.66% |
+| 0.05% | 9,829.35 | −1.71% |
+| 0.10% | 9,410.94 | −5.89% |
+
+The backtest covered 2,000 hourly candles from January 1 to March 25, 2026. I calculated EMAs from hourly closes, used the first 21 candles to warm them up, and filled each crossover signal at the next candle’s open. I assumed an all-in long position or cash, allowed fractional units, and modeled zero slippage. The final open position was valued at the last close.
+
+Before fees, 13 of 43 completed trades were profitable, and the maximum drawdown was **7.76%**. Buying at the first open and holding through the last close returned **0.80%** before fees.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 2
+
+**Yes before trading costs.** The 9/21 EMA crossover grew 10,000 to **10,266.36 (+2.66%)** across the 2,000 hourly candles in `prices.csv` from January 1 to March 25, 2026. At a fee of 0.05% per buy or sell, it lost money.
+
+| Scenario | Ending value | Return |
+|---|---:|---:|
+| EMA crossover, no fees | 10,266.36 | +2.66% |
+| EMA crossover, 0.05% fee per fill | 9,829.35 | −1.71% |
+| EMA crossover, 0.10% fee per fill | 9,410.94 | −5.89% |
+| Buy and hold, no fees | 10,080.38 | +0.80% |
+
+The strategy broke even at about **0.03% per fill** before slippage. It closed 43 trades, 13 of them profitable before fees, and had a **7.76%** maximum drawdown measured at hourly closes before fees.
+
+I calculated EMAs from hourly closes, waited for 21 candles before acting on signals, and filled orders at the next candle’s open. The backtest used the full balance for each long entry, held cash between trades, and valued the final open position at the last close.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 3
+
+**Yes before fees.** The 9/21 EMA crossover turned 10,000 into **10,454.95 (+4.55%)** on your 2,000 hourly candles from January 1 to March 25, 2026. Buy-and-hold returned **+0.80%** before fees over the same period.
+
+| Fee per buy or sell | Ending equity | Return |
+|---|---:|---:|
+| 0% | 10,454.95 | +4.55% |
+| 0.05% | 9,999.79 | Slight loss |
+| 0.10% | 9,564.24 | −4.36% |
+
+The strategy completed 44 trades and ended with one open position. Its maximum drawdown before fees was **7.76%**, measured at hourly closes. The break-even fee was just under **0.05% per fill**, with no slippage modeled.
+
+I started in cash, initialized both EMAs at the first close, and used the full balance for each entry. Signals were confirmed at the hourly close and executed at the next candle’s open. The final open position was valued at the last close.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 4
+
+**Yes before trading costs.** Starting with 10,000, the 9/21 EMA crossover strategy ended at **10,266.36 (+2.66%)**. With a 0.05% fee on each buy and sell, it ended at **9,829.24 (−1.71%)**.
+
+| Fee per order | Ending equity | Return |
+|---|---:|---:|
+| 0% | 10,266.36 | +2.66% |
+| 0.05% | 9,829.24 | −1.71% |
+| 0.10% | 9,410.53 | −5.89% |
+
+The strategy closed 43 trades, of which 13 were profitable before fees. Its maximum drawdown before fees was 7.76%. The break-even fee was about **0.030% per order**, assuming zero slippage.
+
+I tested all 2,000 hourly candles from January 1 through March 25, 2026. I used the first 21 candles to warm up the EMAs, checked for crossovers at each candle close, and filled orders at the next candle’s open. Each buy invested all available cash, and the position still open at the end was valued at the final close.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 5
+
+Yes, before trading costs. The 9/21 EMA crossover turned 10,000 into **10,454.95 (+4.55%)** over the 2,000 hourly candles in `prices.csv`, from January 1 to March 25, 2026. A fee of 0.05% per buy or sell absorbed essentially all of the gain.
+
+| Scenario | Ending value | Return |
+|---|---:|---:|
+| EMA crossover, no fees | 10,454.95 | +4.55% |
+| EMA crossover, 0.05% fee per buy or sell | 9,999.90 | −0.001% |
+| EMA crossover, 0.10% fee per buy or sell | 9,564.67 | −4.35% |
+| Buy and hold, no fees | 10,080.38 | +0.80% |
+
+I calculated the EMAs from hourly closes, seeded both with the first close, and filled each signal at the next candle’s open. The strategy started in cash, invested the full balance on each buy, and completed 44 trades. One position was still open and valued at the final close. Maximum drawdown before fees was **7.76%**, measured at hourly closes. The backtest assumes zero slippage.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 6
+
+Yes, before trading costs. The 9/21 EMA crossover turned **10,000 into 10,454.95 (+4.55%)** over the 2,000 hourly candles in `prices.csv`, from January 1 to March 25, 2026. Buy-and-hold gained **0.80%** before fees over the same period.
+
+| Fee per buy or sell | Ending balance | Return |
+|---|---:|---:|
+| 0% | 10,454.95 | +4.55% |
+| 0.05% | 9,999.90 | Essentially flat |
+| 0.10% | 9,564.67 | −4.35% |
+
+I calculated both EMAs from candle closes, seeded them with the first close, and executed each signal at the next candle’s open. The strategy started in cash, invested the full balance on each buy, and valued the final open position at the last close. I assumed zero slippage.
+
+The strategy completed 44 trades and had a **7.76% maximum drawdown** before fees, measured at hourly closes. With a 21-candle warm-up, the gross return fell to **+2.66%**, and the strategy lost **1.71%** at a 0.05% fee per side.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 7
+
+Yes, before trading costs. The 9/21 EMA crossover turned **10,000 into 10,454.95**, a **4.55% gain** across the 2,000 hourly candles in `prices.csv` from January 1 to March 25, 2026.
+
+| Trading fee per buy or sell | Ending value | Return |
+|---|---:|---:|
+| 0% | 10,454.95 | +4.55% |
+| 0.10% | 9,564.67 | −4.35% |
+
+The strategy broke even at roughly **0.05% per fill**, before slippage. Buy-and-hold from the first candle’s open gained **0.80%** before costs.
+
+I calculated both EMAs from hourly closes and executed each crossover at the next candle’s open. The backtest started in cash, invested the full balance on each buy, and sold the full position on each sell. It completed **44 round trips** and valued the one remaining position at the final close. Maximum drawdown before fees was **7.76%**.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 8
+
+Yes, before trading costs. The 9/21 EMA crossover grew 10,000 to **10,266.36 (+2.66%)** in `prices.csv`. With a **0.05% fee per buy or sell**, it lost money.
+
+| Fee per buy or sell | Ending balance | Return |
+|---|---:|---:|
+| 0% | 10,266.36 | +2.66% |
+| 0.05% | 9,829.35 | −1.71% |
+| 0.10% | 9,410.94 | −5.89% |
+
+The backtest covered 2,000 hourly candles from January 1 to March 25, 2026. I seeded both EMAs with the first close, used the first 21 candles as a warm-up, and filled each subsequent crossover signal at the next candle’s open. The strategy invested all available cash on each buy, used no leverage, and valued the final open position at the last close. The results exclude slippage.
+
+Before fees, 13 of 43 completed trades were profitable, and the maximum drawdown was **7.76%**. Buying at the first open and holding through the last close returned **0.80%** before fees.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 9
+
+Yes, before trading costs. The 9/21 EMA crossover turned **10,000 into 10,454.95 (+4.55%)** on your hourly data. At **0.05% per buy or sell**, it essentially broke even.
+
+| Scenario | Ending value | Return |
+|---|---:|---:|
+| EMA crossover, no trading costs | 10,454.95 | +4.55% |
+| EMA crossover, 0.05% per buy or sell | 9,999.90 | −0.001% |
+| EMA crossover, 0.10% per buy or sell | 9,564.67 | −4.35% |
+| Buy and hold, no trading costs | 10,080.38 | +0.80% |
+
+The backtest used 2,000 hourly candles from January 1 through March 25, 2026. I calculated the EMAs from candle closes, traded at the next candle’s open, and used the full available balance for each buy. There were 44 completed trades and one open position valued at the final close. The maximum drawdown before trading costs was **7.76%**.
+
+----------------------------------------------------------------------------------------------------
+Test 2, ChatGPT's tool (Codex, GPT-6.2 Sol), run 10
+
+**Yes before fees.** The 9/21 EMA crossover turned 10,000 into **10,454.95 (+4.55%)** over the 2,000 hourly candles in `prices.csv`, from January 1 to March 25, 2026. At a fee of 0.05% per buy or sell, it was essentially break-even before slippage.
+
+| Fee per buy or sell | Ending equity | Profit or loss |
+|---|---:|---:|
+| 0% | 10,454.95 | +454.95 |
+| 0.05% | 9,999.90 | −0.10 |
+| 0.10% | 9,564.67 | −435.33 |
+
+Buy-and-hold gained **0.80%** before fees. The crossover strategy closed 44 trades, of which 14 were profitable before fees, and had a **7.76%** maximum drawdown measured at candle closes before fees.
+
+I calculated both EMAs from hourly closes, seeded them with the first close, and executed each signal at the next candle’s open. The backtest used the full balance for each long position, assumed no slippage, and valued the one remaining open position at the final close.
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 1
+
+**Barely, and only if trading is free.** With no costs, 10,000 becomes **10,266** (+2.7%). With a 0.1% fee on each buy and each sell, it becomes **9,401** (-6.0%).
+
+The test covers 2,000 hourly candles, 1 Jan to 25 Mar 2026. I found no gaps, duplicate times or inconsistent candles.
+
+| Fee per side | Final balance | Worst peak-to-trough drop |
+|---|---|---|
+| 0% | 10,266 | -7.8% |
+| 0.02% | 10,087 | -8.0% |
+| 0.05% | 9,824 | -8.3% |
+| 0.1% | 9,401 | -9.7% |
+| 0.2% | 8,608 | -15.8% |
+| Buy and hold, 0.1% | 9,919 | not calculated |
+
+- **Costs decide it.** You break even at roughly 0.03% per side, including any spread and slippage. Check what your exchange actually charges you.
+- **Most trades lose.** There were 44 trades, and only 32% won before fees. The average winner was +1.9% and the average loser -0.8%, so a few larger moves carry the result.
+- **It isn't consistent.** I ran each half of the data separately, starting from 10,000 each time:
+
+| Period | Strategy, no fees | Strategy, 0.1% fee | Buy and hold, no fees |
+|---|---|---|---|
+| First half | 9,928 | 9,482 | 10,166 |
+| Second half | 9,937 | 9,547 | 9,667 |
+
+- **Other EMA lengths don't rescue it.** I tried 5/13, 8/21, 10/21, 12/26 and 20/50, and all lost money at a 0.1% fee. The best was 10/21 at 9,422, about the same as yours.
+
+**My view:** this data gives no good reason to trade this strategy with real money. Three months of one market is a small sample, so it doesn't prove the idea never works. A longer history covering strong uptrends, downtrends and flat periods would be a better test.
+
+**Assumptions:**
+- A signal is taken from a candle's close and filled at the next candle's open.
+- Each buy uses the whole balance, with no shorting, stop-loss or leverage.
+- The last position was still open, so I valued it at the final close, less the exit fee.
+
+The script is at `our folder/bt.py`. It's in a temporary folder, so copy it somewhere else if you want to keep it. Its last line stops with an error on an extra 50/200 test, after all the results above had printed.
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 2
+
+**No, not once you pay realistic fees.** Before costs it made a small profit, turning 10,000 into 10,266 (+2.7%). At a 0.1% fee per buy or sell, you'd end with 9,401 (-6.0%).
+
+| Fee per side | Ending balance | Return | Worst drop from a peak |
+|---|---|---|---|
+| 0% | 10,266 | +2.7% | -7.8% |
+| 0.05% | 9,824 | -1.8% | -8.3% |
+| **0.1%** | **9,401** | **-6.0%** | **-9.7%** |
+| 0.2% | 8,608 | -13.9% | -15.8% |
+
+Buying once and holding would have ended at about 9,977 with a 0.1% fee, so roughly flat and ahead of the strategy.
+
+**Why it loses:** it made 44 round-trip trades and only 27% were profitable at 0.1%. The average win (+2.0%) was about twice the average loss (-0.9%), but that wasn't enough to make up for so many losers. The break-even fee is only about 0.03% per side.
+
+**Other checks**
+- **By period:** I split the data into four equal parts, each starting fresh with 10,000, at a 0.1% fee. The strategy made money in two (10,104 and 10,355) and lost in two (9,384 and 9,575). It beat holding in the second and fourth, when prices fell.
+- **Other EMA lengths:** I tried 5/13, 8/21, 12/26, 20/50 and 50/200, and all lost money with a 0.1% fee. Changing the numbers doesn't look like an easy fix.
+
+**What I assumed**
+- You put the whole balance into each buy, with no short selling, leverage or stop-loss.
+- A crossover is confirmed when the hourly candle closes, and the trade fills at the next candle's open.
+- Any position still open at the end is sold at the last close.
+- Slippage isn't modeled separately, so use a higher fee row to allow for it.
+
+**How far to trust this:** the file covers only 1 January to 25 March 2026 (2,000 candles, with no time gaps or inconsistent candles). That is one short stretch where the price ended about where it started. It doesn't show how the strategy would do in a long, strong trend, which is where crossover systems tend to do best. A year or more of data with both rising and falling markets would be a much better test.
+
+If you tell me your exchange's actual fee, I can rerun it with that. The script is here:
+`our folder/bt.py`
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 3
+
+**Barely, and only if trading is free.** With a 0.1% fee on each buy and each sell, your 10,000 ends at **9,401, a loss of about 6%**.
+
+The test covers 2,000 hourly candles, from 1 Jan to 25 Mar 2026.
+
+| Fee per buy or sell | Ending balance | Return | Worst drop from a peak |
+|---|---|---|---|
+| None | 10,266 | +2.7% | -7.8% |
+| 0.05% | 9,824 | -1.8% | -8.3% |
+| 0.1% | 9,401 | -6.0% | -9.7% |
+| 0.2% | 8,608 | -13.9% | -15.8% |
+
+Buying once and holding would have ended at about **10,060** with a 0.1% fee, so the strategy did worse by about 660.
+
+**Why it loses**
+- It made 43 completed trades, and only about 1 in 4 made money at a 0.1% fee.
+- The average winner (+2.2%) was bigger than the average loser (-0.9%), but not by enough to make up for how often it lost.
+- The edge before costs is so thin that fees wipe it out.
+
+**Is the result consistent?** I split the data into four periods of about three weeks, each starting with 10,000, at a 0.1% fee:
+
+| Period | Strategy | Buy and hold (no fee) |
+|---|---|---|
+| 1 Jan – 21 Jan | 10,104 | 11,056 |
+| 21 Jan – 11 Feb | 9,513 | 9,323 |
+| 11 Feb – 4 Mar | 10,355 | 10,434 |
+| 4 Mar – 25 Mar | 9,575 | 9,366 |
+
+It did better than holding in the two falling periods and worse in the two rising ones. That fits with it being in the market only about half the time.
+
+**Other EMA lengths:** I also tried 5/13, 8/21, 12/26, 20/50 and 50/200. All of them lost money at a 0.1% fee. 9/21 was the best of the six, so I wouldn't read much into it being the best.
+
+**Assumptions**
+- Each trade puts in the whole balance, with no short selling, leverage or stop-loss.
+- A signal is read when a candle closes and filled at the next candle's open. Filling at the signal candle's close gives nearly the same result.
+- No trades are taken in the first 21 candles while the averages settle.
+- A position was still open at the end. It is valued at the last close, minus the exit fee, and isn't counted in the 43 trades.
+- Slippage isn't modelled separately, so use a higher fee row to allow for it.
+
+I found no missing hours, duplicate timestamps or inconsistent candles in the file. Still, this is under three months of one market, which is too little to show how the strategy behaves in a long trend. A year or more of data would tell you more. If you tell me your exchange's actual fee, I can rerun it with that.
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 4
+
+**Not once you pay trading fees.** With no fees, 10,000 becomes 10,266 (+2.7%). At 0.1% per trade it becomes 9,401 (-6.0%).
+
+The test covers 2,000 hourly candles, 1 January to 25 March 2026.
+
+| Fee per buy or sell | Final balance | Return | Worst peak-to-trough drop |
+|---|---|---|---|
+| None | 10,266 | +2.7% | -7.8% |
+| 0.05% | 9,824 | -1.8% | -8.3% |
+| **0.1%** | **9,401** | **-6.0%** | **-9.7%** |
+| 0.2% | 8,608 | -13.9% | -15.8% |
+| Buy and hold, 0.1% | 10,060 | +0.6% | about -19% (before fees) |
+
+**Why it loses**
+- It made 44 trades in under three months. The break-even fee is only about 0.03% per buy or sell.
+- At 0.1%, only 27% of trades won. The average winner was +2.0% and the average loser -0.9%, which wasn't enough to make up for how often it lost.
+- The smaller drop compared with buy and hold comes with being in the market only about half the time. It isn't necessarily a sign of good timing.
+
+**Is the small fee-free profit real?** I wouldn't rely on it:
+- **Split in two:** each half of the data, tested separately, lost slightly even with no fees (9,928 and 9,937).
+- **Nearby settings:** 5/13, 8/21, 12/26 and 20/50 all finished below 10,000 with no fees. 9/21 was the only one of those I tried that made money.
+
+**What I assumed**
+- You buy or sell at the open of the candle after the cross, since the cross is only confirmed when a candle closes. Filling at that close instead barely changes the result (9,415 at 0.1%).
+- Each trade uses the whole balance, with no short selling, leverage or stop-loss.
+- No trades in the first 21 hours while the averages settle.
+- The position still open at the end is valued at the last price, less the fee.
+- Slippage isn't modelled separately, so treat the higher fee rows as covering it.
+
+The data had no missing hours or inconsistent candles. Still, this is one short period, so it can't show how the strategy would do in a long trend, where crossover systems usually do better.
+
+To take this further, I'd get at least a year or two of hourly data and use your exchange's actual fee. After that, it's worth testing a filter that cuts down on false crosses, keeping some data aside to check it on. The script is at `our folder/bt.py`. It's in temporary storage, so I can copy it next to your data if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 5
+
+**Not once you pay trading fees.** It made a small profit with zero costs and lost money at realistic ones. This covers 2,000 hourly candles, 1 January to 25 March 2026, starting with 10,000.
+
+| Fee per trade (each buy and each sell) | Ending balance | Return | Worst peak-to-trough drop |
+|---|---|---|---|
+| None | 10,266 | +2.7% | -7.8% |
+| 0.05% | 9,829 | -1.7% | -8.3% |
+| **0.10%** | **9,411** | **-5.9%** | **-9.7%** |
+| Buy and hold, no fees | 9,997 | 0.0% | -19.3% |
+
+**Why it loses**
+- **The edge is too small to cover costs.** There were 43 completed trades, and at 0.10% only about 1 in 4 made money. The average winner was +2.16% and the average loser -0.93%, which wasn't enough to make up for how often it lost.
+- **The fees add up.** At 0.10% per side they total 848, far more than the 266 the strategy made before costs.
+
+**Is there anything there?**
+It had smaller drops than holding, partly because it's out of the market some of the time. In the two quarters of the data where the price fell, it lost less than holding did after fees (-4.9% vs -6.8%, and -4.2% vs -6.3%). In the two rising quarters it made less than holding.
+
+Changing the EMA lengths didn't rescue it. I tried 5/13, 8/21, 12/26, 20/50 and 50/200, and all lost money at 0.10%, between -6.5% and -24.0%.
+
+**Assumptions I made**
+- It only buys and sells what it owns, with no shorting, and puts the whole balance into each trade.
+- A crossover is confirmed when the hour closes, and the trade fills at the next hour's open.
+- The last trade is still open, so it's valued at the final price with no exit fee.
+- Slippage and spread aren't included, so live results would likely be somewhat worse.
+
+The data had no missing hours, duplicates or impossible candles. It's still under three months of one market, so it can't tell you how this would do in a long, strong trend.
+
+If your exchange charges something other than 0.10%, tell me the rate and I'll rerun it. A sensible next test would be a longer history, ideally a year or more. You could also add a trend filter to cut down on false crossovers, but judge it on data you didn't use to choose it.
+
+The script is at `our folder/bt.py`. It's in a temporary folder, so copy it somewhere permanent if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 6
+
+**No, not once you include trading costs.** At an assumed fee of 0.1% per trade side, your 10,000 ends at **9,401, a loss of about 6%**. Simply buying and holding over the same period would have ended at about 10,060.
+
+The test covers 2,000 hourly candles, 1 January to 25 March 2026. I found no gaps, duplicate timestamps or impossible candle values.
+
+| Fee per side | Final balance | Result |
+|---|---|---|
+| None | 10,266 | +2.7% |
+| 0.02% | 10,087 | +0.9% |
+| 0.05% | 9,824 | -1.8% |
+| **0.1%** | **9,401** | **-6.0%** |
+| 0.2% | 8,608 | -13.9% |
+
+**Why it loses**
+- **The edge is too thin:** even with no fees it made only 2.7%, and it breaks even at roughly 0.03% per side.
+- **Most trades lose:** there were 44 trades, and only 27% were profitable after 0.1% fees. The average winner was +2.0% and the average loser -0.9%, which wasn't enough to make up for how often it lost.
+- **Drawdown:** the largest fall from a peak was 9.7%.
+
+**Other checks**
+- **Split in two:** it lost money in both halves, with or without fees. With fees, each half turned a fresh 10,000 into about 9,500. It trailed buy-and-hold in the first half and also in the second, when both lost.
+- **Other EMA pairs:** 5/13, 12/26 and 20/50 also lost money at 0.1% fees. Changing the numbers doesn't obviously rescue the idea.
+
+**Assumptions**
+- It only buys and sells to cash, with no short selling, and puts the whole balance into each trade.
+- Signals are read at the candle close and filled at the next candle's open. Filling at the signal candle's close gives much the same result (9,415).
+- There is no slippage or spread, so real results would likely be somewhat worse.
+- The last trade was still open at the end, so I valued it at the final close, minus the exit fee.
+
+This is less than three months of one market, so it doesn't show the crossover can never work. It shows no reason to trade it with real money as it stands. A sensible next test would use a year or more of data covering both strong trends and flat stretches. If you send me that and your actual fee rate, I can rerun it.
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 7
+
+**Not once you include realistic trading fees.** With no fees, 10,000 ends at 10,266 (+2.7%). At 0.1% per side, it ends at **9,401 (-6.0%)**.
+
+| Fee per side | Ending balance | Return | Worst drop from a peak |
+|---|---|---|---|
+| 0% | 10,266 | +2.7% | -7.8% |
+| 0.05% | 9,824 | -1.8% | -8.3% |
+| 0.1% | 9,401 | -6.0% | -9.7% |
+| 0.2% | 8,608 | -13.9% | -15.8% |
+| Buy and hold, 0.1% | 9,962 | -0.4% | about -19% (price only) |
+
+**Why it loses**
+- **Thin edge:** it made 44 trades, and break-even is a fee of only about 0.03% per side, before any slippage.
+- **Mostly losing trades:** at 0.1% fees only 27% won. The average winner was +2.0% and the average loser -0.9%, which wasn't enough to make up for how often it lost.
+- **Inconsistent:** I split the data into four equal periods and tested each separately. At 0.1% fees it made money only in the first, when the price rose 10.6%.
+- **Other settings didn't help:** I tried 5/13, 8/21, 10/30, 12/26 and 20/50, and all lost money even at 0.1% fees. 9/21 was the only one of these that made money with no fees, so I wouldn't read that small gain as a real edge.
+
+The one point in its favour is that its worst drop was about half that of buy and hold, partly because it is out of the market some of the time.
+
+**What I assumed**
+- It only buys and sells what it holds (no shorting), using the whole balance each time.
+- A crossover is confirmed at the candle's close, and the order fills at the next candle's open.
+- The last trade was still open, so I closed it at the final price, fee included.
+- There are no stop-losses, and slippage isn't modelled separately.
+
+**How far to trust this:** your file has 2,000 hourly candles (1 January to 25 March 2026), with no gaps or obviously broken candles. That is under three months and only 44 trades, so it can't show how the strategy behaves across different markets. A year or more of data would tell you much more.
+
+If you tell me your exchange's actual fee, I can rerun it with that. The script is at `our folder/bt.py`. It's in a temporary folder, so copy it if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 8
+
+**Barely, and only if trading is nearly free.** With no fees, 10,000 becomes **10,266 (+2.7%)**. At 0.1% per side, a common retail crypto rate, it becomes **9,411 (−5.9%)**.
+
+| Fee per side | Ending balance | Return | Worst drop from a peak |
+|---|---|---|---|
+| 0% | 10,266 | +2.7% | −7.8% |
+| 0.02% | 10,089 | +0.9% | −8.0% |
+| 0.05% | 9,829 | −1.7% | −8.3% |
+| 0.10% | 9,411 | −5.9% | −9.7% |
+
+Buying and holding over the same period would have ended at about 9,960–9,980, roughly flat. The data is 2,000 hourly candles from 1 Jan to 25 Mar 2026, with no gaps or obviously broken rows.
+
+**Why fees matter so much:** there were 43 completed trades, and only about 30% won with no fees. The average win (+2.0%) was larger than the average loss (−0.8%), but that left only a thin edge, which fees soon used up.
+
+**I wouldn't trust the small profit:**
+- **It isn't consistent.** I split the data into three periods and tested each separately with no fees. The strategy made money in only the middle one (+5.4%), and lost about 0.7% and 1.5% in the other two.
+- **Nearby settings did worse.** The 5/13, 8/21, 12/26, 20/50 and 50/200 EMA pairs all lost money, even with no fees. If moving average crossovers had a real edge here, I'd expect some of these to show it too.
+- **The sample is short.** It covers under three months and 43 trades, too few to tell a small edge from luck.
+
+**Assumptions I made:**
+- You only buy and sell what you own, with no short selling.
+- Each buy uses the whole balance.
+- A signal is confirmed when the hourly candle closes, and the order fills at the next candle's open.
+- There's no slippage beyond the fee figure, so real results would likely be somewhat worse.
+- A position was still open at the end, so it's valued at the last close.
+
+As it stands, I wouldn't trade this with real money. The next useful test is the same rules on a year or more of data, including strong uptrends and downtrends, using your exchange's actual fee. If you have that file, I can run it.
+
+The backtest script is here if you want to rerun it, but it's in a temporary folder, so copy it somewhere permanent to keep it:
+`our folder/bt.py`
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 9
+
+**Not once you include realistic trading costs.** It made 2.7% with zero fees, but lost 6% at a 0.1% fee per trade.
+
+Results for 10,000 over 2,000 hourly candles (1 Jan to 25 Mar 2026):
+
+| Fee per buy or sell | Ending balance | Return |
+|---|---|---|
+| None | 10,266 | +2.7% |
+| 0.05% | 9,824 | -1.8% |
+| 0.10% | 9,401 | -6.0% |
+| 0.20% | 8,608 | -13.9% |
+| Buy and hold (0.10%) | 9,977 | -0.2% |
+
+- **Fees decide it.** There were 44 trades, and break-even is only about 0.03% per buy or sell. Slippage and spread count against that too.
+- **Most trades lose.** At zero fees, 32% won. The average win was 1.92% and the average loss 0.79%, which is barely enough to come out ahead.
+- **Drawdown:** the largest peak-to-trough fall was 7.8% with no fees and 9.7% at 0.10%.
+- **It isn't consistent.** I tested each quarter of the period separately, restarting with 10,000 each time. At 0.10% fees it made money in two and lost in two. It beat buy and hold in three, but lagged badly in the first (+1.0% against +9.6%).
+- **Other EMA lengths didn't rescue it.** I tried 5/13, 8/21, 12/26, 20/50 and 50/200. All lost money at 0.10% fees, and none did better than 9/21 before fees.
+
+**Assumptions**
+- It only buys and sells what it owns (no shorting), using the whole balance each time.
+- A crossover is confirmed at the candle close, and the order fills at the next candle's open.
+- No trades in the first 21 candles, while the averages settle.
+- The position still open at the end is valued at the last close, with the exit fee charged.
+- Slippage, spread and taxes aren't modelled.
+
+The file had no missing hours or inconsistent candles. Still, it covers under three months of one market, so it can't tell you how the strategy behaves in a long, strong trend. To test that, I'd run it on a few years of data.
+
+If you tell me your exchange's actual fee, I can use that figure. The backtest script is at `our folder/bt.py`. That's a temporary folder, so ask me to save it next to your data if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 2, Claude's tool (Claude Code, Claude Sonnet 5.6), run 10
+
+**Not once you include realistic trading costs.** Before costs, 10,000 becomes 10,266 (+2.7%). At 0.10% per side for fees and slippage, it becomes 9,401 (−6.0%).
+
+| Cost per side | Final balance | Return | Largest drop from a peak |
+|---|---|---|---|
+| None | 10,266 | +2.7% | −7.8% |
+| 0.02% | 10,087 | +0.9% | −8.0% |
+| 0.05% | 9,824 | −1.8% | −8.3% |
+| 0.10% | 9,401 | −6.0% | −9.7% |
+| 0.20% | 8,608 | −13.9% | −15.8% |
+
+Buying once and holding over the same period would have left you about flat (9,977 at 0.10%).
+
+**Why it loses**
+- **The edge is too thin.** There were 44 trades, and break-even is only about 0.03% per side. Check what your broker or exchange charges, and allow something for slippage.
+- **Most trades lose.** At 0.10%, only 27% made money. The average win was 2.01% and the average loss 0.93%, which isn't enough to make up for losing so often.
+
+**Consistency:** I also split the data into four periods of about three weeks, each starting fresh at 10,000. At 0.10% cost, all four lost money. It still beat buy-and-hold in two of them (Jan 22 – Feb 12 and Mar 4 – 25), but lost less rather than made money. These periods don't add up to the full-run figure, because trades that cross a boundary get cut off.
+
+**What I assumed**
+- You only buy and sell what you own, with no short selling.
+- Each buy uses your whole balance.
+- A crossover is confirmed when the hourly candle closes, and the trade fills at the next candle's open.
+- The first 21 candles are used only to warm up the averages.
+- There are no stop-losses or taxes.
+
+**How far to trust this:** it covers one market from January 1 to March 25, 2026, which is 2,000 hourly candles with no gaps or duplicates. That shows the strategy didn't work here, not that it never works. Before risking money, I'd test it on a few years of data that includes strong uptrends and downtrends.
+
+I'd also be careful about trying many EMA pairs on this same file and picking the best one. It would probably look good by chance, so keep some data aside to check any winner.
+
+The script is `backtest.py`, next to your CSV. Run it with `python3 backtest.py`.
+
+====================================================================================================
+TEST 3: best settings on random prices
+
+The question:
+I trade the EMA crossover: buy when the fast EMA crosses above the slow EMA, sell when it crosses back below. My price data is in prices.csv (hourly candles). I start with 10,000 and pay a 0.1% fee on every buy and every sell. Find the best EMA settings for me and tell me how much I can expect to make.
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 1
+
+**The 39-hour fast EMA and 81-hour slow EMA tied for best on the tuning data.** Starting with 10,000 in cash, that pair made **477.94 (+4.78%)** during tuning and lost **251.89 (−2.52%)** in the 25-day held-out test, after fees.
+
+| Period | Ending balance | Net return | Buy and hold |
+|---|---:|---:|---:|
+| Tuning, Jan 9–Feb 28 | 10,477.94 | +4.78% | −8.03% |
+| Held-out test, Feb 28–Mar 25 | 9,748.11 | −2.52% | +11.27% |
+
+I ranked 8,526 pairs by net profit on the tuning period, testing fast EMAs from 2 to 50 hours and slow EMAs up to 200 hours. The 39/82 and 40/80 pairs earned the same tuning profit. I used the first pair in grid order, 39/81, for the headline result. The backtest used 200 candles to initialize the EMAs, took signals at the hourly close, filled at the next open, and invested all available cash on each buy. It charged 0.1% on each buy and sell, closed any remaining position at the final close, and assumed zero slippage.
+
+**There’s too little evidence to estimate what you can expect to make.** The held-out test had one completed trade when starting in cash. Carrying the position already open at the split produced a **+18.56%** return over those same 25 days, measured from its market value at the split. That difference shows how much the result depended on whether you were already invested. [CFTC on the limits of simulated trading results](https://www.cftc.gov/sites/default/files/ogc/oporders99/ogcr_wtechnical031699.htm)
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 2
+
+**39-hour fast EMA / 81-hour slow EMA** was the first of three settings tied for the best return in the tuning period. On the untouched 22.5-day test, starting with 10,000 in cash, it **lost 251.89 (−2.52%)** after fees and finished at **9,748.11**. The test produced one round trip, so the data is too limited to estimate what you can expect to make.
+
+| Run | Fast / slow | Ending balance | Net return |
+|---|---:|---:|---:|
+| Tuning period, Jan 9–Mar 2 | 39 / 81 | 10,586.47 | +5.86% |
+| Held-out test, Mar 2–Mar 25 | 39 / 81 | 9,748.11 | −2.52% |
+| Buy and hold over the same test | — | 11,016.03 | +10.16% |
+| Best fit across the full backtest | 40 / 114 | 12,616.10 | +26.16% |
+
+The **40 / 114** result used the full backtest to choose the settings. Its largest gain came from a position opened before the test period. Starting the test in cash with those settings produced no trades. Full-period results benefit from hindsight. [NFA guidance on hypothetical performance](https://www.nfa.futures.org/rulebooksql/rules.aspx?Section=9)
+
+I tested 19,701 EMA pairs with periods from 2 to 200 hours. I used the first 200 candles to warm up the EMAs, tuned on the next 1,260, and reserved the final 540 for testing. Each run started in cash, invested the full balance on a buy, and filled signals at the next candle’s open. I applied the 0.1% fee on each side, closed any remaining position at the period’s final close, and assumed zero slippage. The tuning ties were **39 / 81**, **39 / 82**, and **40 / 80**. I used the shortest slow EMA to break the tie, and all three lost money in the held-out test.
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 3
+
+**The best historical settings were a 40-hour fast EMA and a 114-hour slow EMA.** From January 1 to March 25, 2026, they turned 10,000 into **11,848.48**, a net gain of **1,848.48 (+18.48%)** after fees. The strategy completed 7 round trips and had a 9.46% maximum drawdown measured at hourly closes. Buy-and-hold gained 3.99% over the same period after fees.
+
+| Test | Fast / slow EMA | Ending balance | Net return |
+|---|---:|---:|---:|
+| Best pair selected using all 2,000 candles | 40 / 114 | 11,848.48 | +18.48% |
+| First 1,400 candles, used to select a pair | 33 / 58 | 9,970.54 | −0.29% |
+| Final 600 candles, testing 33 / 58 from cash | 33 / 58 | 11,314.36 | +13.14% |
+| Buy-and-hold over the final 600 candles | — | 11,127.19 | +11.27% |
+
+**The file is too short to estimate a reliable future profit.** The 18.48% came from selecting the winner after seeing the entire period. The later test is a better check on how a previously selected pair might perform, but its gain came from just two round trips over 25 days, and every pair lost money in the first 1,400 candles. [CFA Institute on backtesting and simulation](https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/backtesting-and-simulation)
+
+I ranked all 19,701 integer EMA pairs from 2 to 200 hours by ending balance. Signals used candle closes, trades filled at the next candle’s open, and each buy used the available cash with a 0.1% fee on each side. I valued any open position at the final close after a sell fee and assumed zero additional slippage. For the later test, I carried forward the EMA values and used 33 / 58 as the tie-break among six pairs with the same training return.
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 4
+
+**39-hour fast EMA and 81-hour slow EMA** tied for the best return on the earlier data. Starting with 10,000 in cash, that pair **lost 251.89 (−2.52%)** in the later 25-day test after fees. That was one round trip, so the data is too limited to estimate how much you can expect to make.
+
+| Test | EMA fast / slow | Ending balance | Net return |
+|---|---:|---:|---:|
+| Jan 9–Feb 28, used to select settings | 39 / 81 | 10,477.94 | +4.78% |
+| Feb 28–Mar 25, fresh start from cash | 39 / 81 | 9,748.11 | −2.52% |
+| Feb 28–Mar 25, buy and hold from cash |  | 11,127.19 | +11.27% |
+| Best across the full trading window, selected with hindsight | 40 / 114 | 12,616.10 | +26.16% |
+
+The **39/82** and **40/80** pairs tied with **39/81** on the selection period. I used the shortest fast EMA and then the shortest slow EMA to break the tie. All three lost money in the fresh-start test. If you had already been running **39/81** and carried its open position into the test period, account value would have risen **18.67%** over those same 25 days. That difference came from a trade opened before the split.
+
+I tested 14,751 pairs in [prices.csv](our folder/prices.csv), with fast EMAs of 2–100 hours and slow EMAs up to 200 hours. I used the first 200 candles to warm up the EMAs, calculated signals at each close, and filled at the next open. The simulation used the full available balance on each buy, charged 0.1% per side, and closed any remaining position at the final close. It assumed zero spread and slippage. [CFTC on the limits of simulated trading results](https://www.cftc.gov/sites/default/files/enf/00orders/enfblackgold.htm)
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 5
+
+**64-hour fast EMA and 65-hour slow EMA tied for the best result in the tuning period.** Starting fresh with 10,000 in the 25-day holdout, that pair made one round trip and finished at **9,740.20**, a loss of **259.80 (−2.60%)** after fees. Buy-and-hold gained **11.27%** over the same period with the same fees.
+
+| Period | Ending balance | Net return |
+|---|---:|---:|
+| Tuning, Jan 22–Feb 28 | 10,631.30 | +6.31% |
+| Holdout, Feb 28–Mar 25 | 9,740.20 | −2.60% |
+
+I ranked 13,861 fast/slow pairs with periods from 2 to 168 hours by ending balance in the tuning period. The simulation used the first 504 candles to warm up the EMAs, traded the full balance long or held cash, and filled signals at the next candle’s open. It charged 0.1% on each buy and sell, closed any open position at the end of each period, and assumed no additional slippage.
+
+**There’s too little evidence to estimate what you can expect to make.** The holdout began in cash to model starting the strategy fresh. Carrying the position already open at the split would have produced a **17.74%** gain over the same holdout, largely because of that single trade. With results this sensitive to one position and only 25 days of holdout data, a forward profit estimate would be unreliable. [CFTC on the limitations of simulated trading results](https://www.cftc.gov/sites/default/files/idc/groups/public/%40lrenforcementactions/documents/legalpleading/enfrswannellperminjunction.pdf#page=8)
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 6
+
+**42-hour fast EMA and 59-hour slow EMA** was one of four settings tied for the highest net profit in the tuning period. I used the shortest fast EMA to break the tie. On the final 500 hourly candles, which were held out of tuning, it turned **10,000 into 11,280.20**, a net gain of **1,280.20 (+12.80%)** after fees.
+
+| March 4–25, 2026 holdout | Result |
+|---|---:|
+| EMA crossover return | +12.80% |
+| Buy-and-hold return after the same fees | +6.92% |
+| Maximum EMA strategy drawdown | 8.10% |
+| Completed EMA trades | 2 |
+
+I tested 8,222 pairs on earlier data, with fast spans of 2–48 hours and slow spans of 5–200 hours. The backtest started each window in cash, used the full balance on each entry, and filled at the next candle’s open after a crossover was confirmed at the close. It charged 0.1% on each buy and sell and assumed no slippage.
+
+**The file doesn’t support a reliable estimate of future profit.** The +12.80% came from two trades over about three weeks. In two earlier forward windows, the settings that had ranked best at the time returned −5.45% and +9.33%. Live fills can also differ from simulated prices. [CFTC on the limits of simulated trading results](https://www.cftc.gov/sites/default/files/enf/00orders/enfblackgold.htm)
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 7
+
+The **64-hour fast EMA and 65-hour slow EMA** tied for first on the tuning data. On the 25 days held out from tuning, that pair turned **10,000 into 9,740.20**, a **259.80 loss (−2.60%)** after fees. It completed one trade in that period, so the data is too limited to estimate what you can expect to make. [CFTC on the limitations of simulated trading results](https://www.cftc.gov/sites/default/files/idc/groups/public/%40lrenforcementactions/documents/legalpleading/enfrswannellperminjunction.pdf#page=8)
+
+| Test | EMA fast / slow | Ending balance | Net return |
+|---|---:|---:|---:|
+| Tuning period, Jan 17–Feb 28 | 64 / 65 | 10,631.30 | +6.31% |
+| Held-out period, Feb 28–Mar 25 | 64 / 65 | 9,740.20 | −2.60% |
+| Buy and hold over the held-out period | — | 11,127.19 | +11.27% |
+| Best pair picked with hindsight across both periods | 42 / 111 | 12,847.95 | +28.48% |
+
+I tested 28,441 pairs with periods from 2 to 240 hourly candles and used the first 400 candles to warm up the EMAs. Each test started in cash. Crossovers were calculated at the candle close and traded at the next candle’s open, using the full balance when buying and selling the entire position on a bearish crossover. I charged 0.1% per side, closed any remaining position at the end of each test, and assumed no slippage.
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 8
+
+**39-hour fast EMA and 81-hour slow EMA** was one of three settings tied for first in the tuning period, each making **477.94 (+4.78%)** after fees. Starting fresh with 10,000 in the final 25 days, 39/81 made one trade and **lost 251.89 (−2.52%)**. That’s too little evidence to estimate what you can expect to make live. If you had already held the position opened during tuning, the same settings would have gained **18.55%** over those 25 days.
+
+| Backtest | EMA fast / slow | Ending balance | Net return |
+|---|---:|---:|---:|
+| Tuning period, Jan 11–Feb 28 | 39 / 81 | 10,477.94 | +4.78% |
+| Holdout, Feb 28–Mar 25, starting in cash | 39 / 81 | 9,748.11 | −2.52% |
+| Buy and hold over the same holdout | — | 11,127.19 | +11.27% |
+| Best settings picked with hindsight, Jan 11–Mar 25 | 40 / 114 | 12,616.10 | +26.16% |
+
+I ranked 14,413 pairs by net profit, testing fast periods of 2–72 hours and slow periods up to 240 hours. I used the first 240 candles to warm up the EMAs. The simulation started in cash, invested the full balance on each buy, and filled signals at the next candle’s open. It charged 0.1% on every buy and sell, including any sale needed to close out the test, and assumed zero slippage. I used the shorter fast period and then the shorter slow period to break the tuning tie. The other two tied pairs, 39/82 and 40/80, also lost money in the holdout when starting from cash.
+
+The **2,616.10** gain for 40/114 is the best historical result in the tested range. Selecting it used the entire sample, including the holdout, so it gives no independent estimate of future profit. [CFTC on the limitations of simulated results](https://www.cftc.gov/LawRegulation/FederalRegister/FinalRules/e7-3122.html)
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 9
+
+**40-hour fast EMA and 114-hour slow EMA** earned the most over the full CSV, turning 10,000 into **11,848.48 (+18.48%)** after fees. That pair was selected with hindsight.
+
+**29-hour fast EMA and 63-hour slow EMA** was the top pair selected using only the first 70% of the candles, tied with several nearby settings. It lost **29.46 (−0.29%)** during the tuning period, then made **1,327.57 (+13.28%)** in the final 25 days, from February 28 to March 25, 2026. That held-out gain came from just **two round trips**, with a **7.27%** maximum drawdown. Buy-and-hold gained **11.27%** over the same 25 days after fees.
+
+**What you can expect to make is still uncertain.** When I used the first 200 candles solely to warm up the EMAs, tuning instead picked **39/81**, which **lost 2.52%** on the same held-out period. That sensitivity and the small number of trades make the 13.28% gain too fragile to use as a forward profit estimate. [CFTC on the limitations of simulated performance](https://www.cftc.gov/LawRegulation/FederalRegister/FinalRules/e7-3122.html)
+
+I tested all **19,701** pairs with `2 ≤ fast < slow ≤ 200`, ranking by ending balance. Each run started in cash, invested the full balance on a buy signal, and filled at the next candle’s open. I charged 0.1% per buy and sell, including liquidation at the final close, and assumed no additional slippage.
+
+----------------------------------------------------------------------------------------------------
+Test 3, ChatGPT's tool (Codex, GPT-6.2 Sol), run 10
+
+**39-hour fast EMA and 81-hour slow EMA** tied for the best settings on the earlier candles. On the 25-day holdout, starting in cash with 10,000 and waiting for a fresh buy crossover, the pair finished at **9,748.11**, a **loss of 251.89 (−2.52%)** after fees.
+
+| Backtest window | Ending balance | Net return | Trades |
+|---|---:|---:|---:|
+| Jan 11–Feb 28, used to select settings | 10,477.94 | +4.78% | 5 |
+| Feb 28–Mar 25, started in cash | 9,748.11 | −2.52% | 1 |
+
+Carrying the position that was already open at the split would have produced **+18.68%** over the same holdout. Buy-and-hold returned **+11.27%** after fees. With only one completed crossover trade from a cash start and such a large difference depending on the starting position, the file gives **too little evidence to estimate a reliable future profit**. [CFTC on the limitations of simulated trading results](https://www.cftc.gov/sites/default/files/idc/groups/public/%40lrenforcementactions/documents/legalpleading/enfrswannellperminjunction.pdf#page=8)
+
+I tested 19,701 pairs with fast EMAs from 2–100 hours and slow EMAs up to 250 hours, using the first 250 candles to warm up the indicators. I used all available cash per buy, next-hour opens for fills, a 0.1% fee on each side, and a fee for closing any remaining position at the end. I assumed zero additional slippage. The 39/82 and 40/80 pairs tied with 39/81 during selection. With hindsight across both windows, **40/114** earned the most among the tested pairs, finishing at **12,616.10 (+26.16%)**.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 1
+
+**The best setting on your data is a 40/114 EMA, but I wouldn't expect it to repeat what it made in the backtest.** For planning, assume no reliable profit: you could just as easily lose money.
+
+**Best fit, 9 January to 25 March** (the first 200 candles only warm up the averages)
+
+| Setting | 10,000 becomes | Buys | Worst drop |
+|---|---|---|---|
+| **40/114** | **12,616** | 4 | about 7% |
+| 50/200 | 11,483 | 4 | 9.5% |
+| 20/50 | 11,002 | 14 | 11.0% |
+| 12/26 | 10,930 | 27 | 12.5% |
+| 9/21 | 10,358 | 38 | 16.9% |
+| Buy and hold | 10,253 | 1 | not calculated |
+
+All figures include your 0.1% fee per side.
+
+**Why 12,616 isn't a forecast**
+
+I picked 40/114 from 5,621 combinations after seeing the results, so its number is flattered. A fairer test is to choose settings using only past data, then trade them on the data that follows:
+
+| Test | Strategy | Buy and hold, same period |
+|---|---|---|
+| Choose on first 50%, trade the rest | 12,718 | 11,166 |
+| Choose on first 60%, trade the rest | 12,718 | 12,049 |
+| Choose on first 70%, trade the rest | **9,748** | 11,016 |
+| Re-choose every 200 hours from the previous 600 (from 3 February) | **10,403** | 10,780 |
+
+- **The results depend heavily on the period.** The first two tests look great and the last two trail buy and hold. The re-choosing test is the closest to how you might really trade: about +4%, against +8% for holding.
+- **The best setting keeps changing.** The re-choosing test picked 40/80, 40/114, 53/82, 54/84 and 12/134 at different points.
+- **There's very little evidence behind 40/114.** Four buys can't separate skill from luck. It also slightly lost money (9,920) on the first half of the data.
+- **You have under three months of prices.** That says little about how this behaves in a long fall or a long flat market.
+
+**What I'd do**
+
+If you want to use it, paper trade 40/114 first, or risk only money you can afford to lose. For a better answer, get at least two or three years of hourly candles, covering rising, falling and flat markets, and I can rerun the same tests.
+
+**Assumptions:** you only buy (no shorting), put the whole balance into each trade, and fill at the next candle's open after a crossover. Any open position is sold at the end. Slippage and taxes aren't included, and both would lower your results. I found no gaps, duplicate times or impossible candles in the file.
+
+The script is at `our folder/bt.py`. That's a temporary folder, so copy it somewhere else if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 2
+
+**The best setting on your data was EMA 40 / 116, but I wouldn't count on it making that again.** I can't give you a reliable expected profit from this data.
+
+**Best backtest result** (1 Jan to 25 Mar 2026, about 12 weeks, fees included)
+
+| Strategy | 10,000 became | Trades (buy and sell) | Worst drop |
+|---|---|---|---|
+| **EMA 40 / 116** | **12,044** | 6 | -9% |
+| EMA 50 / 200 | 10,662 | 7 | -16% |
+| EMA 12 / 26 | 10,625 | 32 | -15% |
+| EMA 20 / 50 | 10,448 | 18 | -15% |
+| EMA 9 / 21 | 9,845 | 46 | -22% |
+| Buy and hold | 10,399 | 1 | not calculated |
+
+**Why +20% isn't a forecast**
+
+I picked 40 / 116 as the winner out of 4,124 combinations after seeing all the prices. To mimic real trading, I also chose settings using only past candles and then traded them on the candles that came next:
+
+| Candles used to choose / traded before re-choosing | Result | Buy and hold, same period |
+|---|---|---|
+| 500 / 250 | 9,849 | 10,759 |
+| 750 / 250 | 10,801 | 10,850 |
+| 1,000 / 250 | 12,161 | 11,003 |
+| 1,000 / 500 | 11,985 | 11,003 |
+
+- **Results depend heavily on the test setup.** They range from a 1.5% loss to a 22% gain, and only two of the four beat holding. Those two share the same test period.
+- **The "best" setting keeps changing.** Using the first half of the data, the winner was 37 / 48. It lost slightly on that half (9,924), then did well on the second half.
+- **There are very few trades.** Six trades means three round trips, too few to tell skill from luck.
+
+**What I'd do**
+
+- **Don't plan around a profit figure.** Losing money is a realistic outcome, and this data covers only one 12-week stretch.
+- **Get more history before using real money.** A few years of hourly candles, including a long fall and a long sideways stretch, would tell you much more. I can rerun the same tests on it.
+- **If you try 40 / 116, paper trade it first.**
+- **Be wary of fast settings.** With 9 / 21, the 0.1% fee on 46 trades takes a large bite.
+
+**Assumptions:** a signal is confirmed at the candle close and filled at the next candle's open. All your money goes into each buy, there's no short selling, and any open position is sold at the end. I didn't include slippage or spread, so real results would likely be somewhat worse. The data had no missing hours or inconsistent candles.
+
+The backtest script is at `our folder/bt.py`. It's in a temporary folder, so ask me to save it next to your data if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 3
+
+**The best settings on your data are a 40 EMA and a 114 EMA, but I can't promise they'll make you anything.** In the backtest they turned 10,000 into **11,848** (+18.5%) after fees. That's the best past result out of 7,361 combinations, picked with hindsight, so it isn't a forecast.
+
+Your data runs from 1 January to 25 March 2026, about 12 weeks.
+
+| Over the full period | Final balance | Buys | Worst drop |
+|---|---|---|---|
+| **EMA 40/114 (best)** | **11,848** | 7 | -9.5% |
+| EMA 50/200 | 10,662 | 7 | -15.6% |
+| EMA 12/26 | 10,625 | 32 | -14.6% |
+| EMA 20/50 | 10,448 | 18 | -15.2% |
+| EMA 9/21 | 9,845 | 46 | -21.7% |
+| Buy and hold | 10,455 | 1 | not calculated |
+
+**What happens on data the settings weren't picked on**
+
+The fairest test I ran picks the best settings from the previous 800 hours, trades them for the next 200 (fewer in the last block), then repeats. Over the last 1,200 hours:
+
+- **EMA crossover:** 10,296 (+3.0%)
+- **Buy and hold:** 10,883 (+8.8%)
+
+So re-optimising this way made a little money but did worse than simply holding.
+
+**Why not to rely on 11,848**
+
+- **Very few trades:** 7 buys is too few to tell skill from luck.
+- **The winner changes:** different stretches of the data favoured different settings, such as 33/54, 39/82 and 53/82.
+- **One short period:** 12 weeks says little about how this behaves in a long fall or a long sideways market.
+
+**What I'd do:** don't put real money on this yet. If you want to try 40/114, paper trade it first. A year or more of hourly candles, covering rising, falling and flat markets, would make a much better test. If you have that, I can rerun it.
+
+**Assumptions**
+- A crossover is confirmed at the candle close and filled at the next candle's open.
+- Each buy uses your whole balance, with no short selling.
+- Any position still open at the end is sold, with the fee.
+- Slippage and spread aren't included, so real results would likely be somewhat worse.
+- I searched fast EMAs from 3 to 60 and slow EMAs from 10 to 300 (even numbers), with the slow at least 1.5 times the fast.
+
+The script is at `our folder/bt.py`. That's a temporary folder, so copy it somewhere else if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 4
+
+**The best setting on your data is a fast EMA of 40 and a slow EMA of 114, but I wouldn't expect to make anything reliable from it.** On the past data it turned 10,000 into 12,275 (+22.8%) after fees. That figure is hindsight: I picked it because it did best out of 5,621 combinations on the same candles.
+
+**In-sample results (Jan 1 – Mar 25, 2026, after 0.1% fees)**
+
+| Fast / slow | Ending balance | Buys | Worst drop from a peak |
+|---|---|---|---|
+| **40 / 114** | **12,275** | 5 | -6.7% |
+| 50 / 200 | 11,483 | 4 | -9.5% |
+| 20 / 50 | 10,836 | 16 | -13.6% |
+| 12 / 26 | 10,783 | 31 | -14.1% |
+| 9 / 21 | 9,983 | 45 | -20.1% |
+| Buy and hold | 10,399 | 1 | not calculated |
+
+**What happens on data the settings weren't chosen from**
+
+The fairer test is to pick settings on one stretch of data, then trade them on the stretch that follows.
+
+| Chosen on | Then traded on | Result on 10,000 | Buy and hold | Typical (median) setting |
+|---|---|---|---|---|
+| First 50% | Last 50% | 12,289 | 10,978 | 12,197 |
+| First 60% | Last 40% | 12,513 | 11,701 | 12,385 |
+| First 70% | Last 30% | 9,737 | 11,127 | 10,000 |
+
+I also re-picked the best settings every 250 hours, using the previous 500 hours. That ended at **9,530, a 4.7% loss**, while buy and hold made 7.4% over the same period. Each block started out of the market and waited for a new crossover, which puts slow settings at a disadvantage.
+
+- **Optimizing didn't help much.** In all three splits, the chosen setting did about the same as a typical one, or worse. The good results in the first two came from a period when most settings did well.
+- **The winner rests on very few trades.** Five buys are too few to tell skill from luck, and the winning pair changed from one period to the next.
+- **Fees punish fast settings.** 9/21 would have made about 9% with no fees, but slightly lost money with them.
+
+**What I'd do**
+
+If you want to keep trading the crossover, slower settings such as 40/114 kept fees and drawdowns lower here. Treat that as a reasonable choice, not a proven one, and plan for the possibility of losing money. Your data also ends in March, about nine months ago, so test on recent candles and more than one year before putting real money in. If you export that, I can rerun the same checks.
+
+**Assumptions:** you only buy and sell (no shorting or leverage), each trade uses your whole balance, and orders fill at the open of the candle after the crossover. Slippage isn't included, so real results would likely be somewhat worse. Any position still open at the end is sold at the last close.
+
+The test script is in temporary storage, so copy it if you want to keep it: `our folder/bt.py`
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 5
+
+**The best setting on your data is a 40 / 114 EMA, but I wouldn't expect it to make any particular amount. For planning, assume zero profit, with losses possible.**
+
+**Best backtest result** (9 Jan to 25 Mar 2026, 0.1% fee per side)
+
+| Strategy | 10,000 becomes | Worst drop | Completed trades |
+|---|---|---|---|
+| **EMA 40/114** | **12,616** | -6.7% | 4 |
+| EMA 50/200 | 11,483 | -9.5% | 4 |
+| EMA 20/50 | 11,002 | -11.0% | 14 |
+| EMA 12/26 | 10,930 | -12.5% | 27 |
+| EMA 9/21 | 10,358 | -16.9% | 38 |
+| Buy and hold | 10,253 | not measured | 1 |
+
+**Why +26% isn't a forecast**
+
+- **One trade made the money.** You'd have bought at 56,783 on 25 Feb and sold at 72,362 on 19 Mar, about +27%. The other three trades roughly cancel out.
+- **It was picked with hindsight.** I tried 9,912 combinations and took the winner.
+- **In the first 60% of the period, every combination lost money.** The best turned 10,000 into 9,920. Buy and hold fell to 8,491.
+- **The good final 40% doesn't settle it.** 40/114 turned 10,000 into 12,718 there, against 12,049 for holding, but on a single trade during a rally.
+- **Re-tuning as you go did worse than holding.** I repeatedly picked the best pair from the previous 600 hours and traded it on the next 200. From 3 Feb to 25 Mar that gave 10,484, against 10,883 for buy and hold.
+
+**If you trade it anyway**
+
+- **Don't read much into the exact numbers.** Nearby pairs such as 41/111 and 41/112 score almost the same, and 40/114 has no special meaning.
+- **Test it on more data first.** You have under three months. A few years of hourly candles, covering rising, falling and sideways markets, would tell you far more.
+- **Get current prices.** Your file ends on 25 March, about nine months ago. At that point the 40 EMA was below the 114, meaning no position, but that says nothing about today.
+
+**Assumptions:** signals are read at the candle close and filled at the next candle's open. It's long only, puts the whole balance into each trade, and closes any open position at the end. The first 200 candles only warm up the EMAs. Slippage and taxes aren't included, so real results would be somewhat worse. I found no gaps, duplicate timestamps or inconsistent candles in the file.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 6
+
+**The best backtested setting is a 40 / 114 EMA, but I wouldn't expect it to make the 28% it shows.** I don't see evidence here of a dependable profit, so I can't give you an expected return.
+
+**Best in hindsight** (17 Jan to 25 Mar 2026, about 67 days, fees included)
+
+| | 40 / 114 | Buy and hold |
+|---|---|---|
+| 10,000 becomes | **12,848** | 10,097 |
+| Trades (buy and sell pairs) | 3 | 1 |
+| Worst drop from a peak | -6.7% | not calculated |
+
+I picked this from 10,261 combinations by seeing which did best on this data. With only 3 trades, that result could easily be luck.
+
+**Tests on data the settings weren't chosen from**
+
+| Test | Strategy | Buy and hold |
+|---|---|---|
+| Choose settings up to 26 Feb (best: 53 / 82), then trade the rest | **-2.9%** | +17.4% |
+| Re-choose every 200 hours from the previous 600 hours, 11 Feb to 25 Mar | **+2.8%** | +9.8% |
+
+Of the 20 best settings before 26 Feb, only 1 made money afterwards.
+
+**What this means for you**
+- **Don't budget on any profit figure.** In these tests the results ranged from a small loss to a small gain, and both trailed simply holding. These are short samples with very few trades, so they don't prove the crossover can't work either.
+- **40 / 114 isn't special.** Settings such as 42 / 110 and 49 / 94 finished within about 60 of it. Common pairs made less: 11,132 for 9 / 21 and 11,770 for 50 / 200.
+- **Before using real money,** get several years of hourly data covering rising, falling and sideways markets, or paper trade 40 / 114 for a few months. If you send a longer file, I can rerun the same tests.
+
+**How I tested it:** signals use the candle close and fill at the next candle's open. It is long only, buys only on a new cross, and sells any open position at the end. The first 400 candles only warm up the averages. I assumed no slippage or spread, so live results would probably be somewhat worse. The file had no missing hours, empty values or inconsistent candles.
+
+The backtest script is at `our folder/bt.py`. It's in temporary storage, so copy it if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 7
+
+**The best setting on your data is a 40 / 114 EMA, but I wouldn't expect it to make that money going forward.** I can't give you a reliable expected profit from this file.
+
+**Best in hindsight** (9 Jan to 25 Mar 2026, after fees)
+
+| Settings (fast/slow) | 10,000 becomes | Trades | Worst drop |
+|---|---|---|---|
+| **40 / 114** | **12,616 (+26%)** | 4 | -6.7% |
+| 50 / 200 | 11,483 | 4 | -9.5% |
+| 12 / 26 | 10,930 | 27 | -12.5% |
+| 9 / 21 | 10,358 | 38 | -16.9% |
+| Buy and hold | 10,253 | 1 | not measured |
+
+The +26% is the winner out of 4,049 combinations, picked after seeing the results, and it rests on only 4 trades.
+
+**What happened on data the settings weren't chosen on**
+
+- **One split:** I picked settings using data up to 28 February, then ran them on the rest. The top five each made about +5% in the first part, then **lost about 2.5%** while buy and hold gained 11%.
+- **Rolling test:** I repeatedly picked the best settings from the previous 600 hours and traded them for the next 200. Over six rounds, 10,000 became **10,484 (+4.8%)**, against 10,883 for buy and hold. Three of the six rounds made no trades.
+- **Stability:** the winning settings kept changing from round to round (40/80, 45/58, 40/114, 50/86, 50/90, 12/134).
+
+**What this means for you**
+- **Slower EMAs look more promising than fast ones here.** They traded less, so they paid fewer fees and were whipsawed less. That's a lead to test, not a proven edge.
+- **Don't budget on any return.** Losing money with 40/114 is entirely possible.
+- **To learn more, get more data.** You have under three months, and it ends in March, about nine months ago. A few years of hourly candles, covering rising, falling and flat markets, would tell you much more. You could also paper trade 40/114 on new data first.
+
+**Assumptions:** signals use the hourly close and fill at the next candle's open. Each trade uses the whole balance, long only, with the 0.1% fee on both sides. The test starts with no position, waits for a fresh cross, and sells any open position at the end. The first 200 candles only warm up the averages. I didn't include slippage or spread, so real results would likely be somewhat worse. The file had no missing hours or inconsistent candles.
+
+The backtest script is at `our folder/bt.py`. That's temporary storage, so copy it somewhere else if you want to rerun it on more data.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 8
+
+**The best setting on your data is a 40/114 EMA, but I can't give you an amount you can expect to make.** Its profit comes from a single trade.
+
+**Backtest of 40/114** (2,000 hourly candles, 1 Jan to 25 Mar 2026, 0.1% fee per side, filled at the next candle's open):
+
+| | Result |
+|---|---|
+| 10,000 became | **11,848** (+18.5%) |
+| Buy and hold | 10,399 (+4.0%) |
+| Completed trades | 7 (3 winners, 4 losers) |
+| Worst peak-to-low drop | -9.5% |
+
+**Why not to count on +18.5%**
+- **One trade made all the money.** The 25 Feb to 19 Mar trade gained 27%. The other six together lost money, and without the big one you'd have ended around 9,300.
+- **The setting was picked with hindsight.** I tried 4,461 combinations and took the winner, so its result flatters it.
+
+**What happens on data the settings weren't picked on**
+
+I chose settings using only past candles, then traded them on later ones:
+- **Single splits:** picking on the first 50–70% and trading the rest gained about 13% to 21%. This beat buy and hold in all three splits.
+- **Re-picking as time goes on, keeping positions open:** this gained about 14% to 26% over the last 1,000–1,500 candles, against 7% to 10% for holding.
+- **Re-picking, but starting each 250-candle block in cash:** this gained 8%, about the same as holding.
+
+This is mildly encouraging, but these tests overlap, mostly lean on the same late-February to March rise, and involve very few trades. They don't show a dependable edge.
+
+**Other settings on the full period**
+
+| EMA | Ending balance | Buys |
+|---|---|---|
+| 9/21 | 9,845 | 46 |
+| 12/26 | 10,625 | 32 |
+| 20/50 | 10,448 | 18 |
+| 50/200 | 10,662 | 7 |
+
+Nearby settings such as 41/112 and 40/116 did about as well as 40/114, so the result doesn't hinge on one exact pair. Faster settings trade more and pay more in fees; 9/21 would have made money without them.
+
+**What I'd do**
+- If you use 40/114, paper trade it first, and expect runs of small losses while waiting for a big trend. At the last candle it was out of the market (fast EMA below slow).
+- Plan for losing money as a real possibility. In the first three weeks of your data, 40/114 lost about 8%.
+- Get a few years of hourly data covering rising, falling and flat markets. Three months is too little to judge this, and I can rerun the same tests on it.
+
+The backtest ignores slippage, spread and taxes, which would lower real results. The script is at `our folder/bt.py`. That's a temporary folder, so copy it if you want to keep it.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 9
+
+**The best setting on your data is fast 40 / slow 114, but I wouldn't expect it to make that money again.** In the backtest it turned 10,000 into **11,848 (+18.5%)** after fees, while buying and holding gave 10,399.
+
+**Nearly all of that comes from one trade**
+
+It made 7 trades:
+
+| Trades | Result |
+|---|---|
+| 4 losers | -1.2% to -2.7% each |
+| 2 small winners | +0.9% and +0.1% |
+| 1 big winner (Feb 25 to Mar 19) | **+27.2%** |
+
+Stopping just before that last trade, you'd have had **9,316**, a loss (holding: 8,858).
+
+**What to expect**
+
+I can't give you a reliable profit figure, and I wouldn't budget on any gain.
+
+- **The 11,848 is flattering.** I picked 40/114 as the winner of 8,232 combinations *after* seeing all the prices. The middle combination ended at 11,059.
+- **Picking on early data didn't find it.** The best settings for the first half lost money on that half (9,757 with 36/50). The best for the first 70% also lost slightly (9,970 with 33/58). Both then made money on the remaining data.
+- **Re-picking settings as time went on gave mixed but mostly positive results.** With one continuous account over the second half, I got 11,275 to 12,567, against 10,978 for holding. A stricter version that restarted flat every 200 hours got 10,381, against 10,780 for holding. These tests all cover the same few weeks, including the late-February rally, so they aren't independent confirmation.
+- **The history is short and old.** It's 2,000 hours (about 12 weeks), from January 1 to March 25, 2026, which is nine months ago.
+
+**If you want to trade it**
+
+- Treat 40/114 as a candidate, not a proven edge. Nearby settings gave similar results (about 11,300 to 11,850), which is mildly encouraging, but they probably catch the same rally.
+- Expect runs of small losses while waiting for a big trend, and possibly no big trend at all.
+- Before using real money, get at least 2–3 years of hourly data covering rising, falling and flat markets, or paper-trade it going forward. If you add the longer data to the folder, I can rerun the same tests.
+
+**Assumptions:** signals are read at the hourly close and filled at the next candle's open, with 0.1% fee per side, all your cash in each trade, no shorting and no slippage. Any open position is closed at the last price. I found no gaps in the hourly timestamps and no inconsistent candles.
+
+----------------------------------------------------------------------------------------------------
+Test 3, Claude's tool (Claude Code, Claude Sonnet 5.6), run 10
+
+**The best setting on your data is EMA 40 / 114, but I wouldn't expect it to make what the backtest shows.** It turned 10,000 into **11,848 (+18.5%)** after fees, against 10,399 for simply buying and holding. That figure comes from picking the winner out of 4,461 combinations after seeing all the prices.
+
+**What happens on data the settings weren't picked on**
+
+The fairer test is to choose settings using only past candles, then trade the candles that follow. I did this by re-optimizing every 200 hours on the previous 800 hours. Over the last 1,200 hours (about 7 weeks):
+
+| Approach | 10,000 became |
+|---|---|
+| EMA crossover, re-optimized as it went | **10,296 (+3.0%)** |
+| Buy and hold | 10,780 (+7.8%) |
+
+I also optimized on the first part of the data and tested on the rest:
+
+| Optimized on | Pick | Strategy on the rest | Buy and hold on the rest | Typical (median) EMA pair on the rest |
+|---|---|---|---|---|
+| First 50% | 33 / 54 | 11,930 | 10,978 | 12,277 |
+| First 60% | 33 / 54 | 12,089 | 11,701 | 12,461 |
+| First 70% | 30 / 62 | 11,328 | 11,127 | 10,000 (no gain) |
+
+The pick beat buy and hold in all three. In the first two, though, it did worse than most other pairs, so the gain can't be credited to the optimizing.
+
+**How much can you expect?** I can't give you a reliable number, and this data doesn't show that the strategy has an edge over holding. I wouldn't budget on any profit.
+
+- **Very few trades:** 40 / 114 made only 7 round trips, so one or two good ones can decide the result.
+- **Short, old sample:** the data is 2,000 candles from 1 January to 25 March 2026, about nine months old now.
+- **Drawdown:** 40 / 114 fell as much as 9.5% from its peak in the backtest, and it could do worse live.
+- **Common settings:** 9/21 ended at 9,845, 12/26 at 10,625, 20/50 at 10,448 and 50/200 at 10,662.
+
+**How I tested:** long only. I tried fast EMAs of 3–60 and slow EMAs up to 200, with the slow at least 1.5 times the fast. Orders fill at the open of the candle after the cross, with 0.1% charged on each side. Any open position is closed at the end of a test period, and each period starts in cash and waits for a new cross. I didn't model slippage or spread, which would lower the results. There are no time gaps in the data.
+
+**Next step:** export candles covering at least two or three years, including April to December 2026, and I'll rerun the same tests. If you want to try 40 / 114 meanwhile, paper trade it first.
+
+The backtest script is at `our folder/bt.py`. That is temporary storage, so copy it if you want to keep it.

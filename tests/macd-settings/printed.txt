@@ -1,0 +1,112 @@
+18,036 settings
+
+Pure chance, two million candles
+  12/26/9  163,277 trades,  81.8 per 1,000 candles  39.3% won  average win 1.29%, loss 0.83%, trade +0.004% (give or take 0.007%)
+  8/17/9   210,121 trades, 105.3 per 1,000 candles  40.3% won  average win 1.11%, loss 0.75%, trade +0.003% (give or take 0.005%)
+  8/17/5   263,499 trades, 132.0 per 1,000 candles  40.9% won  average win 0.97%, loss 0.67%, trade +0.001% (give or take 0.004%)
+  5/13/3   403,323 trades, 202.1 per 1,000 candles  42.9% won  average win 0.75%, loss 0.56%, trade -0.000% (give or take 0.003%)
+  5/35/5   284,087 trades, 142.3 per 1,000 candles  40.7% won  average win 0.92%, loss 0.63%, trade +0.002% (give or take 0.004%)
+  3/10/16  306,375 trades, 153.5 per 1,000 candles  41.4% won  average win 0.88%, loss 0.62%, trade +0.001% (give or take 0.004%)
+  24/52/18  81,503 trades,  40.8 per 1,000 candles  37.1% won  average win 1.95%, loss 1.12%, trade +0.017% (give or take 0.014%)
+
+Currencies, daily, 48,482 candles
+  12/26/9    3,886 trades,  80.2 per 1,000 candles  41.0% won  average win 1.83%, loss 1.20%, trade +0.041% (give or take 0.066%)
+  8/17/9     5,000 trades, 103.1 per 1,000 candles  40.5% won  average win 1.61%, loss 1.10%, trade -0.003% (give or take 0.052%)
+  8/17/5     6,302 trades, 130.0 per 1,000 candles  41.1% won  average win 1.41%, loss 0.99%, trade -0.007% (give or take 0.042%)
+  5/13/3     9,545 trades, 196.9 per 1,000 candles  42.7% won  average win 1.11%, loss 0.84%, trade -0.010% (give or take 0.028%)
+  5/35/5     6,725 trades, 138.7 per 1,000 candles  40.6% won  average win 1.35%, loss 0.94%, trade -0.007% (give or take 0.039%)
+  3/10/16    7,281 trades, 150.2 per 1,000 candles  41.3% won  average win 1.28%, loss 0.94%, trade -0.019% (give or take 0.036%)
+  24/52/18   1,993 trades,  41.1 per 1,000 candles  38.5% won  average win 2.65%, loss 1.63%, trade +0.016% (give or take 0.131%)
+
+Coins, 5 minutes, 420,082 candles
+  12/26/9   33,601 trades,  80.0 per 1,000 candles  37.9% won  average win 0.46%, loss 0.29%, trade -0.006% (give or take 0.006%)
+  8/17/9    43,219 trades, 102.9 per 1,000 candles  38.9% won  average win 0.39%, loss 0.26%, trade -0.005% (give or take 0.005%)
+  8/17/5    54,056 trades, 128.7 per 1,000 candles  39.7% won  average win 0.34%, loss 0.23%, trade -0.003% (give or take 0.004%)
+  5/13/3    81,770 trades, 194.7 per 1,000 candles  41.3% won  average win 0.27%, loss 0.19%, trade -0.003% (give or take 0.003%)
+  5/35/5    58,002 trades, 138.1 per 1,000 candles  39.2% won  average win 0.33%, loss 0.22%, trade -0.004% (give or take 0.004%)
+  3/10/16   62,506 trades, 148.8 per 1,000 candles  40.0% won  average win 0.31%, loss 0.21%, trade -0.003% (give or take 0.004%)
+  24/52/18  16,814 trades,  40.0 per 1,000 candles  36.1% won  average win 0.70%, loss 0.40%, trade -0.003% (give or take 0.013%)
+
+Coins, 15 minutes, 139,762 candles
+  12/26/9   11,056 trades,  79.1 per 1,000 candles  38.7% won  average win 0.82%, loss 0.52%, trade +0.002% (give or take 0.020%)
+  8/17/9    14,294 trades, 102.3 per 1,000 candles  40.1% won  average win 0.70%, loss 0.46%, trade +0.006% (give or take 0.016%)
+  8/17/5    18,008 trades, 128.8 per 1,000 candles  40.4% won  average win 0.60%, loss 0.41%, trade +0.002% (give or take 0.012%)
+  5/13/3    27,760 trades, 198.6 per 1,000 candles  42.2% won  average win 0.45%, loss 0.34%, trade -0.006% (give or take 0.008%)
+  5/35/5    19,343 trades, 138.4 per 1,000 candles  40.2% won  average win 0.57%, loss 0.39%, trade -0.001% (give or take 0.012%)
+  3/10/16   20,909 trades, 149.6 per 1,000 candles  40.9% won  average win 0.54%, loss 0.38%, trade -0.001% (give or take 0.011%)
+  24/52/18   5,417 trades,  38.8 per 1,000 candles  38.2% won  average win 1.26%, loss 0.72%, trade +0.040% (give or take 0.041%)
+
+Coins, 60 minutes, 34,642 candles
+  12/26/9    2,634 trades,  76.0 per 1,000 candles  39.7% won  average win 1.79%, loss 1.15%, trade +0.015% (give or take 0.084%)
+  8/17/9     3,372 trades,  97.3 per 1,000 candles  40.5% won  average win 1.54%, loss 1.01%, trade +0.021% (give or take 0.066%)
+  8/17/5     4,245 trades, 122.5 per 1,000 candles  41.2% won  average win 1.32%, loss 0.88%, trade +0.024% (give or take 0.053%)
+  5/13/3     6,698 trades, 193.3 per 1,000 candles  42.8% won  average win 0.96%, loss 0.72%, trade -0.000% (give or take 0.033%)
+  5/35/5     4,666 trades, 134.7 per 1,000 candles  40.6% won  average win 1.24%, loss 0.84%, trade +0.004% (give or take 0.048%)
+  3/10/16    4,956 trades, 143.1 per 1,000 candles  41.4% won  average win 1.18%, loss 0.80%, trade +0.019% (give or take 0.045%)
+  24/52/18   1,286 trades,  37.1 per 1,000 candles  37.2% won  average win 2.89%, loss 1.60%, trade +0.075% (give or take 0.177%)
+
+The best setting of the first part, what it made then, and what it made afterwards
+  ETH 5m   4/20/4    10,000 ->  22,417, then  5,735   a setting picked blind  8,007   12/26/9: 1,093, then 12,306
+  BTC 5m   12/32/17  10,000 ->  13,531, then 10,682   a setting picked blind  7,694   12/26/9: 7,068, then 8,099
+  ETH 15m  8/60/19   10,000 ->  38,006, then 11,152   a setting picked blind 13,747   12/26/9: 4,845, then 16,379
+  BTC 15m  24/60/20  10,000 ->  15,449, then 10,625   a setting picked blind 10,785   12/26/9: 7,596, then 11,070
+  ETH 60m  7/10/8    10,000 ->  33,746, then  8,253   a setting picked blind  7,004   12/26/9: 11,894, then 5,988
+  BTC 60m  5/10/8    10,000 ->  18,698, then  6,326   a setting picked blind  9,816   12/26/9: 9,232, then 11,514
+  EUR/USD  21/29/11  10,000 ->  23,072, then  8,714   a setting picked blind  8,297   12/26/9: 13,882, then 8,872
+  GBP/USD  23/56/3   10,000 ->  18,512, then  7,808   a setting picked blind  7,712   12/26/9: 10,457, then 9,039
+  USD/JPY  12/25/12  10,000 ->  21,068, then  7,217   a setting picked blind  8,351   12/26/9: 16,868, then 8,210
+  USD/CHF  8/38/13   10,000 ->  19,885, then  7,387   a setting picked blind  7,672   12/26/9: 15,687, then 7,853
+  AUD/USD  19/21/20  10,000 ->  22,470, then 10,620   a setting picked blind  9,674   12/26/9: 13,977, then 7,409
+  USD/CAD  3/11/3    10,000 ->  10,021, then 10,258   a setting picked blind 10,350   12/26/9: 6,834, then 11,464
+  NZD/USD  8/11/17   10,000 ->  26,300, then  8,917   a setting picked blind  8,517   12/26/9: 16,124, then 8,974
+  Currencies, daily: 20,190, then 8,703; picked blind 8,653; 2 of 7 made money afterwards
+  Coins, 5 minutes: 17,974, then 8,209; picked blind 7,851; 1 of 2 made money afterwards
+  Coins, 15 minutes: 26,727, then 10,889; picked blind 12,266; 2 of 2 made money afterwards
+  Coins, 60 minutes: 26,222, then 7,290; picked blind 8,410; 0 of 2 made money afterwards
+
+The currencies with other dividing years: what the best setting made afterwards, and what a blind pick made
+  2004: -4.5%, blind -11.0%
+  2006: -6.1%, blind -7.8%
+  2008: -14.8%, blind -13.9%
+  2010: -5.0%, blind -9.8%
+  2012: -11.8%, blind -10.2%
+  2014: -9.2%, blind -10.9%
+  2016: -6.8%, blind -6.4%
+  2018: -0.8%, blind +0.3%
+  2020: +7.2%, blind +9.6%
+  2022: +8.9%, blind +8.6%
+
+How large a share of the settings made money on the currencies in each stretch of years, before and after fees
+  2000 to 2004: 76.7%, 38.3%
+  2005 to 2009: 45.6%, 20.5%
+  2010 to 2014: 59.4%, 13.1%
+  2015 to 2019: 11.4%, 1.6%
+  2020 to 2026: 76.9%, 9.7%
+
+How many of the 18,036 settings made money: in the first part, in the second, and in both
+  ETH 5m   before fees                 557  2,535      6
+  ETH 5m   after 0.1% on every order      0      0      0
+  BTC 5m   before fees               1,707  1,985    822
+  BTC 5m   after 0.1% on every order      0      0      0
+  ETH 15m  before fees               7,415 16,283  5,978
+  ETH 15m  after 0.1% on every order      0      0      0
+  BTC 15m  before fees               1,807 10,759  1,219
+  BTC 15m  after 0.1% on every order      0      0      0
+  ETH 60m  before fees              11,584    481    289
+  ETH 60m  after 0.1% on every order      0      0      0
+  BTC 60m  before fees               3,940  8,902    907
+  BTC 60m  after 0.1% on every order      0      0      0
+  EUR/USD  before fees              17,882  1,497  1,497
+  EUR/USD  after 0.1% on every order  7,092      0      0
+  GBP/USD  before fees              13,839    233     86
+  GBP/USD  after 0.1% on every order  2,435      0      0
+  USD/JPY  before fees              17,467  1,335  1,335
+  USD/JPY  after 0.1% on every order  7,369      0      0
+  USD/CHF  before fees              14,465    604    205
+  USD/CHF  after 0.1% on every order  2,835      0      0
+  AUD/USD  before fees              15,649  6,173  5,691
+  AUD/USD  after 0.1% on every order  4,541    312    248
+  USD/CAD  before fees                   1 10,950      1
+  USD/CAD  after 0.1% on every order      0     25      0
+  NZD/USD  before fees              11,199  1,323  1,266
+  NZD/USD  after 0.1% on every order  2,015      0      0

@@ -1,0 +1,4 @@
+On random-prices.csv 3,109 of 3,277 pairs made money. The best: 11,797
+Best pair, on the prices it was picked on  average  10,841   made money in 71.2% of 1,000
+The same pair, on new prices               average   9,681   made money in 36.6% of 1,000
+40 and 114, on new prices                  average   9,818   made money in 37.6% of 1,000

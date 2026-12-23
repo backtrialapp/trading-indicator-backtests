@@ -1,0 +1,102 @@
+2,346 settings
+
+Pure chance, a million candles
+  10, 3  30,291 trades,  30.3 per 1,000 candles  36.9% won, 33.5% after fees  average win 2.21%, loss 1.29%, trade +0.003% (give or take 0.025%)
+   7, 3  30,473 trades,  30.5 per 1,000 candles  36.9% won, 33.6% after fees  average win 2.21%, loss 1.29%, trade +0.003% (give or take 0.025%)
+  14, 3  30,209 trades,  30.2 per 1,000 candles  37.0% won, 33.6% after fees  average win 2.21%, loss 1.29%, trade +0.004% (give or take 0.025%)
+   7, 2  54,160 trades,  54.2 per 1,000 candles  37.0% won, 32.7% after fees  average win 1.65%, loss 0.97%, trade +0.002% (give or take 0.014%)
+  10, 2  53,898 trades,  53.9 per 1,000 candles  37.1% won, 32.8% after fees  average win 1.65%, loss 0.97%, trade +0.003% (give or take 0.014%)
+  10, 1  122,419 trades, 122.5 per 1,000 candles  36.6% won, 30.5% after fees  average win 1.10%, loss 0.64%, trade -0.003% (give or take 0.006%)
+  14, 4  19,315 trades,  19.3 per 1,000 candles  36.2% won, 33.7% after fees  average win 2.82%, loss 1.60%, trade -0.002% (give or take 0.039%)
+  20, 4  19,297 trades,  19.3 per 1,000 candles  36.1% won, 33.6% after fees  average win 2.82%, loss 1.60%, trade -0.005% (give or take 0.039%)
+  10, 5  13,706 trades,  13.7 per 1,000 candles  35.6% won, 33.8% after fees  average win 3.37%, loss 1.94%, trade -0.054% (give or take 0.055%)
+
+5 minutes, 420,080 candles
+  10, 3  19,240 trades,  45.8 per 1,000 candles  34.9% won, 22.0% after fees  average win 0.67%, loss 0.35%, trade +0.007% (give or take 0.012%)
+   7, 3  19,628 trades,  46.7 per 1,000 candles  34.7% won, 21.1% after fees  average win 0.65%, loss 0.34%, trade +0.002% (give or take 0.011%)
+  14, 3  19,112 trades,  45.5 per 1,000 candles  35.1% won, 22.7% after fees  average win 0.68%, loss 0.35%, trade +0.010% (give or take 0.012%)
+   7, 2  32,684 trades,  77.8 per 1,000 candles  35.7% won, 19.7% after fees  average win 0.49%, loss 0.26%, trade +0.007% (give or take 0.007%)
+  10, 2  32,386 trades,  77.1 per 1,000 candles  36.0% won, 20.3% after fees  average win 0.50%, loss 0.27%, trade +0.007% (give or take 0.007%)
+  10, 1  64,358 trades, 153.2 per 1,000 candles  37.1% won, 17.5% after fees  average win 0.35%, loss 0.20%, trade +0.007% (give or take 0.003%)
+  14, 4  12,595 trades,  30.0 per 1,000 candles  34.5% won, 23.9% after fees  average win 0.85%, loss 0.43%, trade +0.010% (give or take 0.018%)
+  20, 4  12,597 trades,  30.0 per 1,000 candles  35.2% won, 24.3% after fees  average win 0.85%, loss 0.45%, trade +0.006% (give or take 0.018%)
+  10, 5   9,097 trades,  21.7 per 1,000 candles  34.1% won, 24.5% after fees  average win 1.00%, loss 0.50%, trade +0.012% (give or take 0.024%)
+
+15 minutes, 139,760 candles
+  10, 3   4,519 trades,  32.3 per 1,000 candles  35.5% won, 28.8% after fees  average win 1.49%, loss 0.74%, trade +0.049% (give or take 0.050%)
+   7, 3   4,625 trades,  33.1 per 1,000 candles  34.3% won, 27.8% after fees  average win 1.50%, loss 0.73%, trade +0.033% (give or take 0.049%)
+  14, 3   4,485 trades,  32.1 per 1,000 candles  36.1% won, 29.7% after fees  average win 1.51%, loss 0.77%, trade +0.054% (give or take 0.051%)
+   7, 2   8,205 trades,  58.7 per 1,000 candles  34.6% won, 26.0% after fees  average win 1.08%, loss 0.55%, trade +0.015% (give or take 0.027%)
+  10, 2   8,181 trades,  58.5 per 1,000 candles  35.2% won, 26.8% after fees  average win 1.08%, loss 0.56%, trade +0.017% (give or take 0.027%)
+  10, 1  18,695 trades, 133.8 per 1,000 candles  34.6% won, 23.1% after fees  average win 0.70%, loss 0.38%, trade -0.007% (give or take 0.012%)
+  14, 4   2,942 trades,  21.1 per 1,000 candles  34.9% won, 30.4% after fees  average win 1.93%, loss 0.95%, trade +0.052% (give or take 0.078%)
+  20, 4   2,964 trades,  21.2 per 1,000 candles  35.3% won, 30.8% after fees  average win 1.92%, loss 0.97%, trade +0.051% (give or take 0.077%)
+  10, 5   2,150 trades,  15.4 per 1,000 candles  32.9% won, 29.2% after fees  average win 2.27%, loss 1.13%, trade -0.008% (give or take 0.106%)
+
+60 minutes, 34,640 candles
+  10, 3     966 trades,  27.9 per 1,000 candles  34.5% won, 31.4% after fees  average win 3.46%, loss 1.93%, trade -0.069% (give or take 0.245%)
+   7, 3     960 trades,  27.7 per 1,000 candles  34.4% won, 31.5% after fees  average win 3.45%, loss 1.83%, trade -0.017% (give or take 0.245%)
+  14, 3     976 trades,  28.2 per 1,000 candles  33.5% won, 30.9% after fees  average win 3.56%, loss 1.92%, trade -0.086% (give or take 0.244%)
+   7, 2   1,646 trades,  47.5 per 1,000 candles  34.3% won, 30.7% after fees  average win 2.65%, loss 1.33%, trade +0.033% (give or take 0.140%)
+  10, 2   1,651 trades,  47.7 per 1,000 candles  34.5% won, 31.1% after fees  average win 2.68%, loss 1.36%, trade +0.037% (give or take 0.141%)
+  10, 1   3,823 trades, 110.4 per 1,000 candles  36.1% won, 30.7% after fees  average win 1.64%, loss 0.88%, trade +0.027% (give or take 0.061%)
+  14, 4     624 trades,  18.0 per 1,000 candles  36.7% won, 33.8% after fees  average win 4.12%, loss 2.27%, trade +0.072% (give or take 0.364%)
+  20, 4     628 trades,  18.1 per 1,000 candles  36.1% won, 33.8% after fees  average win 4.21%, loss 2.34%, trade +0.028% (give or take 0.369%)
+  10, 5     426 trades,  12.3 per 1,000 candles  36.4% won, 34.7% after fees  average win 5.32%, loss 2.50%, trade +0.343% (give or take 0.560%)
+
+240 minutes, 8,360 candles
+  10, 3     217 trades,  26.0 per 1,000 candles  40.1% won, 38.2% after fees  average win 6.52%, loss 3.84%, trade +0.313% (give or take 0.956%)
+   7, 3     219 trades,  26.2 per 1,000 candles  38.8% won, 37.0% after fees  average win 6.70%, loss 3.79%, trade +0.283% (give or take 0.956%)
+  14, 3     220 trades,  26.3 per 1,000 candles  39.1% won, 37.3% after fees  average win 6.51%, loss 3.84%, trade +0.206% (give or take 0.942%)
+   7, 2     368 trades,  44.0 per 1,000 candles  37.8% won, 35.9% after fees  average win 5.17%, loss 2.94%, trade +0.122% (give or take 0.610%)
+  10, 2     376 trades,  45.0 per 1,000 candles  36.4% won, 34.8% after fees  average win 5.38%, loss 2.91%, trade +0.107% (give or take 0.599%)
+  10, 1     868 trades, 103.8 per 1,000 candles  35.3% won, 32.7% after fees  average win 3.74%, loss 1.92%, trade +0.079% (give or take 0.259%)
+  14, 4     138 trades,  16.5 per 1,000 candles  37.7% won, 37.0% after fees  average win 9.37%, loss 4.90%, trade +0.475% (give or take 1.666%)
+  20, 4     135 trades,  16.1 per 1,000 candles  37.8% won, 37.8% after fees  average win 9.92%, loss 4.83%, trade +0.740% (give or take 1.730%)
+  10, 5      92 trades,  11.0 per 1,000 candles  44.6% won, 41.3% after fees  average win 11.36%, loss 5.44%, trade +2.046% (give or take 2.430%)
+
+After fees: the best setting of the first year, what it made then, and what it made in the second
+  BTC 5m    36, 6    10,000 ->   1,209, then     876   a setting picked blind      83   10, 3: 2, then 0
+  ETH 5m    42, 6    10,000 ->   1,423, then     503   a setting picked blind      39   10, 3: 1, then 1
+  BTC 15m    6, 6    10,000 ->   5,552, then   4,120   a setting picked blind   2,605   10, 3: 1,220, then 1,428
+  ETH 15m   36, 4.1  10,000 ->   7,682, then   3,488   a setting picked blind   2,295   10, 3: 1,888, then 1,691
+  BTC 60m   49, 5.8  10,000 ->  18,801, then   7,648   a setting picked blind   6,265   10, 3: 4,904, then 4,820
+  ETH 60m   15, 5.8  10,000 ->  22,035, then  11,667   a setting picked blind   6,159   10, 3: 3,468, then 3,798
+  BTC 240m  22, 2.9  10,000 ->  15,182, then   6,531   a setting picked blind   8,809   10, 3: 10,148, then 8,228
+  ETH 240m  37, 3.1  10,000 ->  27,195, then   5,518   a setting picked blind   8,931   10, 3: 11,325, then 6,796
+
+After fees: what 10,000 became in the two years together, and the number of trades
+  BTC 5m   by multiplier: 10 and 1: 0 (31,490), 10 and 2: 0 (15,002), 10 and 3: 0 (8,654), 10 and 4: 0 (5,574), 10 and 5: 2 (3,974), 10 and 6: 15 (2,960)
+  BTC 5m   by length: 5 and 3: 0 (9,048), 7 and 3: 0 (8,806), 10 and 3: 0 (8,654), 14 and 3: 0 (8,644), 20 and 3: 0 (8,612), 50 and 3: 0 (8,444)
+  ETH 5m   by multiplier: 10 and 1: 0 (32,870), 10 and 2: 0 (17,386), 10 and 3: 0 (10,588), 10 and 4: 0 (7,077), 10 and 5: 1 (5,125), 10 and 6: 10 (3,881)
+  ETH 5m   by length: 5 and 3: 0 (11,052), 7 and 3: 0 (10,823), 10 and 3: 0 (10,588), 14 and 3: 0 (10,470), 20 and 3: 0 (10,364), 50 and 3: 0 (10,285)
+  BTC 15m  by multiplier: 10 and 1: 0 (8,903), 10 and 2: 4 (3,793), 10 and 3: 174 (2,088), 10 and 4: 520 (1,322), 10 and 5: 625 (966), 10 and 6: 1,708 (704)
+  BTC 15m  by length: 5 and 3: 68 (2,174), 7 and 3: 93 (2,132), 10 and 3: 174 (2,088), 14 and 3: 270 (2,051), 20 and 3: 423 (2,035), 50 and 3: 356 (2,055)
+  ETH 15m  by multiplier: 10 and 1: 0 (9,793), 10 and 2: 4 (4,390), 10 and 3: 319 (2,433), 10 and 4: 695 (1,630), 10 and 5: 833 (1,186), 10 and 6: 1,509 (886)
+  ETH 15m  by length: 5 and 3: 100 (2,582), 7 and 3: 239 (2,495), 10 and 3: 319 (2,433), 14 and 3: 272 (2,436), 20 and 3: 239 (2,464), 50 and 3: 179 (2,516)
+  BTC 60m  by multiplier: 10 and 1: 178 (1,853), 10 and 2: 2,280 (766), 10 and 3: 2,364 (455), 10 and 4: 5,096 (283), 10 and 5: 7,532 (201), 10 and 6: 11,198 (146)
+  BTC 60m  by length: 5 and 3: 2,585 (453), 7 and 3: 2,019 (455), 10 and 3: 2,364 (455), 14 and 3: 2,180 (459), 20 and 3: 1,949 (465), 50 and 3: 4,562 (450)
+  ETH 60m  by multiplier: 10 and 1: 376 (1,972), 10 and 2: 1,319 (887), 10 and 3: 1,317 (513), 10 and 4: 4,927 (333), 10 and 5: 10,425 (227), 10 and 6: 10,581 (168)
+  ETH 60m  by length: 5 and 3: 3,417 (507), 7 and 3: 2,626 (507), 10 and 3: 1,317 (513), 14 and 3: 1,173 (519), 20 and 3: 1,770 (516), 50 and 3: 1,941 (522)
+  BTC 240m by multiplier: 10 and 1: 5,261 (412), 10 and 2: 5,745 (187), 10 and 3: 8,350 (104), 10 and 4: 6,025 (73), 10 and 5: 12,929 (47), 10 and 6: 7,524 (40)
+  BTC 240m by length: 5 and 3: 7,013 (110), 7 and 3: 8,972 (106), 10 and 3: 8,350 (104), 14 and 3: 6,708 (108), 20 and 3: 7,143 (108), 50 and 3: 7,303 (110)
+  ETH 240m by multiplier: 10 and 1: 3,385 (458), 10 and 2: 5,648 (191), 10 and 3: 7,696 (115), 10 and 4: 11,276 (69), 10 and 5: 25,251 (47), 10 and 6: 23,975 (36)
+  ETH 240m by length: 5 and 3: 9,293 (113), 7 and 3: 6,662 (115), 10 and 3: 7,696 (115), 14 and 3: 7,662 (114), 20 and 3: 9,345 (110), 50 and 3: 12,292 (106)
+
+How many of the 2,346 settings made money: in the first year, in the second, and in both
+  BTC 5m   before fees                 59   453    59
+  BTC 5m   after 0.1% on every order     0     0     0
+  ETH 5m   before fees              2,346 1,982 1,982
+  ETH 5m   after 0.1% on every order     0     0     0
+  BTC 15m  before fees                414 1,587   343
+  BTC 15m  after 0.1% on every order     0     0     0
+  ETH 15m  before fees              1,880 1,580 1,116
+  ETH 15m  after 0.1% on every order     0     0     0
+  BTC 60m  before fees                585 1,282   285
+  BTC 60m  after 0.1% on every order   367    44    13
+  ETH 60m  before fees              1,065 1,175   596
+  ETH 60m  after 0.1% on every order   494   274   195
+  BTC 240m before fees                721   858    76
+  BTC 240m after 0.1% on every order   405   649     0
+  ETH 240m before fees              1,452   846   520
+  ETH 240m after 0.1% on every order 1,245   556   385

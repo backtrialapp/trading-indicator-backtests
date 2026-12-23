@@ -1,0 +1,137 @@
+2,009 settings
+
+Pure chance, four million candles
+   2 with 10/90  248,382 trades  59.5% won  average win 0.94%, loss 1.41%, trade -0.008% (give or take 0.006%)  outside 64.4 times per 1,000
+   7 with 20/80   37,138 trades  62.1% won  average win 2.46%, loss 4.00%, trade +0.009% (give or take 0.042%)  outside 13.5 times per 1,000
+   9 with 25/75   38,760 trades  62.6% won  average win 2.37%, loss 3.97%, trade +0.005% (give or take 0.041%)  outside 16.0 times per 1,000
+   9 with 30/70   67,687 trades  63.4% won  average win 1.75%, loss 3.01%, trade +0.007% (give or take 0.023%)  outside 29.3 times per 1,000
+  14 with 20/80    3,608 trades  59.2% won  average win 7.99%, loss 12.20%, trade -0.254% (give or take 0.455%)  outside 1.3 times per 1,000
+  14 with 30/70   27,535 trades  62.8% won  average win 2.81%, loss 4.73%, trade +0.004% (give or take 0.057%)  outside 13.5 times per 1,000
+  21 with 30/70    9,903 trades  61.9% won  average win 4.85%, loss 7.85%, trade +0.005% (give or take 0.165%)  outside 5.1 times per 1,000
+  21 with 35/65   24,237 trades  63.5% won  average win 2.97%, loss 5.13%, trade +0.016% (give or take 0.065%)  outside 14.4 times per 1,000
+
+Currencies, daily, 49,882 candles
+   2 with 10/90    3,049 trades  60.1% won  average win 1.41%, loss 2.03%, trade +0.036% (give or take 0.087%)  outside 66.1 times per 1,000
+   7 with 20/80      431 trades  65.0% won  average win 3.14%, loss 6.22%, trade -0.137% (give or take 0.595%)  outside 14.0 times per 1,000
+   9 with 25/75      466 trades  65.0% won  average win 3.05%, loss 5.94%, trade -0.099% (give or take 0.545%)  outside 16.2 times per 1,000
+   9 with 30/70      834 trades  62.5% won  average win 2.31%, loss 4.14%, trade -0.113% (give or take 0.302%)  outside 30.0 times per 1,000
+  14 with 20/80       50 trades  60.0% won  average win 11.66%, loss 16.24%, trade +0.498% (give or take 4.973%)  outside 1.9 times per 1,000
+  14 with 30/70      314 trades  66.2% won  average win 3.88%, loss 7.97%, trade -0.119% (give or take 0.816%)  outside 13.3 times per 1,000
+  21 with 30/70      127 trades  60.6% won  average win 6.37%, loss 11.12%, trade -0.514% (give or take 2.048%)  outside 5.6 times per 1,000
+  21 with 35/65      278 trades  64.7% won  average win 4.12%, loss 8.08%, trade -0.180% (give or take 0.917%)  outside 14.5 times per 1,000
+   1 candles after a signal of 14 with 30/70: right 48.4% of 1,291, average -0.010%
+   5 candles after a signal of 14 with 30/70: right 50.6% of 1,291, average -0.030%
+  10 candles after a signal of 14 with 30/70: right 49.9% of 1,291, average -0.062%
+  20 candles after a signal of 14 with 30/70: right 49.3% of 1,284, average -0.067%
+
+Coins, 5 minutes, 420,482 candles
+   2 with 10/90   28,211 trades  60.2% won  average win 0.31%, loss 0.46%, trade +0.004% (give or take 0.008%)  outside 66.6 times per 1,000
+   7 with 20/80    4,265 trades  64.4% won  average win 0.75%, loss 1.53%, trade -0.057% (give or take 0.053%)  outside 14.4 times per 1,000
+   9 with 25/75    4,425 trades  65.2% won  average win 0.75%, loss 1.52%, trade -0.040% (give or take 0.051%)  outside 16.3 times per 1,000
+   9 with 30/70    7,489 trades  64.5% won  average win 0.55%, loss 1.11%, trade -0.037% (give or take 0.030%)  outside 28.8 times per 1,000
+  14 with 20/80      718 trades  62.7% won  average win 2.04%, loss 3.51%, trade -0.030% (give or take 0.309%)  outside 2.5 times per 1,000
+  14 with 30/70    3,211 trades  65.5% won  average win 0.87%, loss 1.85%, trade -0.070% (give or take 0.071%)  outside 13.6 times per 1,000
+  21 with 30/70    1,336 trades  63.8% won  average win 1.50%, loss 2.72%, trade -0.027% (give or take 0.173%)  outside 6.0 times per 1,000
+  21 with 35/65    2,790 trades  65.3% won  average win 0.95%, loss 1.96%, trade -0.059% (give or take 0.082%)  outside 14.1 times per 1,000
+   1 candles after a signal of 14 with 30/70: right 52.1% of 11,431, average -0.003%
+   5 candles after a signal of 14 with 30/70: right 51.8% of 11,431, average -0.006%
+  10 candles after a signal of 14 with 30/70: right 52.2% of 11,431, average -0.007%
+  20 candles after a signal of 14 with 30/70: right 51.6% of 11,430, average -0.019%
+
+Coins, 15 minutes, 140,162 candles
+   2 with 10/90    8,607 trades  60.0% won  average win 0.55%, loss 0.91%, trade -0.033% (give or take 0.026%)  outside 62.9 times per 1,000
+   7 with 20/80    1,326 trades  66.4% won  average win 1.53%, loss 2.80%, trade +0.076% (give or take 0.177%)  outside 13.2 times per 1,000
+   9 with 25/75    1,356 trades  64.7% won  average win 1.50%, loss 2.70%, trade +0.015% (give or take 0.170%)  outside 14.9 times per 1,000
+   9 with 30/70    2,294 trades  64.3% won  average win 1.08%, loss 2.08%, trade -0.051% (give or take 0.101%)  outside 26.6 times per 1,000
+  14 with 20/80      212 trades  63.2% won  average win 4.01%, loss 7.58%, trade -0.254% (give or take 1.181%)  outside 2.3 times per 1,000
+  14 with 30/70    1,030 trades  65.6% won  average win 1.80%, loss 3.20%, trade +0.086% (give or take 0.227%)  outside 13.2 times per 1,000
+  21 with 30/70      415 trades  64.8% won  average win 2.73%, loss 5.19%, trade -0.054% (give or take 0.584%)  outside 6.0 times per 1,000
+  21 with 35/65      916 trades  64.4% won  average win 1.85%, loss 3.29%, trade +0.022% (give or take 0.240%)  outside 14.0 times per 1,000
+   1 candles after a signal of 14 with 30/70: right 50.1% of 3,689, average -0.009%
+   5 candles after a signal of 14 with 30/70: right 52.1% of 3,689, average -0.010%
+  10 candles after a signal of 14 with 30/70: right 52.6% of 3,689, average -0.009%
+  20 candles after a signal of 14 with 30/70: right 52.3% of 3,689, average -0.006%
+
+Coins, 60 minutes, 35,042 candles
+   2 with 10/90    2,107 trades  59.1% won  average win 1.25%, loss 1.90%, trade -0.041% (give or take 0.110%)  outside 62.4 times per 1,000
+   7 with 20/80      341 trades  63.3% won  average win 2.99%, loss 5.75%, trade -0.217% (give or take 0.693%)  outside 15.2 times per 1,000
+   9 with 25/75      342 trades  58.5% won  average win 2.94%, loss 5.21%, trade -0.443% (give or take 0.689%)  outside 17.5 times per 1,000
+   9 with 30/70      600 trades  64.7% won  average win 2.21%, loss 4.13%, trade -0.030% (give or take 0.366%)  outside 28.9 times per 1,000
+  14 with 20/80       52 trades  61.5% won  average win 9.36%, loss 16.66%, trade -0.649% (give or take 4.780%)  outside 3.0 times per 1,000
+  14 with 30/70      271 trades  60.5% won  average win 3.43%, loss 6.22%, trade -0.380% (give or take 0.875%)  outside 15.4 times per 1,000
+  21 with 30/70      109 trades  64.2% won  average win 5.49%, loss 12.27%, trade -0.861% (give or take 2.395%)  outside 7.3 times per 1,000
+  21 with 35/65      231 trades  63.2% won  average win 4.08%, loss 6.77%, trade +0.087% (give or take 1.040%)  outside 15.2 times per 1,000
+   1 candles after a signal of 14 with 30/70: right 48.9% of 1,069, average -0.030%
+   5 candles after a signal of 14 with 30/70: right 49.2% of 1,069, average -0.042%
+  10 candles after a signal of 14 with 30/70: right 53.5% of 1,068, average -0.051%
+  20 candles after a signal of 14 with 30/70: right 52.7% of 1,068, average -0.027%
+
+The best setting of the first years, what it made then, and what it made afterwards
+  EUR/USD  10 with 15/85  10,000 -> 14,597, then  9,458   a setting picked blind  9,248   14 with 30/70: 5,969, then 7,309
+  GBP/USD   3 with 15/85  10,000 -> 18,314, then 12,682   a setting picked blind 10,078   14 with 30/70: 11,700, then 10,553
+  USD/JPY  19 with 24/76  10,000 -> 18,753, then  5,271   a setting picked blind  7,402   14 with 30/70: 15,279, then 9,650
+  USD/CHF  24 with 28/72  10,000 -> 19,847, then 12,972   a setting picked blind 12,621   14 with 30/70: 7,344, then 15,130
+  AUD/USD  27 with 45/55  10,000 -> 26,316, then  7,788   a setting picked blind 10,726   14 with 30/70: 6,328, then 12,380
+  USD/CAD   7 with 33/67  10,000 -> 27,637, then  9,672   a setting picked blind  9,932   14 with 30/70: 6,900, then 8,712
+  NZD/USD   5 with 43/57  10,000 -> 17,757, then  8,746   a setting picked blind 11,416   14 with 30/70: 6,682, then 10,738
+  ETH 5m    3 with 43/57  10,000 -> 36,710, then  6,321   a setting picked blind  8,018   14 with 30/70: 1,338, then 6,615
+  BTC 5m    2 with 32/68  10,000 -> 20,117, then  6,685   a setting picked blind  8,581   14 with 30/70: 7,799, then 7,582
+  ETH 15m  23 with 34/66  10,000 -> 21,261, then  8,146   a setting picked blind  8,157   14 with 30/70: 9,536, then 8,559
+  BTC 15m   8 with 7/93  10,000 -> 21,698, then  4,250   a setting picked blind  8,396   14 with 30/70: 11,261, then 13,076
+  ETH 60m   8 with 38/62  10,000 -> 29,212, then 10,320   a setting picked blind  8,240   14 with 30/70: 4,742, then 7,216
+  BTC 60m   6 with 42/58  10,000 -> 21,280, then  4,001   a setting picked blind  8,205   14 with 30/70: 7,110, then 6,763
+  Currencies, daily: 20,460, then 9,513; picked blind 10,203; 2 of 7 made money afterwards
+  Coins, 5 minutes: 28,413, then 6,503; picked blind 8,299; 0 of 2 made money afterwards
+  Coins, 15 minutes: 21,479, then 6,198; picked blind 8,277; 0 of 2 made money afterwards
+  Coins, 60 minutes: 25,246, then 7,160; picked blind 8,223; 1 of 2 made money afterwards
+
+The currencies again, in other ways: what the best setting made afterwards, and what a blind pick made
+  Divided at 2004: +12.2%, blind +2.2%; 4 of 7 made money
+  Divided at 2005: +33.2%, blind +1.8%; 5 of 7 made money
+  Divided at 2006: +15.4%, blind +0.3%; 5 of 7 made money
+  Divided at 2007: +17.2%, blind +0.5%; 6 of 7 made money
+  Divided at 2008: +13.1%, blind -0.1%; 5 of 7 made money
+  Divided at 2009: -4.5%, blind +2.5%; 2 of 7 made money
+  Divided at 2010: -5.5%, blind +5.8%; 4 of 7 made money
+  Divided at 2011: +7.2%, blind +5.1%; 6 of 7 made money
+  Divided at 2012: -3.1%, blind +2.7%; 3 of 7 made money
+  Divided at 2013: -4.9%, blind +2.0%; 2 of 7 made money
+  Divided at 2014: -2.7%, blind +2.4%; 3 of 7 made money
+  Divided at 2015: +7.8%, blind +7.7%; 4 of 7 made money
+  Divided at 2016: +5.7%, blind +8.2%; 3 of 7 made money
+  Divided at 2017: -7.4%, blind +6.7%; 2 of 7 made money
+  Divided at 2018: -8.2%, blind +5.3%; 2 of 7 made money
+  Divided at 2019: -5.0%, blind +3.7%; 3 of 7 made money
+  Divided at 2020: -6.5%, blind +2.8%; 2 of 7 made money
+  Divided at 2021: -11.2%, blind +1.8%; 1 of 7 made money
+  Divided at 2022: -11.7%, blind +2.2%; 0 of 7 made money
+  Traded the moment RSI goes outside its lines: +7.0%, blind +7.2%; 4 of 7 made money
+  Buying only, never short: -4.4%, blind +0.8%; 3 of 7 made money
+
+How many of the 2,009 settings made money: in the first part, in the second, and in both
+  EUR/USD  before fees                136   242    28
+  EUR/USD  after 0.1% on every order   103    55     1
+  GBP/USD  before fees                326   669   145
+  GBP/USD  after 0.1% on every order   204   537    66
+  USD/JPY  before fees                588   144    27
+  USD/JPY  after 0.1% on every order   462    42     3
+  USD/CHF  before fees                474 1,161   294
+  USD/CHF  after 0.1% on every order   391 1,035   215
+  AUD/USD  before fees                371   964   274
+  AUD/USD  after 0.1% on every order   306   851   240
+  USD/CAD  before fees                620   786   242
+  USD/CAD  after 0.1% on every order   487   641   168
+  NZD/USD  before fees                150   847    52
+  NZD/USD  after 0.1% on every order   115   734    34
+  ETH 5m   before fees                172   428    49
+  ETH 5m   after 0.1% on every order    72   264     5
+  BTC 5m   before fees                303   515   135
+  BTC 5m   after 0.1% on every order    48   194     3
+  ETH 15m  before fees                 92   451    11
+  ETH 15m  after 0.1% on every order    11   206     0
+  BTC 15m  before fees                351   468    60
+  BTC 15m  after 0.1% on every order   220    59     9
+  ETH 60m  before fees                232   437   105
+  ETH 60m  after 0.1% on every order   102   290    26
+  BTC 60m  before fees                337   216    16
+  BTC 60m  after 0.1% on every order   167    91     2

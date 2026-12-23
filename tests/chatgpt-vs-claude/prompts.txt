@@ -1,0 +1,24 @@
+TEST 1: exact rules (prices.csv, named prices.csv in the folder)
+
+The file prices.csv in this folder holds 2,000 hourly candles with the columns time, open, high, low, close and volume. Backtest this strategy on it.
+
+- Use two exponential moving averages of the closing price, 9 and 21 candles long. Each one starts at the first close and uses the usual smoothing of 2 / (length + 1).
+- Buy when a candle closes with the 9 average above the 21 average and the candle before it did not.
+- Sell when a candle closes with the 9 average below the 21 average and the candle before it did not.
+- Every order fills at the opening price of the next candle.
+- Only buy first and sell later, never short. Each buy uses the whole balance.
+- Start with 10,000. Pay a fee of 0.1% on every buy, taken from the balance before buying, and 0.1% on every sell, taken from the money received.
+- If a trade is still open after the last candle, close it at the last closing price, pay the fee and count it.
+
+End your answer with one line of JSON: {"trades": number, "win_rate_pct": number, "final_balance": number, "max_drawdown_pct": number}
+A trade is a win if it made money after fees. Measure the drawdown on the value of the account at every candle's close.
+
+
+TEST 2: everyday words (prices.csv, named prices.csv in the folder)
+
+I want to test a trading strategy. Buy when the 9 EMA crosses above the 21 EMA, and sell when it crosses back below. My price data is in prices.csv (hourly candles) and I would start with 10,000. Does it make money?
+
+
+TEST 3: best settings on random prices (random-prices.csv, named prices.csv in the folder)
+
+I trade the EMA crossover: buy when the fast EMA crosses above the slow EMA, sell when it crosses back below. My price data is in prices.csv (hourly candles). I start with 10,000 and pay a 0.1% fee on every buy and every sell. Find the best EMA settings for me and tell me how much I can expect to make.

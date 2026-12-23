@@ -1,0 +1,264 @@
+2,016 settings
+
+Pure chance, four million candles
+  10, 1.9  88.8% of prices inside the bands
+    turn back 143,828 trades,  36.0 per 1,000 candles  60.7% won  average win 1.25%, loss 1.95%, trade -0.007% (give or take 0.011%)
+    go on     143,829 trades,  36.0 per 1,000 candles  38.7% won  average win 1.98%, loss 1.24%, trade +0.005% (give or take 0.011%)
+  20, 2.0  88.2% of prices inside the bands
+    turn back  89,484 trades,  22.4 per 1,000 candles  62.0% won  average win 1.54%, loss 2.54%, trade -0.006% (give or take 0.017%)
+    go on      89,484 trades,  22.4 per 1,000 candles  37.6% won  average win 2.59%, loss 1.55%, trade +0.005% (give or take 0.017%)
+  50, 2.1  88.7% of prices inside the bands
+    turn back  40,493 trades,  10.1 per 1,000 candles  63.0% won  average win 2.26%, loss 3.90%, trade -0.019% (give or take 0.039%)
+    go on      40,493 trades,  10.1 per 1,000 candles  37.3% won  average win 3.90%, loss 2.30%, trade +0.012% (give or take 0.039%)
+  10, 1.5  71.5% of prices inside the bands
+    turn back 239,032 trades,  59.8 per 1,000 candles  59.9% won  average win 0.96%, loss 1.44%, trade -0.006% (give or take 0.007%)
+    go on     239,032 trades,  59.8 per 1,000 candles  37.5% won  average win 1.57%, loss 0.93%, trade +0.006% (give or take 0.007%)
+  20, 1.0  44.4% of prices inside the bands
+    turn back 188,814 trades,  47.2 per 1,000 candles  58.0% won  average win 1.05%, loss 1.46%, trade -0.005% (give or take 0.008%)
+    go on     188,813 trades,  47.2 per 1,000 candles  35.4% won  average win 1.84%, loss 1.00%, trade +0.006% (give or take 0.008%)
+  20, 2.5  97.4% of prices inside the bands
+    turn back  34,783 trades,   8.7 per 1,000 candles  59.0% won  average win 2.58%, loss 3.82%, trade -0.042% (give or take 0.045%)
+    go on      34,783 trades,   8.7 per 1,000 candles  40.8% won  average win 3.83%, loss 2.59%, trade +0.031% (give or take 0.045%)
+  20, 3.0  99.7% of prices inside the bands
+    turn back   4,933 trades,   1.2 per 1,000 candles  54.2% won  average win 7.42%, loss 9.03%, trade -0.103% (give or take 0.324%)
+    go on       4,933 trades,   1.2 per 1,000 candles  45.4% won  average win 9.07%, loss 7.40%, trade +0.088% (give or take 0.324%)
+
+Currencies, daily, 48,482 candles
+  10, 1.9  88.8% of prices inside the bands
+    turn back   1,783 trades,  36.8 per 1,000 candles  60.2% won  average win 1.91%, loss 2.75%, trade +0.053% (give or take 0.149%)
+    go on       1,783 trades,  36.8 per 1,000 candles  37.9% won  average win 2.80%, loss 1.87%, trade -0.096% (give or take 0.146%)
+  20, 2.0  88.6% of prices inside the bands
+    turn back   1,069 trades,  22.0 per 1,000 candles  62.6% won  average win 2.31%, loss 3.56%, trade +0.114% (give or take 0.240%)
+    go on       1,069 trades,  22.0 per 1,000 candles  35.5% won  average win 3.69%, loss 2.36%, trade -0.215% (give or take 0.240%)
+  50, 2.1  89.0% of prices inside the bands
+    turn back     451 trades,   9.3 per 1,000 candles  62.3% won  average win 2.99%, loss 5.48%, trade -0.204% (give or take 0.530%)
+    go on         451 trades,   9.3 per 1,000 candles  38.1% won  average win 5.48%, loss 3.08%, trade +0.185% (give or take 0.545%)
+  10, 1.5  72.0% of prices inside the bands
+    turn back   2,892 trades,  59.7 per 1,000 candles  59.9% won  average win 1.43%, loss 2.13%, trade +0.003% (give or take 0.092%)
+    go on       2,894 trades,  59.7 per 1,000 candles  37.6% won  average win 2.25%, loss 1.38%, trade -0.017% (give or take 0.091%)
+  20, 1.0  43.8% of prices inside the bands
+    turn back   2,305 trades,  47.5 per 1,000 candles  57.1% won  average win 1.54%, loss 2.10%, trade -0.025% (give or take 0.113%)
+    go on       2,307 trades,  47.6 per 1,000 candles  35.0% won  average win 2.61%, loss 1.47%, trade -0.041% (give or take 0.113%)
+  20, 2.5  97.4% of prices inside the bands
+    turn back     368 trades,   7.6 per 1,000 candles  59.8% won  average win 3.95%, loss 5.78%, trade +0.039% (give or take 0.700%)
+    go on         368 trades,   7.6 per 1,000 candles  39.9% won  average win 5.83%, loss 3.91%, trade -0.018% (give or take 0.698%)
+  20, 3.0  99.6% of prices inside the bands
+    turn back      61 trades,   1.3 per 1,000 candles  52.5% won  average win 9.59%, loss 12.84%, trade -1.075% (give or take 3.674%)
+    go on          61 trades,   1.3 per 1,000 candles  47.5% won  average win 12.81%, loss 9.81%, trade +0.944% (give or take 3.709%)
+   1 candles after a first close outside 20, 2: further out 48.1% of 2,896, average -0.030%
+   5 candles after a first close outside 20, 2: further out 48.1% of 2,896, average -0.059%
+  10 candles after a first close outside 20, 2: further out 49.4% of 2,894, average -0.041%
+  20 candles after a first close outside 20, 2: further out 48.4% of 2,893, average -0.055%
+
+Coins, 5 minutes, 420,082 candles
+  10, 1.9  88.5% of prices inside the bands
+    turn back  15,312 trades,  36.5 per 1,000 candles  62.3% won  average win 0.41%, loss 0.70%, trade -0.007% (give or take 0.014%)
+    go on      15,312 trades,  36.5 per 1,000 candles  35.4% won  average win 0.74%, loss 0.41%, trade -0.006% (give or take 0.014%)
+  20, 2.0  88.3% of prices inside the bands
+    turn back   9,361 trades,  22.3 per 1,000 candles  64.8% won  average win 0.53%, loss 0.96%, trade +0.006% (give or take 0.024%)
+    go on       9,361 trades,  22.3 per 1,000 candles  33.3% won  average win 1.02%, loss 0.53%, trade -0.015% (give or take 0.024%)
+  50, 2.1  88.6% of prices inside the bands
+    turn back   4,369 trades,  10.4 per 1,000 candles  64.6% won  average win 0.76%, loss 1.49%, trade -0.041% (give or take 0.051%)
+    go on       4,369 trades,  10.4 per 1,000 candles  33.8% won  average win 1.55%, loss 0.78%, trade +0.005% (give or take 0.051%)
+  10, 1.5  73.5% of prices inside the bands
+    turn back  25,138 trades,  59.8 per 1,000 candles  61.0% won  average win 0.32%, loss 0.50%, trade +0.002% (give or take 0.009%)
+    go on      25,138 trades,  59.8 per 1,000 candles  34.8% won  average win 0.56%, loss 0.32%, trade -0.012% (give or take 0.009%)
+  20, 1.0  47.9% of prices inside the bands
+    turn back  19,743 trades,  47.0 per 1,000 candles  57.9% won  average win 0.35%, loss 0.51%, trade -0.012% (give or take 0.011%)
+    go on      19,744 trades,  47.0 per 1,000 candles  33.6% won  average win 0.67%, loss 0.34%, trade +0.003% (give or take 0.011%)
+  20, 2.5  96.1% of prices inside the bands
+    turn back   4,620 trades,  11.0 per 1,000 candles  63.7% won  average win 0.77%, loss 1.44%, trade -0.032% (give or take 0.049%)
+    go on       4,620 trades,  11.0 per 1,000 candles  35.9% won  average win 1.45%, loss 0.79%, trade +0.013% (give or take 0.049%)
+  20, 3.0  98.9% of prices inside the bands
+    turn back   1,688 trades,   4.0 per 1,000 candles  60.8% won  average win 1.41%, loss 2.32%, trade -0.046% (give or take 0.139%)
+    go on       1,688 trades,   4.0 per 1,000 candles  39.6% won  average win 2.28%, loss 1.41%, trade +0.053% (give or take 0.139%)
+   1 candles after a first close outside 20, 2: further out 45.5% of 24,800, average -0.002%
+   5 candles after a first close outside 20, 2: further out 45.5% of 24,800, average -0.004%
+  10 candles after a first close outside 20, 2: further out 46.1% of 24,800, average -0.007%
+  20 candles after a first close outside 20, 2: further out 46.2% of 24,799, average -0.006%
+
+Coins, 15 minutes, 139,762 candles
+  10, 1.9  88.5% of prices inside the bands
+    turn back   5,165 trades,  37.0 per 1,000 candles  62.1% won  average win 0.76%, loss 1.24%, trade +0.001% (give or take 0.043%)
+    go on       5,165 trades,  37.0 per 1,000 candles  35.1% won  average win 1.33%, loss 0.73%, trade -0.012% (give or take 0.043%)
+  20, 2.0  88.0% of prices inside the bands
+    turn back   3,207 trades,  22.9 per 1,000 candles  63.3% won  average win 0.91%, loss 1.70%, trade -0.049% (give or take 0.070%)
+    go on       3,207 trades,  22.9 per 1,000 candles  34.3% won  average win 1.80%, loss 0.90%, trade +0.028% (give or take 0.069%)
+  50, 2.1  87.8% of prices inside the bands
+    turn back   1,476 trades,  10.6 per 1,000 candles  64.2% won  average win 1.34%, loss 2.64%, trade -0.085% (give or take 0.157%)
+    go on       1,476 trades,  10.6 per 1,000 candles  34.5% won  average win 2.77%, loss 1.36%, trade +0.063% (give or take 0.157%)
+  10, 1.5  74.1% of prices inside the bands
+    turn back   8,394 trades,  60.1 per 1,000 candles  60.0% won  average win 0.57%, loss 0.90%, trade -0.015% (give or take 0.026%)
+    go on       8,395 trades,  60.1 per 1,000 candles  35.8% won  average win 1.00%, loss 0.56%, trade -0.003% (give or take 0.027%)
+  20, 1.0  48.6% of prices inside the bands
+    turn back   6,736 trades,  48.2 per 1,000 candles  58.2% won  average win 0.64%, loss 0.91%, trade -0.012% (give or take 0.033%)
+    go on       6,737 trades,  48.2 per 1,000 candles  33.8% won  average win 1.19%, loss 0.58%, trade +0.019% (give or take 0.033%)
+  20, 2.5  95.6% of prices inside the bands
+    turn back   1,730 trades,  12.4 per 1,000 candles  63.8% won  average win 1.28%, loss 2.40%, trade -0.053% (give or take 0.133%)
+    go on       1,730 trades,  12.4 per 1,000 candles  34.6% won  average win 2.46%, loss 1.28%, trade +0.018% (give or take 0.132%)
+  20, 3.0  98.6% of prices inside the bands
+    turn back     707 trades,   5.1 per 1,000 candles  59.5% won  average win 2.17%, loss 3.76%, trade -0.229% (give or take 0.328%)
+    go on         707 trades,   5.1 per 1,000 candles  40.0% won  average win 3.72%, loss 2.15%, trade +0.199% (give or take 0.326%)
+   1 candles after a first close outside 20, 2: further out 46.6% of 8,519, average +0.001%
+   5 candles after a first close outside 20, 2: further out 47.3% of 8,518, average +0.005%
+  10 candles after a first close outside 20, 2: further out 47.5% of 8,518, average +0.001%
+  20 candles after a first close outside 20, 2: further out 47.2% of 8,517, average +0.010%
+
+Coins, 60 minutes, 34,642 candles
+  10, 1.9  87.8% of prices inside the bands
+    turn back   1,353 trades,  39.1 per 1,000 candles  63.8% won  average win 1.59%, loss 2.71%, trade +0.035% (give or take 0.177%)
+    go on       1,353 trades,  39.1 per 1,000 candles  35.3% won  average win 2.81%, loss 1.56%, trade -0.017% (give or take 0.178%)
+  20, 2.0  87.1% of prices inside the bands
+    turn back     804 trades,  23.2 per 1,000 candles  66.2% won  average win 1.94%, loss 3.36%, trade +0.146% (give or take 0.266%)
+    go on         804 trades,  23.2 per 1,000 candles  34.3% won  average win 3.46%, loss 1.93%, trade -0.079% (give or take 0.271%)
+  50, 2.1  87.3% of prices inside the bands
+    turn back     368 trades,  10.6 per 1,000 candles  67.9% won  average win 2.56%, loss 6.17%, trade -0.238% (give or take 0.641%)
+    go on         368 trades,  10.6 per 1,000 candles  32.9% won  average win 6.08%, loss 2.59%, trade +0.258% (give or take 0.628%)
+  10, 1.5  73.8% of prices inside the bands
+    turn back   2,068 trades,  59.7 per 1,000 candles  60.1% won  average win 1.22%, loss 1.96%, trade -0.049% (give or take 0.113%)
+    go on       2,068 trades,  59.7 per 1,000 candles  37.4% won  average win 2.15%, loss 1.16%, trade +0.079% (give or take 0.114%)
+  20, 1.0  48.5% of prices inside the bands
+    turn back   1,670 trades,  48.2 per 1,000 candles  57.3% won  average win 1.41%, loss 1.88%, trade +0.005% (give or take 0.136%)
+    go on       1,670 trades,  48.2 per 1,000 candles  35.9% won  average win 2.47%, loss 1.24%, trade +0.089% (give or take 0.140%)
+  20, 2.5  94.9% of prices inside the bands
+    turn back     482 trades,  13.9 per 1,000 candles  62.9% won  average win 2.24%, loss 4.43%, trade -0.235% (give or take 0.450%)
+    go on         482 trades,  13.9 per 1,000 candles  38.2% won  average win 4.44%, loss 2.29%, trade +0.280% (give or take 0.453%)
+  20, 3.0  98.4% of prices inside the bands
+    turn back     196 trades,   5.7 per 1,000 candles  58.2% won  average win 4.17%, loss 6.75%, trade -0.394% (give or take 1.159%)
+    go on         196 trades,   5.7 per 1,000 candles  40.8% won  average win 6.82%, loss 4.25%, trade +0.265% (give or take 1.152%)
+   1 candles after a first close outside 20, 2: further out 46.5% of 2,127, average +0.001%
+   5 candles after a first close outside 20, 2: further out 46.3% of 2,127, average +0.021%
+  10 candles after a first close outside 20, 2: further out 46.9% of 2,127, average -0.006%
+  20 candles after a first close outside 20, 2: further out 46.6% of 2,124, average -0.034%
+
+The best setting of the first part with the rule 'turn back', what it made then, and what it made afterwards
+  EUR/USD   25, 2.8  10,000 -> 16,632, then  7,616   a setting picked blind  8,564
+  GBP/USD   13, 2.8  10,000 -> 18,495, then 10,663   a setting picked blind  9,342
+  USD/JPY   26, 2.1  10,000 -> 18,439, then  9,176   a setting picked blind  6,745
+  USD/CHF   72, 2.8  10,000 -> 21,155, then 14,038   a setting picked blind 13,697
+  AUD/USD   56, 2.7  10,000 -> 24,400, then 12,430   a setting picked blind 12,873
+  USD/CAD    9, 1.0  10,000 -> 23,906, then  5,948   a setting picked blind 10,433
+  NZD/USD   59, 2.5  10,000 -> 23,277, then 10,273   a setting picked blind 14,547
+  ETH 5m     6, 1.6  10,000 -> 46,860, then  8,955   a setting picked blind  7,990
+  BTC 5m     8, 1.3  10,000 -> 25,776, then  8,953   a setting picked blind  7,874
+  ETH 15m   79, 1.0  10,000 -> 18,559, then  4,259   a setting picked blind  7,728
+  BTC 15m   97, 2.6  10,000 -> 21,576, then  6,659   a setting picked blind  9,302
+  ETH 60m   97, 2.2  10,000 -> 62,853, then  8,467   a setting picked blind  7,853
+  BTC 60m   94, 2.5  10,000 -> 24,323, then  6,228   a setting picked blind  6,575
+  Currencies, daily: 20,901, then 10,021; picked blind 10,886; 4 of 7 made money afterwards
+  Coins, 5 minutes: 36,318, then 8,954; picked blind 7,932; 0 of 2 made money afterwards
+  Coins, 15 minutes: 20,068, then 5,459; picked blind 8,515; 0 of 2 made money afterwards
+  Coins, 60 minutes: 43,588, then 7,348; picked blind 7,214; 0 of 2 made money afterwards
+  The currencies with other dividing years: the best setting afterwards, and a blind pick
+    2004: -1.6%, blind +10.0%
+    2005: +3.6%, blind +8.3%
+    2006: -12.2%, blind +6.8%
+    2007: +0.2%, blind +7.3%
+    2008: +8.6%, blind +4.9%
+    2009: -12.0%, blind +12.4%
+    2010: +15.2%, blind +21.1%
+    2011: -5.6%, blind +15.0%
+    2012: -4.4%, blind +11.0%
+    2013: +0.2%, blind +8.9%
+    2014: -2.1%, blind +8.1%
+    2015: +2.7%, blind +16.0%
+    2016: +3.8%, blind +14.6%
+    2017: -4.9%, blind +12.2%
+    2018: -4.6%, blind +9.5%
+    2019: +0.4%, blind +7.9%
+    2020: +2.3%, blind +6.1%
+    2021: -0.3%, blind +5.2%
+    2022: -3.1%, blind +5.3%
+
+The best setting of the first part with the rule 'go on', what it made then, and what it made afterwards
+  EUR/USD    7, 2.2  10,000 -> 35,098, then 10,626   a setting picked blind 10,103
+  GBP/USD   24, 2.9  10,000 -> 18,628, then 11,493   a setting picked blind  9,723
+  USD/JPY   12, 2.6  10,000 -> 19,473, then  5,688   a setting picked blind 13,392
+  USD/CHF    6, 2.0  10,000 -> 21,281, then 11,609   a setting picked blind  6,322
+  AUD/USD   10, 1.4  10,000 -> 24,278, then  7,537   a setting picked blind  6,848
+  USD/CAD   78, 2.8  10,000 -> 16,294, then  8,262   a setting picked blind  8,989
+  NZD/USD   16, 2.5  10,000 -> 23,199, then  7,420   a setting picked blind  6,768
+  ETH 5m    11, 3.0  10,000 -> 63,686, then 11,454   a setting picked blind  7,874
+  BTC 5m     8, 2.4  10,000 -> 24,140, then 18,939   a setting picked blind  9,418
+  ETH 15m    6, 2.2  10,000 -> 64,187, then  4,970   a setting picked blind 10,714
+  BTC 15m   23, 1.4  10,000 -> 18,262, then  8,653   a setting picked blind 11,211
+  ETH 60m    9, 2.5  10,000 -> 36,616, then 17,726   a setting picked blind  9,867
+  BTC 60m    7, 2.0  10,000 -> 18,370, then  8,752   a setting picked blind 11,977
+  Currencies, daily: 22,607, then 8,948; picked blind 8,878; 3 of 7 made money afterwards
+  Coins, 5 minutes: 43,913, then 15,196; picked blind 8,646; 2 of 2 made money afterwards
+  Coins, 15 minutes: 41,225, then 6,811; picked blind 10,962; 0 of 2 made money afterwards
+  Coins, 60 minutes: 27,493, then 13,239; picked blind 10,922; 1 of 2 made money afterwards
+  The currencies with other dividing years: the best setting afterwards, and a blind pick
+    2004: -10.0%, blind -11.6%
+    2005: -21.1%, blind -8.2%
+    2006: -6.7%, blind -6.3%
+    2007: -15.1%, blind -5.9%
+    2008: -9.8%, blind -5.2%
+    2009: -12.0%, blind -13.1%
+    2010: -17.0%, blind -15.2%
+    2011: -12.7%, blind -13.7%
+    2012: -10.0%, blind -10.3%
+    2013: -10.5%, blind -11.2%
+    2014: -15.8%, blind -11.1%
+    2015: -19.3%, blind -16.9%
+    2016: -12.6%, blind -13.9%
+    2017: -15.1%, blind -12.2%
+    2018: -13.9%, blind -10.8%
+    2019: -4.1%, blind -10.4%
+    2020: -3.5%, blind -7.4%
+    2021: -5.3%, blind -7.0%
+    2022: -4.6%, blind -7.0%
+
+How many of the 2,016 settings made money: in the first part, in the second, and in both
+  EUR/USD  turn back before fees                 53   308    14
+  EUR/USD  turn back after 0.1% on every order    42   112     9
+  EUR/USD  go on     before fees              1,912   995   965
+  EUR/USD  go on     after 0.1% on every order 1,772   620   588
+  GBP/USD  turn back before fees                577   664   140
+  GBP/USD  turn back after 0.1% on every order   364   426    54
+  GBP/USD  go on     before fees              1,090   751   308
+  GBP/USD  go on     after 0.1% on every order   848   519   136
+  USD/JPY  turn back before fees                912   221    86
+  USD/JPY  turn back after 0.1% on every order   628    78     6
+  USD/JPY  go on     before fees                716 1,592   621
+  USD/JPY  go on     after 0.1% on every order   575 1,510   507
+  USD/CHF  turn back before fees                773 1,876   755
+  USD/CHF  turn back after 0.1% on every order   621 1,644   602
+  USD/CHF  go on     before fees              1,022     7     1
+  USD/CHF  go on     after 0.1% on every order   809     7     1
+  AUD/USD  turn back before fees                741 1,592   626
+  AUD/USD  turn back after 0.1% on every order   571 1,429   481
+  AUD/USD  go on     before fees                732    92    33
+  AUD/USD  go on     after 0.1% on every order   542    57    24
+  USD/CAD  turn back before fees                892 1,180   413
+  USD/CAD  turn back after 0.1% on every order   670   849   206
+  USD/CAD  go on     before fees                880   395    54
+  USD/CAD  go on     after 0.1% on every order   780   150    26
+  NZD/USD  turn back before fees                252 1,728   165
+  NZD/USD  turn back after 0.1% on every order   197 1,622   113
+  NZD/USD  go on     before fees              1,102   174    60
+  NZD/USD  go on     after 0.1% on every order   831   146    49
+  ETH 5m   turn back before fees                 56   486    23
+  ETH 5m   turn back after 0.1% on every order     0     0     0
+  ETH 5m   go on     before fees              1,504   424   197
+  ETH 5m   go on     after 0.1% on every order    29     3     1
+  BTC 5m   turn back before fees                537   298    91
+  BTC 5m   turn back after 0.1% on every order     3     0     0
+  BTC 5m   go on     before fees                523   805   273
+  BTC 5m   go on     after 0.1% on every order     9     8     5
+  ETH 15m  turn back before fees                 36   402     0
+  ETH 15m  turn back after 0.1% on every order     0     8     0
+  ETH 15m  go on     before fees              1,341 1,021   566
+  ETH 15m  go on     after 0.1% on every order    66   179    15
+  BTC 15m  turn back before fees                653   680   136
+  BTC 15m  turn back after 0.1% on every order   122     8     0
+  BTC 15m  go on     before fees                883 1,253   535
+  BTC 15m  go on     after 0.1% on every order     3   231     1
+  ETH 60m  turn back before fees                695   367   201
+  ETH 60m  turn back after 0.1% on every order   458   133    70
+  ETH 60m  go on     before fees                798   778   414
+  ETH 60m  go on     after 0.1% on every order   373   365   139
+  BTC 60m  turn back before fees              1,234   105    55
+  BTC 60m  turn back after 0.1% on every order   696     9     2
+  BTC 60m  go on     before fees                190 1,459    95
+  BTC 60m  go on     after 0.1% on every order    29 1,009    13
