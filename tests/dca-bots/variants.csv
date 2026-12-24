@@ -1,0 +1,73 @@
+bot,change,in_profit,result,bitcoin_in_profit,bitcoin_result,ether_in_profit,ether_result
+3Commas preset,every order at 90% of its distance,0.240437,-0.128964,0.327869,-0.119817,0.153005,-0.13811
+3Commas preset,every order at 91% of its distance,0.240437,-0.129414,0.327869,-0.117864,0.153005,-0.140965
+3Commas preset,every order at 92% of its distance,0.377049,-0.086065,0.330601,-0.112643,0.423497,-0.059486
+3Commas preset,every order at 93% of its distance,0.352459,-0.09705,0.311475,-0.127784,0.393443,-0.066316
+3Commas preset,every order at 94% of its distance,0.386612,-0.084315,0.327869,-0.121877,0.445355,-0.046753
+3Commas preset,every order at 95% of its distance,0.385246,-0.084623,0.325137,-0.122581,0.445355,-0.046666
+3Commas preset,every order at 96% of its distance,0.394809,-0.079311,0.327869,-0.118973,0.461749,-0.039649
+3Commas preset,every order at 97% of its distance,0.411202,-0.078781,0.325137,-0.12614,0.497268,-0.031422
+3Commas preset,every order at 98% of its distance,0.401639,-0.086369,0.300546,-0.139876,0.502732,-0.032862
+3Commas preset,every order at 99% of its distance,0.393443,-0.088882,0.297814,-0.138854,0.489071,-0.038911
+3Commas preset,every order at 100% of its distance,0.346995,-0.096983,0.306011,-0.130338,0.387978,-0.063627
+3Commas preset,every order at 101% of its distance,0.344262,-0.102291,0.297814,-0.135989,0.39071,-0.068592
+3Commas preset,every order at 102% of its distance,0.372951,-0.09553,0.297814,-0.133612,0.448087,-0.057447
+3Commas preset,every order at 103% of its distance,0.367486,-0.097692,0.295082,-0.136211,0.439891,-0.059172
+3Commas preset,every order at 104% of its distance,0.360656,-0.097918,0.295082,-0.13575,0.42623,-0.060085
+3Commas preset,every order at 105% of its distance,0.367486,-0.096858,0.300546,-0.136651,0.434426,-0.057065
+3Commas preset,every order at 106% of its distance,0.401639,-0.089286,0.319672,-0.129724,0.483607,-0.048849
+3Commas preset,every order at 107% of its distance,0.213115,-0.151156,0.300546,-0.133257,0.125683,-0.169054
+3Commas preset,every order at 108% of its distance,0.211749,-0.148132,0.295082,-0.12905,0.128415,-0.167214
+3Commas preset,every order at 109% of its distance,0.217213,-0.147155,0.306011,-0.128117,0.128415,-0.166192
+3Commas preset,every order at 110% of its distance,0.222678,-0.144316,0.314208,-0.125162,0.131148,-0.16347
+3Commas preset,started at noon,0.350685,-0.097303,0.30411,-0.130725,0.39726,-0.063881
+3Commas preset,prices as the pools gave them,0.357923,-0.1022,0.281421,-0.145826,0.434426,-0.058574
+Block Research,every order at 90% of its distance,0.300546,-0.122788,0.333333,-0.107073,0.26776,-0.138503
+Block Research,every order at 91% of its distance,0.297814,-0.120862,0.333333,-0.101347,0.262295,-0.140377
+Block Research,every order at 92% of its distance,0.297814,-0.11972,0.333333,-0.102174,0.262295,-0.137266
+Block Research,every order at 93% of its distance,0.666667,0.067728,0.54918,0.03161,0.784153,0.103846
+Block Research,every order at 94% of its distance,0.684426,0.069156,0.581967,0.034744,0.786885,0.103568
+Block Research,every order at 95% of its distance,0.685792,0.066904,0.595628,0.036975,0.775956,0.096832
+Block Research,every order at 96% of its distance,0.666667,0.057288,0.560109,0.022007,0.773224,0.092569
+Block Research,every order at 97% of its distance,0.669399,0.089814,0.562842,0.022732,0.775956,0.156897
+Block Research,every order at 98% of its distance,0.67623,0.091243,0.576503,0.025555,0.775956,0.156931
+Block Research,every order at 99% of its distance,0.777322,0.113773,0.781421,0.074845,0.773224,0.152701
+Block Research,every order at 100% of its distance,0.781421,0.113958,0.789617,0.077372,0.773224,0.150544
+Block Research,every order at 101% of its distance,0.780055,0.113728,0.786885,0.078874,0.773224,0.148581
+Block Research,every order at 102% of its distance,0.782787,0.112086,0.784153,0.072611,0.781421,0.151561
+Block Research,every order at 103% of its distance,0.412568,-0.045741,0.191257,-0.180202,0.63388,0.08872
+Block Research,every order at 104% of its distance,0.441257,-0.035199,0.245902,-0.159638,0.636612,0.089241
+Block Research,every order at 105% of its distance,0.695355,0.078725,0.748634,0.066811,0.642077,0.090639
+Block Research,every order at 106% of its distance,0.698087,0.07661,0.748634,0.062741,0.647541,0.090478
+Block Research,every order at 107% of its distance,0.709016,0.079395,0.773224,0.068022,0.644809,0.090767
+Block Research,every order at 108% of its distance,0.726776,0.0828,0.797814,0.071455,0.655738,0.094145
+Block Research,every order at 109% of its distance,0.684426,0.070592,0.699454,0.044283,0.669399,0.096901
+Block Research,every order at 110% of its distance,0.662568,0.063862,0.696721,0.043805,0.628415,0.083919
+Block Research,started at noon,0.779452,0.113381,0.789041,0.077005,0.769863,0.149758
+Block Research,prices as the pools gave them,0.666667,0.082435,0.562842,0.022195,0.770492,0.142674
+Plain doubling,every order at 90% of its distance,0.229508,-0.160169,0.327869,-0.136904,0.131148,-0.183434
+Plain doubling,every order at 91% of its distance,0.22541,-0.166589,0.330601,-0.134074,0.120219,-0.199104
+Plain doubling,every order at 92% of its distance,0.224044,-0.170257,0.327869,-0.148004,0.120219,-0.192509
+Plain doubling,every order at 93% of its distance,0.221311,-0.173038,0.327869,-0.152182,0.114754,-0.193893
+Plain doubling,every order at 94% of its distance,0.224044,-0.17158,0.327869,-0.150869,0.120219,-0.192292
+Plain doubling,every order at 95% of its distance,0.22541,-0.170678,0.327869,-0.149849,0.122951,-0.191508
+Plain doubling,every order at 96% of its distance,0.219945,-0.177676,0.31694,-0.160856,0.122951,-0.194497
+Plain doubling,every order at 97% of its distance,0.217213,-0.183042,0.311475,-0.167686,0.122951,-0.198397
+Plain doubling,every order at 98% of its distance,0.214481,-0.190499,0.314208,-0.165783,0.114754,-0.215215
+Plain doubling,every order at 99% of its distance,0.219945,-0.185397,0.319672,-0.158381,0.120219,-0.212413
+Plain doubling,every order at 100% of its distance,0.215847,-0.185422,0.31694,-0.158535,0.114754,-0.212309
+Plain doubling,every order at 101% of its distance,0.214481,-0.190367,0.311475,-0.167416,0.117486,-0.213318
+Plain doubling,every order at 102% of its distance,0.219945,-0.186056,0.327869,-0.152363,0.112022,-0.219749
+Plain doubling,every order at 103% of its distance,0.230874,-0.117473,0.346995,-0.019972,0.114754,-0.214974
+Plain doubling,every order at 104% of its distance,0.219945,-0.177852,0.327869,-0.132728,0.112022,-0.222975
+Plain doubling,every order at 105% of its distance,0.214481,-0.188045,0.31694,-0.152954,0.112022,-0.223135
+Plain doubling,every order at 106% of its distance,0.228142,-0.12744,0.344262,-0.038268,0.112022,-0.216612
+Plain doubling,every order at 107% of its distance,0.209016,-0.187591,0.303279,-0.161583,0.114754,-0.213598
+Plain doubling,every order at 108% of its distance,0.210383,-0.193369,0.308743,-0.164119,0.112022,-0.222619
+Plain doubling,every order at 109% of its distance,0.22541,-0.183256,0.308743,-0.162667,0.142077,-0.203845
+Plain doubling,every order at 110% of its distance,0.221311,-0.182877,0.311475,-0.157591,0.131148,-0.208163
+Plain doubling,started at noon,0.216438,-0.18542,0.315068,-0.158845,0.117808,-0.211995
+Plain doubling,prices as the pools gave them,0.221311,-0.190168,0.327869,-0.156385,0.114754,-0.223951
+3Commas preset,steps multiplied by 1.04 instead of 4,0.170765,-0.151447,0.177596,-0.115671,0.163934,-0.187222
+Block Research,order prices by its rule,0.412568,-0.044387,0.193989,-0.176789,0.631148,0.088015
+Block Research,order prices by its rule and one order more,0.381148,-0.062915,0.229508,-0.158389,0.532787,0.03256

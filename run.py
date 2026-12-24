@@ -5,6 +5,7 @@
     python3 run.py all             runs every one, one after the other (about ten minutes)
 
 Needs Python 3.9 or newer with numpy. If Node is installed too, the second program of each test runs as well.
+dca-bots is the other way round: its first program is in JavaScript, so it needs Node 20 or newer.
 Nothing in this folder is changed: everything happens in a temporary copy.
 """
 import csv
@@ -32,7 +33,10 @@ TESTS = {
     "risk-reward": ("Which risk to reward ratio is best?", CANDLES, ["risk_reward.py"], ["check.mjs"], ["results.csv"]),
     "ict-smc": ("How often do ICT and SMC trades win?", CANDLES, ["ict_smc.py"], ["check.mjs"], ["results.csv"]),
     "chatgpt-vs-claude": ("ChatGPT or Claude? The right answers, worked out", [], ["right_answer.py", "random_prices.py", "best_settings.py"], ["right_answer.mjs"], ["random-prices.csv"]),
+    "dca-bots": ("Are DCA and martingale bots profitable?", CANDLES, ["check.py"], ["dca-bots.mjs"],
+                 ["bots.csv", "chance.csv", "variants.csv", "crash.csv", "crash-moved.csv", "weather.csv", "settings.csv", "weekly.csv", "borrowed.csv", "doubling.csv", "deals.csv", "example.csv"]),
 }
+NODE_FIRST = {"dca-bots"}  # here the program in JavaScript makes the results, and the one in Python checks them
 
 
 def same(ours, theirs):
@@ -57,6 +61,9 @@ def compare(new, published):
 def run(name):
     question, prices, python, node, results = TESTS[name]
     print(f"\n{name}: {question}", flush=True)
+    if name in NODE_FIRST and not shutil.which("node"):
+        print("  NOT RUN: this test needs Node 20 or newer")
+        return None
     good = True
     with tempfile.TemporaryDirectory() as folder:
         work = Path(folder)
@@ -68,6 +75,8 @@ def run(name):
         commands = [[sys.executable, file] for file in python]
         if shutil.which("node"):
             commands += [["node", file] for file in node]
+        if name in NODE_FIRST:
+            commands.reverse()
         for command in commands:
             start = time.time()
             done = subprocess.run(command, cwd=work, capture_output=True, text=True)
@@ -77,6 +86,9 @@ def run(name):
                 return False
             if len(sys.argv) > 2 and sys.argv[2] == "--show":
                 print(done.stdout)
+            if command[1] == "check.py":
+                print(f"  {done.stdout.strip().splitlines()[-1]}", flush=True)
+                good &= done.stdout.strip().endswith(", 0 different")
         for file in results:
             verdict = compare(work / file, HERE / "tests" / name / file)
             good &= verdict.startswith("same")
@@ -92,5 +104,10 @@ if __name__ == "__main__":
             print(f"  {name:<20} {question}")
         sys.exit(1 if wanted else 0)
     outcomes = [run(name) for name in (TESTS if wanted == "all" else [wanted])]
-    print("\nEverything matches." if all(outcomes) else "\nSomething differs. Please open an issue and paste the lines above.")
+    if False in outcomes:
+        print("\nSomething differs. Please open an issue and paste the lines above.")
+    elif None in outcomes:
+        print("\nNot everything was run, see above." + (" The rest matches." if True in outcomes else ""))
+    else:
+        print("\nEverything matches.")
     sys.exit(0 if all(outcomes) else 1)

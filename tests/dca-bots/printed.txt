@@ -1,0 +1,353 @@
+Bots started on every day, each with 0.1% per order
+  Bitcoin    3Commas preset   30 days, all      : 59.9% of 701 in profit, result -0.21%, worst -26.5%; holding 1.66%, with the bot's share of 43.1% 0.71% | chance: 51.5% in profit (36% to 69%), result -0.79% (-3.0% to 1.3%), without fees -0.04%, against holding -0.92% vs -1.8% to 0.1%
+  Bitcoin    3Commas preset   30 days, same bots: 66.9% of 366 in profit, result 1.51%, worst -9.8%; holding 5.30%, with the bot's share of 39.8% 2.11% | chance: 52.5% in profit (28% to 75%), result -0.63% (-3.9% to 2.5%), against holding -0.60% vs -1.9% to 0.4%
+  Bitcoin    3Commas preset   90 days, all      : 55.2% of 641 in profit, result -1.04%, worst -25.0%; holding 0.21%, with the bot's share of 55.0% 0.12% | chance: 55.1% in profit (29% to 85%), result -1.50% (-9.6% to 5.8%), without fees 0.03%, against holding -1.16% vs -6.0% to 2.1%
+  Bitcoin    3Commas preset   90 days, same bots: 75.7% of 366 in profit, result 3.06%, worst -20.6%; holding 7.08%, with the bot's share of 46.9% 3.32% | chance: 56.7% in profit (15% to 89%), result -0.89% (-13.6% to 7.9%), against holding -0.26% vs -6.9% to 2.4%
+  Bitcoin    3Commas preset  180 days, all      : 50.3% of 551 in profit, result -2.98%, worst -41.4%; holding -3.02%, with the bot's share of 62.6% -1.89% | chance: 52.5% in profit (10% to 97%), result -2.76% (-22.9% to 14.6%), without fees -0.40%, against holding -1.09% vs -12.7% to 5.6%
+  Bitcoin    3Commas preset  180 days, same bots: 62.8% of 366 in profit, result 0.83%, worst -41.4%; holding 3.47%, with the bot's share of 53.5% 1.86% | chance: 54.5% in profit (0% to 100%), result -1.93% (-25.6% to 16.4%), against holding -1.03% vs -14.4% to 6.4%
+  Bitcoin    3Commas preset  365 days, all      : 30.6% of 366 in profit, result -13.03%, worst -41.6%; holding -13.78%, with the bot's share of 67.1% -9.25% | chance: 47.9% in profit (0% to 100%), result -4.09% (-45.6% to 31.8%), without fees -0.49%, against holding -3.79% vs -29.6% to 13.4%
+  Bitcoin    3Commas preset  365 days, same bots: 30.6% of 366 in profit, result -13.03%, worst -41.6%; holding -13.78%, with the bot's share of 67.1% -9.25% | chance: 47.9% in profit (0% to 100%), result -4.09% (-45.6% to 31.8%), against holding -3.79% vs -29.6% to 13.4%
+  Bitcoin    Block Research   30 days, all      : 81.9% of 701 in profit, result 0.27%, worst -22.5%; holding 1.66%, with the bot's share of 13.1% 0.22% | chance: 71.4% in profit (58% to 84%), result -0.19% (-1.7% to 0.8%), without fees 0.02%, against holding 0.05% vs -1.4% to 0.6%
+  Bitcoin    Block Research   30 days, same bots: 86.1% of 366 in profit, result 1.09%, worst -3.2%; holding 5.30%, with the bot's share of 10.1% 0.53% | chance: 71.8% in profit (51% to 89%), result -0.14% (-2.2% to 1.1%), against holding 0.56% vs -1.8% to 0.8%
+  Bitcoin    Block Research   90 days, all      : 74.9% of 641 in profit, result 0.56%, worst -19.7%; holding 0.21%, with the bot's share of 23.2% 0.05% | chance: 72.4% in profit (48% to 97%), result -0.51% (-7.0% to 3.8%), without fees 0.09%, against holding 0.51% vs -4.7% to 2.9%
+  Bitcoin    Block Research   90 days, same bots: 96.7% of 366 in profit, result 3.95%, worst -3.4%; holding 7.08%, with the bot's share of 14.2% 1.00% | chance: 73.0% in profit (36% to 98%), result -0.32% (-8.2% to 3.9%), against holding 2.94% vs -6.9% to 3.7% OUTSIDE: result
+  Bitcoin    Block Research  180 days, all      : 69.7% of 551 in profit, result 2.68%, worst -26.9%; holding -3.02%, with the bot's share of 30.9% -0.93% | chance: 68.4% in profit (25% to 100%), result -1.19% (-16.4% to 8.5%), without fees -0.05%, against holding 3.61% vs -10.7% to 7.6%
+  Bitcoin    Block Research  180 days, same bots: 84.2% of 366 in profit, result 5.43%, worst -16.5%; holding 3.47%, with the bot's share of 17.0% 0.59% | chance: 69.1% in profit (17% to 100%), result -0.89% (-17.8% to 8.4%), against holding 4.84% vs -13.8% to 8.2%
+  Bitcoin    Block Research  365 days, all      : 79.0% of 366 in profit, result 7.74%, worst -7.5%; holding -13.78%, with the bot's share of 31.6% -4.36% | chance: 61.9% in profit (0% to 100%), result -1.72% (-42.0% to 17.2%), without fees 0.14%, against holding 12.09% vs -27.7% to 17.9%
+  Bitcoin    Block Research  365 days, same bots: 79.0% of 366 in profit, result 7.74%, worst -7.5%; holding -13.78%, with the bot's share of 31.6% -4.36% | chance: 61.9% in profit (0% to 100%), result -1.72% (-42.0% to 17.2%), against holding 12.09% vs -27.7% to 17.9%
+  Bitcoin    Plain doubling   30 days, all      : 80.0% of 701 in profit, result 0.13%, worst -29.8%; holding 1.66%, with the bot's share of 21.1% 0.35% | chance: 71.5% in profit (55% to 87%), result -0.31% (-2.7% to 1.8%), without fees 0.02%, against holding -0.22% vs -2.2% to 1.4%
+  Bitcoin    Plain doubling   30 days, same bots: 90.2% of 366 in profit, result 2.01%, worst -6.2%; holding 5.30%, with the bot's share of 16.0% 0.85% | chance: 72.4% in profit (49% to 92%), result -0.18% (-3.7% to 2.4%), against holding 1.16% vs -3.3% to 1.8%
+  Bitcoin    Plain doubling   90 days, all      : 59.6% of 641 in profit, result -1.33%, worst -35.3%; holding 0.21%, with the bot's share of 37.5% 0.08% | chance: 62.1% in profit (34% to 90%), result -0.65% (-9.6% to 6.8%), without fees 0.17%, against holding -1.41% vs -6.1% to 4.6%
+  Bitcoin    Plain doubling   90 days, same bots: 81.1% of 366 in profit, result 3.94%, worst -25.7%; holding 7.08%, with the bot's share of 25.6% 1.81% | chance: 64.2% in profit (28% to 100%), result -0.11% (-12.1% to 8.8%), against holding 2.13% vs -8.8% to 6.2%
+  Bitcoin    Plain doubling  180 days, all      : 50.5% of 551 in profit, result -3.84%, worst -43.0%; holding -3.02%, with the bot's share of 47.7% -1.44% | chance: 55.5% in profit (15% to 99%), result -1.37% (-20.8% to 15.0%), without fees -0.08%, against holding -2.40% vs -13.1% to 10.9%
+  Bitcoin    Plain doubling  180 days, same bots: 60.4% of 366 in profit, result 0.72%, worst -43.0%; holding 3.47%, with the bot's share of 34.5% 1.20% | chance: 57.2% in profit (6% to 100%), result -0.61% (-23.1% to 16.3%), against holding -0.48% vs -14.6% to 12.7%
+  Bitcoin    Plain doubling  365 days, all      : 31.7% of 366 in profit, result -15.85%, worst -44.5%; holding -13.78%, with the bot's share of 54.9% -7.57% | chance: 50.1% in profit (0% to 100%), result -2.25% (-43.8% to 32.3%), without fees -0.02%, against holding -8.29% vs -28.7% to 25.4%
+  Bitcoin    Plain doubling  365 days, same bots: 31.7% of 366 in profit, result -15.85%, worst -44.5%; holding -13.78%, with the bot's share of 54.9% -7.57% | chance: 50.1% in profit (0% to 100%), result -2.25% (-43.8% to 32.3%), against holding -8.29% vs -28.7% to 25.4%
+  Ether      3Commas preset   30 days, all      : 58.9% of 701 in profit, result -0.46%, worst -38.0%; holding 2.32%, with the bot's share of 51.8% 1.20% | chance: 53.0% in profit (38% to 70%), result -1.25% (-5.0% to 2.3%), without fees -0.12%, against holding -1.66% vs -3.0% to 0.2%
+  Ether      3Commas preset   30 days, same bots: 61.2% of 366 in profit, result 1.45%, worst -25.3%; holding 6.76%, with the bot's share of 52.3% 3.54% | chance: 54.3% in profit (32% to 77%), result -1.22% (-6.6% to 3.7%), against holding -2.09% vs -4.3% to 0.8%
+  Ether      3Commas preset   90 days, all      : 49.8% of 641 in profit, result -2.97%, worst -51.6%; holding 3.09%, with the bot's share of 64.9% 2.01% | chance: 53.5% in profit (28% to 83%), result -2.39% (-14.0% to 9.4%), without fees 0.00%, against holding -4.97% vs -11.1% to 3.6%
+  Ether      3Commas preset   90 days, same bots: 64.5% of 366 in profit, result 1.26%, worst -51.6%; holding 13.50%, with the bot's share of 63.5% 8.58% | chance: 54.0% in profit (15% to 92%), result -2.05% (-20.7% to 13.5%), against holding -7.31% vs -15.0% to 4.8%
+  Ether      3Commas preset  180 days, all      : 45.6% of 551 in profit, result -5.94%, worst -45.6%; holding 2.80%, with the bot's share of 75.5% 2.11% | chance: 47.3% in profit (9% to 94%), result -4.30% (-30.6% to 23.5%), without fees -0.58%, against holding -8.05% vs -23.5% to 9.3%
+  Ether      3Commas preset  180 days, same bots: 51.4% of 366 in profit, result -0.30%, worst -45.6%; holding 15.36%, with the bot's share of 72.2% 11.09% | chance: 47.9% in profit (0% to 98%), result -3.71% (-36.2% to 27.0%), against holding -11.39% vs -30.9% to 12.2%
+  Ether      3Commas preset  365 days, all      : 38.8% of 366 in profit, result -6.36%, worst -43.2%; holding -9.21%, with the bot's share of 80.2% -7.38% | chance: 42.2% in profit (0% to 100%), result -7.01% (-58.7% to 52.0%), without fees -1.55%, against holding 1.02% vs -76.7% to 18.4%
+  Ether      3Commas preset  365 days, same bots: 38.8% of 366 in profit, result -6.36%, worst -43.2%; holding -9.21%, with the bot's share of 80.2% -7.38% | chance: 42.2% in profit (0% to 100%), result -7.01% (-58.7% to 52.0%), against holding 1.02% vs -76.7% to 18.4%
+  Ether      Block Research   30 days, all      : 85.0% of 701 in profit, result 0.73%, worst -30.6%; holding 2.32%, with the bot's share of 18.9% 0.44% | chance: 72.9% in profit (58% to 87%), result -0.34% (-3.1% to 1.6%), without fees 0.01%, against holding 0.29% vs -2.1% to 1.3%
+  Ether      Block Research   30 days, same bots: 92.9% of 366 in profit, result 2.38%, worst -23.1%; holding 6.76%, with the bot's share of 16.2% 1.09% | chance: 73.4% in profit (51% to 94%), result -0.35% (-4.1% to 2.4%), against holding 1.28% vs -3.3% to 1.5%
+  Ether      Block Research   90 days, all      : 74.4% of 641 in profit, result 2.85%, worst -37.8%; holding 3.09%, with the bot's share of 28.1% 0.87% | chance: 69.4% in profit (40% to 96%), result -0.50% (-11.0% to 7.1%), without fees 0.45%, against holding 1.98% vs -8.7% to 5.6%
+  Ether      Block Research   90 days, same bots: 98.1% of 366 in profit, result 8.41%, worst -37.8%; holding 13.50%, with the bot's share of 19.3% 2.61% | chance: 68.9% in profit (28% to 100%), result -0.37% (-16.3% to 8.6%), against holding 5.79% vs -12.8% to 6.8%
+  Ether      Block Research  180 days, all      : 69.9% of 551 in profit, result 6.30%, worst -36.9%; holding 2.80%, with the bot's share of 37.2% 1.04% | chance: 62.5% in profit (13% to 100%), result -0.98% (-25.8% to 16.0%), without fees 0.71%, against holding 5.26% vs -19.9% to 15.2%
+  Ether      Block Research  180 days, same bots: 85.8% of 366 in profit, result 14.25%, worst -14.6%; holding 15.36%, with the bot's share of 22.8% 3.51% | chance: 62.3% in profit (4% to 100%), result -0.74% (-31.8% to 17.8%), against holding 10.74% vs -25.4% to 16.3%
+  Ether      Block Research  365 days, all      : 77.3% of 366 in profit, result 15.05%, worst -21.0%; holding -9.21%, with the bot's share of 39.1% -3.60% | chance: 53.5% in profit (0% to 100%), result -2.44% (-55.1% to 33.8%), without fees 0.46%, against holding 18.65% vs -36.7% to 37.4%
+  Ether      Block Research  365 days, same bots: 77.3% of 366 in profit, result 15.05%, worst -21.0%; holding -9.21%, with the bot's share of 39.1% -3.60% | chance: 53.5% in profit (0% to 100%), result -2.44% (-55.1% to 33.8%), against holding 18.65% vs -36.7% to 37.4%
+  Ether      Plain doubling   30 days, all      : 58.1% of 701 in profit, result -2.67%, worst -40.9%; holding 2.32%, with the bot's share of 37.8% 0.88% | chance: 65.2% in profit (51% to 79%), result -0.64% (-4.0% to 2.4%), without fees -0.08%, against holding -3.55% vs -3.1% to 1.6% OUTSIDE: against holding
+  Ether      Plain doubling   30 days, same bots: 59.0% of 366 in profit, result -1.26%, worst -28.8%; holding 6.76%, with the bot's share of 37.6% 2.54% | chance: 64.3% in profit (42% to 85%), result -0.57% (-6.3% to 3.9%), against holding -3.81% vs -4.4% to 2.3%
+  Ether      Plain doubling   90 days, all      : 42.3% of 641 in profit, result -9.39%, worst -49.6%; holding 3.09%, with the bot's share of 58.9% 1.82% | chance: 56.0% in profit (28% to 86%), result -1.36% (-12.7% to 10.7%), without fees 0.08%, against holding -11.21% vs -11.3% to 7.6%
+  Ether      Plain doubling   90 days, same bots: 52.7% of 366 in profit, result -6.92%, worst -49.6%; holding 13.50%, with the bot's share of 56.9% 7.68% | chance: 55.8% in profit (19% to 94%), result -1.04% (-19.1% to 14.6%), against holding -14.60% vs -14.7% to 9.4%
+  Ether      Plain doubling  180 days, all      : 32.1% of 551 in profit, result -14.91%, worst -54.2%; holding 2.80%, with the bot's share of 72.0% 2.01% | chance: 50.1% in profit (11% to 99%), result -2.48% (-28.3% to 25.6%), without fees 0.13%, against holding -16.92% vs -29.8% to 17.5%
+  Ether      Plain doubling  180 days, same bots: 34.2% of 366 in profit, result -12.05%, worst -54.2%; holding 15.36%, with the bot's share of 67.9% 10.43% | chance: 50.6% in profit (2% to 100%), result -1.96% (-35.1% to 29.5%), against holding -22.49% vs -32.9% to 22.7%
+  Ether      Plain doubling  365 days, all      : 11.5% of 366 in profit, result -21.23%, worst -49.1%; holding -9.21%, with the bot's share of 77.2% -7.11% | chance: 44.7% in profit (0% to 100%), result -4.27% (-56.1% to 56.2%), without fees -0.30%, against holding -14.12% vs -74.8% to 39.7%
+  Ether      Plain doubling  365 days, same bots: 11.5% of 366 in profit, result -21.23%, worst -49.1%; holding -9.21%, with the bot's share of 77.2% -7.11% | chance: 44.7% in profit (0% to 100%), result -4.27% (-56.1% to 56.2%), against holding -14.12% vs -74.8% to 39.7%
+  Both coins 3Commas preset   30 days, all      : 59.4% of 1402 in profit, result -0.34%, worst -38.0%; holding 1.99%, with the bot's share of 47.4% 0.94% | chance: 52.3% in profit (37% to 68%), result -1.02% (-3.8% to 1.7%), without fees -0.08%, against holding -1.28% vs -2.2% to 0.0%
+  Both coins 3Commas preset   30 days, same bots: 64.1% of 732 in profit, result 1.48%, worst -25.3%; holding 6.03%, with the bot's share of 46.1% 2.78% | chance: 53.4% in profit (31% to 75%), result -0.92% (-5.2% to 2.7%), against holding -1.30% vs -2.8% to 0.5%
+  Both coins 3Commas preset   90 days, all      : 52.5% of 1282 in profit, result -2.01%, worst -51.6%; holding 1.65%, with the bot's share of 59.9% 0.99% | chance: 54.3% in profit (31% to 86%), result -1.94% (-10.6% to 8.1%), without fees 0.02%, against holding -3.00% vs -8.3% to 2.6%
+  Both coins 3Commas preset   90 days, same bots: 70.1% of 732 in profit, result 2.16%, worst -51.6%; holding 10.29%, with the bot's share of 55.2% 5.68% | chance: 55.3% in profit (21% to 87%), result -1.47% (-15.3% to 10.3%), against holding -3.52% vs -10.0% to 3.6%
+  Both coins 3Commas preset  180 days, all      : 47.9% of 1102 in profit, result -4.46%, worst -45.6%; holding -0.11%, with the bot's share of 69.1% -0.08% | chance: 49.9% in profit (13% to 94%), result -3.53% (-23.9% to 18.7%), without fees -0.49%, against holding -4.38% vs -17.8% to 6.7%
+  Both coins 3Commas preset  180 days, same bots: 57.1% of 732 in profit, result 0.27%, worst -45.6%; holding 9.42%, with the bot's share of 62.9% 5.92% | chance: 51.2% in profit (2% to 97%), result -2.82% (-29.3% to 21.4%), against holding -5.65% vs -19.4% to 7.7%
+  Both coins 3Commas preset  365 days, all      : 34.7% of 732 in profit, result -9.70%, worst -43.2%; holding -11.50%, with the bot's share of 73.6% -8.47% | chance: 45.1% in profit (0% to 100%), result -5.55% (-50.1% to 40.5%), without fees -1.02%, against holding -1.23% vs -47.9% to 13.5%
+  Both coins 3Commas preset  365 days, same bots: 34.7% of 732 in profit, result -9.70%, worst -43.2%; holding -11.50%, with the bot's share of 73.6% -8.47% | chance: 45.1% in profit (0% to 100%), result -5.55% (-50.1% to 40.5%), against holding -1.23% vs -47.9% to 13.5%
+  Both coins Block Research   30 days, all      : 83.5% of 1402 in profit, result 0.50%, worst -30.6%; holding 1.99%, with the bot's share of 16.0% 0.32% | chance: 72.1% in profit (58% to 86%), result -0.26% (-2.2% to 1.3%), without fees 0.02%, against holding 0.18% vs -1.7% to 0.9%
+  Both coins Block Research   30 days, same bots: 89.5% of 732 in profit, result 1.73%, worst -23.1%; holding 6.03%, with the bot's share of 13.1% 0.79% | chance: 72.6% in profit (54% to 88%), result -0.25% (-3.3% to 1.5%), against holding 0.94% vs -2.5% to 0.9% OUTSIDE: in profit, result, against holding
+  Both coins Block Research   90 days, all      : 74.6% of 1282 in profit, result 1.70%, worst -37.8%; holding 1.65%, with the bot's share of 25.7% 0.42% | chance: 70.9% in profit (48% to 96%), result -0.51% (-8.2% to 5.4%), without fees 0.27%, against holding 1.28% vs -6.3% to 4.0%
+  Both coins Block Research   90 days, same bots: 97.4% of 732 in profit, result 6.18%, worst -37.8%; holding 10.29%, with the bot's share of 16.7% 1.72% | chance: 71.0% in profit (40% to 96%), result -0.34% (-11.6% to 5.8%), against holding 4.45% vs -8.9% to 4.1% OUTSIDE: in profit, result, against holding
+  Both coins Block Research  180 days, all      : 69.8% of 1102 in profit, result 4.49%, worst -36.9%; holding -0.11%, with the bot's share of 34.0% -0.04% | chance: 65.5% in profit (25% to 99%), result -1.08% (-18.0% to 12.0%), without fees 0.33%, against holding 4.52% vs -14.3% to 10.0%
+  Both coins Block Research  180 days, same bots: 85.0% of 732 in profit, result 9.84%, worst -16.5%; holding 9.42%, with the bot's share of 19.9% 1.88% | chance: 65.7% in profit (25% to 100%), result -0.82% (-24.1% to 12.7%), against holding 7.97% vs -20.0% to 10.1%
+  Both coins Block Research  365 days, all      : 78.1% of 732 in profit, result 11.40%, worst -21.0%; holding -11.50%, with the bot's share of 35.3% -4.06% | chance: 57.7% in profit (0% to 100%), result -2.08% (-42.9% to 25.1%), without fees 0.30%, against holding 15.46% vs -29.7% to 23.2%
+  Both coins Block Research  365 days, same bots: 78.1% of 732 in profit, result 11.40%, worst -21.0%; holding -11.50%, with the bot's share of 35.3% -4.06% | chance: 57.7% in profit (0% to 100%), result -2.08% (-42.9% to 25.1%), against holding 15.46% vs -29.7% to 23.2%
+  Both coins Plain doubling   30 days, all      : 69.0% of 1402 in profit, result -1.27%, worst -40.9%; holding 1.99%, with the bot's share of 29.5% 0.59% | chance: 68.3% in profit (55% to 82%), result -0.47% (-3.2% to 2.0%), without fees -0.03%, against holding -1.85% vs -2.6% to 1.3%
+  Both coins Plain doubling   30 days, same bots: 74.6% of 732 in profit, result 0.37%, worst -28.8%; holding 6.03%, with the bot's share of 26.8% 1.62% | chance: 68.4% in profit (48% to 86%), result -0.38% (-4.9% to 2.7%), against holding -1.24% vs -3.8% to 1.6%
+  Both coins Plain doubling   90 days, all      : 50.9% of 1282 in profit, result -5.36%, worst -49.6%; holding 1.65%, with the bot's share of 48.2% 0.80% | chance: 59.0% in profit (34% to 87%), result -1.00% (-10.3% to 8.3%), without fees 0.12%, against holding -6.16% vs -7.7% to 5.4%
+  Both coins Plain doubling   90 days, same bots: 66.9% of 732 in profit, result -1.49%, worst -49.6%; holding 10.29%, with the bot's share of 41.2% 4.24% | chance: 60.0% in profit (24% to 89%), result -0.58% (-14.8% to 9.8%), against holding -5.73% vs -9.0% to 6.6%
+  Both coins Plain doubling  180 days, all      : 41.3% of 1102 in profit, result -9.37%, worst -54.2%; holding -0.11%, with the bot's share of 59.9% -0.07% | chance: 52.8% in profit (16% to 96%), result -1.92% (-22.8% to 19.1%), without fees 0.02%, against holding -9.31% vs -18.9% to 11.8%
+  Both coins Plain doubling  180 days, same bots: 47.3% of 732 in profit, result -5.67%, worst -54.2%; holding 9.42%, with the bot's share of 51.2% 4.82% | chance: 53.9% in profit (7% to 96%), result -1.29% (-29.4% to 19.7%), against holding -10.49% vs -18.5% to 14.2%
+  Both coins Plain doubling  365 days, all      : 21.6% of 732 in profit, result -18.54%, worst -49.1%; holding -11.50%, with the bot's share of 66.1% -7.59% | chance: 47.4% in profit (0% to 100%), result -3.26% (-46.7% to 42.7%), without fees -0.16%, against holding -10.95% vs -45.0% to 22.8%
+  Both coins Plain doubling  365 days, same bots: 21.6% of 732 in profit, result -18.54%, worst -49.1%; holding -11.50%, with the bot's share of 66.1% -7.59% | chance: 47.4% in profit (0% to 100%), result -3.26% (-46.7% to 42.7%), against holding -10.95% vs -45.0% to 22.8%
+
+Buying for the same amount every week for a year
+  Bitcoin    17.2% of 366 in profit, result -14.0%, worst -37.4%
+  Ether      41.0% of 366 in profit, result -7.6%, worst -44.0%
+  Both coins 29.1% of 732 in profit, result -10.8%, worst -44.0%
+
+Small changes to the bots, after a year
+  3Commas preset every order at 90% of its distance         24.0% in profit, -12.9% (Bitcoin 32.8%, -12.0%; Ether 15.3%, -13.8%)
+  3Commas preset every order at 91% of its distance         24.0% in profit, -12.9% (Bitcoin 32.8%, -11.8%; Ether 15.3%, -14.1%)
+  3Commas preset every order at 92% of its distance         37.7% in profit, -8.6% (Bitcoin 33.1%, -11.3%; Ether 42.3%, -5.9%)
+  3Commas preset every order at 93% of its distance         35.2% in profit, -9.7% (Bitcoin 31.1%, -12.8%; Ether 39.3%, -6.6%)
+  3Commas preset every order at 94% of its distance         38.7% in profit, -8.4% (Bitcoin 32.8%, -12.2%; Ether 44.5%, -4.7%)
+  3Commas preset every order at 95% of its distance         38.5% in profit, -8.5% (Bitcoin 32.5%, -12.3%; Ether 44.5%, -4.7%)
+  3Commas preset every order at 96% of its distance         39.5% in profit, -7.9% (Bitcoin 32.8%, -11.9%; Ether 46.2%, -4.0%)
+  3Commas preset every order at 97% of its distance         41.1% in profit, -7.9% (Bitcoin 32.5%, -12.6%; Ether 49.7%, -3.1%)
+  3Commas preset every order at 98% of its distance         40.2% in profit, -8.6% (Bitcoin 30.1%, -14.0%; Ether 50.3%, -3.3%)
+  3Commas preset every order at 99% of its distance         39.3% in profit, -8.9% (Bitcoin 29.8%, -13.9%; Ether 48.9%, -3.9%)
+  3Commas preset every order at 100% of its distance        34.7% in profit, -9.7% (Bitcoin 30.6%, -13.0%; Ether 38.8%, -6.4%)
+  3Commas preset every order at 101% of its distance        34.4% in profit, -10.2% (Bitcoin 29.8%, -13.6%; Ether 39.1%, -6.9%)
+  3Commas preset every order at 102% of its distance        37.3% in profit, -9.6% (Bitcoin 29.8%, -13.4%; Ether 44.8%, -5.7%)
+  3Commas preset every order at 103% of its distance        36.7% in profit, -9.8% (Bitcoin 29.5%, -13.6%; Ether 44.0%, -5.9%)
+  3Commas preset every order at 104% of its distance        36.1% in profit, -9.8% (Bitcoin 29.5%, -13.6%; Ether 42.6%, -6.0%)
+  3Commas preset every order at 105% of its distance        36.7% in profit, -9.7% (Bitcoin 30.1%, -13.7%; Ether 43.4%, -5.7%)
+  3Commas preset every order at 106% of its distance        40.2% in profit, -8.9% (Bitcoin 32.0%, -13.0%; Ether 48.4%, -4.9%)
+  3Commas preset every order at 107% of its distance        21.3% in profit, -15.1% (Bitcoin 30.1%, -13.3%; Ether 12.6%, -16.9%)
+  3Commas preset every order at 108% of its distance        21.2% in profit, -14.8% (Bitcoin 29.5%, -12.9%; Ether 12.8%, -16.7%)
+  3Commas preset every order at 109% of its distance        21.7% in profit, -14.7% (Bitcoin 30.6%, -12.8%; Ether 12.8%, -16.6%)
+  3Commas preset every order at 110% of its distance        22.3% in profit, -14.4% (Bitcoin 31.4%, -12.5%; Ether 13.1%, -16.3%)
+  3Commas preset started at noon                            35.1% in profit, -9.7% (Bitcoin 30.4%, -13.1%; Ether 39.7%, -6.4%)
+  3Commas preset prices as the pools gave them              35.8% in profit, -10.2% (Bitcoin 28.1%, -14.6%; Ether 43.4%, -5.9%)
+  Block Research every order at 90% of its distance         30.1% in profit, -12.3% (Bitcoin 33.3%, -10.7%; Ether 26.8%, -13.9%)
+  Block Research every order at 91% of its distance         29.8% in profit, -12.1% (Bitcoin 33.3%, -10.1%; Ether 26.2%, -14.0%)
+  Block Research every order at 92% of its distance         29.8% in profit, -12.0% (Bitcoin 33.3%, -10.2%; Ether 26.2%, -13.7%)
+  Block Research every order at 93% of its distance         66.7% in profit, 6.8% (Bitcoin 54.9%, 3.2%; Ether 78.4%, 10.4%)
+  Block Research every order at 94% of its distance         68.4% in profit, 6.9% (Bitcoin 58.2%, 3.5%; Ether 78.7%, 10.4%)
+  Block Research every order at 95% of its distance         68.6% in profit, 6.7% (Bitcoin 59.6%, 3.7%; Ether 77.6%, 9.7%)
+  Block Research every order at 96% of its distance         66.7% in profit, 5.7% (Bitcoin 56.0%, 2.2%; Ether 77.3%, 9.3%)
+  Block Research every order at 97% of its distance         66.9% in profit, 9.0% (Bitcoin 56.3%, 2.3%; Ether 77.6%, 15.7%)
+  Block Research every order at 98% of its distance         67.6% in profit, 9.1% (Bitcoin 57.7%, 2.6%; Ether 77.6%, 15.7%)
+  Block Research every order at 99% of its distance         77.7% in profit, 11.4% (Bitcoin 78.1%, 7.5%; Ether 77.3%, 15.3%)
+  Block Research every order at 100% of its distance        78.1% in profit, 11.4% (Bitcoin 79.0%, 7.7%; Ether 77.3%, 15.1%)
+  Block Research every order at 101% of its distance        78.0% in profit, 11.4% (Bitcoin 78.7%, 7.9%; Ether 77.3%, 14.9%)
+  Block Research every order at 102% of its distance        78.3% in profit, 11.2% (Bitcoin 78.4%, 7.3%; Ether 78.1%, 15.2%)
+  Block Research every order at 103% of its distance        41.3% in profit, -4.6% (Bitcoin 19.1%, -18.0%; Ether 63.4%, 8.9%)
+  Block Research every order at 104% of its distance        44.1% in profit, -3.5% (Bitcoin 24.6%, -16.0%; Ether 63.7%, 8.9%)
+  Block Research every order at 105% of its distance        69.5% in profit, 7.9% (Bitcoin 74.9%, 6.7%; Ether 64.2%, 9.1%)
+  Block Research every order at 106% of its distance        69.8% in profit, 7.7% (Bitcoin 74.9%, 6.3%; Ether 64.8%, 9.0%)
+  Block Research every order at 107% of its distance        70.9% in profit, 7.9% (Bitcoin 77.3%, 6.8%; Ether 64.5%, 9.1%)
+  Block Research every order at 108% of its distance        72.7% in profit, 8.3% (Bitcoin 79.8%, 7.1%; Ether 65.6%, 9.4%)
+  Block Research every order at 109% of its distance        68.4% in profit, 7.1% (Bitcoin 69.9%, 4.4%; Ether 66.9%, 9.7%)
+  Block Research every order at 110% of its distance        66.3% in profit, 6.4% (Bitcoin 69.7%, 4.4%; Ether 62.8%, 8.4%)
+  Block Research started at noon                            77.9% in profit, 11.3% (Bitcoin 78.9%, 7.7%; Ether 77.0%, 15.0%)
+  Block Research prices as the pools gave them              66.7% in profit, 8.2% (Bitcoin 56.3%, 2.2%; Ether 77.0%, 14.3%)
+  Plain doubling every order at 90% of its distance         23.0% in profit, -16.0% (Bitcoin 32.8%, -13.7%; Ether 13.1%, -18.3%)
+  Plain doubling every order at 91% of its distance         22.5% in profit, -16.7% (Bitcoin 33.1%, -13.4%; Ether 12.0%, -19.9%)
+  Plain doubling every order at 92% of its distance         22.4% in profit, -17.0% (Bitcoin 32.8%, -14.8%; Ether 12.0%, -19.3%)
+  Plain doubling every order at 93% of its distance         22.1% in profit, -17.3% (Bitcoin 32.8%, -15.2%; Ether 11.5%, -19.4%)
+  Plain doubling every order at 94% of its distance         22.4% in profit, -17.2% (Bitcoin 32.8%, -15.1%; Ether 12.0%, -19.2%)
+  Plain doubling every order at 95% of its distance         22.5% in profit, -17.1% (Bitcoin 32.8%, -15.0%; Ether 12.3%, -19.2%)
+  Plain doubling every order at 96% of its distance         22.0% in profit, -17.8% (Bitcoin 31.7%, -16.1%; Ether 12.3%, -19.4%)
+  Plain doubling every order at 97% of its distance         21.7% in profit, -18.3% (Bitcoin 31.1%, -16.8%; Ether 12.3%, -19.8%)
+  Plain doubling every order at 98% of its distance         21.4% in profit, -19.0% (Bitcoin 31.4%, -16.6%; Ether 11.5%, -21.5%)
+  Plain doubling every order at 99% of its distance         22.0% in profit, -18.5% (Bitcoin 32.0%, -15.8%; Ether 12.0%, -21.2%)
+  Plain doubling every order at 100% of its distance        21.6% in profit, -18.5% (Bitcoin 31.7%, -15.9%; Ether 11.5%, -21.2%)
+  Plain doubling every order at 101% of its distance        21.4% in profit, -19.0% (Bitcoin 31.1%, -16.7%; Ether 11.7%, -21.3%)
+  Plain doubling every order at 102% of its distance        22.0% in profit, -18.6% (Bitcoin 32.8%, -15.2%; Ether 11.2%, -22.0%)
+  Plain doubling every order at 103% of its distance        23.1% in profit, -11.7% (Bitcoin 34.7%, -2.0%; Ether 11.5%, -21.5%)
+  Plain doubling every order at 104% of its distance        22.0% in profit, -17.8% (Bitcoin 32.8%, -13.3%; Ether 11.2%, -22.3%)
+  Plain doubling every order at 105% of its distance        21.4% in profit, -18.8% (Bitcoin 31.7%, -15.3%; Ether 11.2%, -22.3%)
+  Plain doubling every order at 106% of its distance        22.8% in profit, -12.7% (Bitcoin 34.4%, -3.8%; Ether 11.2%, -21.7%)
+  Plain doubling every order at 107% of its distance        20.9% in profit, -18.8% (Bitcoin 30.3%, -16.2%; Ether 11.5%, -21.4%)
+  Plain doubling every order at 108% of its distance        21.0% in profit, -19.3% (Bitcoin 30.9%, -16.4%; Ether 11.2%, -22.3%)
+  Plain doubling every order at 109% of its distance        22.5% in profit, -18.3% (Bitcoin 30.9%, -16.3%; Ether 14.2%, -20.4%)
+  Plain doubling every order at 110% of its distance        22.1% in profit, -18.3% (Bitcoin 31.1%, -15.8%; Ether 13.1%, -20.8%)
+  Plain doubling started at noon                            21.6% in profit, -18.5% (Bitcoin 31.5%, -15.9%; Ether 11.8%, -21.2%)
+  Plain doubling prices as the pools gave them              22.1% in profit, -19.0% (Bitcoin 32.8%, -15.6%; Ether 11.5%, -22.4%)
+  3Commas preset steps multiplied by 1.04 instead of 4      17.1% in profit, -15.1% (Bitcoin 17.8%, -11.6%; Ether 16.4%, -18.7%)
+  Block Research order prices by its rule                   41.3% in profit, -4.4% (Bitcoin 19.4%, -17.7%; Ether 63.1%, 8.8%)
+  Block Research order prices by its rule and one order more 38.1% in profit, -6.3% (Bitcoin 23.0%, -15.8%; Ether 53.3%, 3.3%)
+
+The same bots by what the coin did in the same days
+   90 days 3Commas preset  coin fell by more than 10%  636 bots, 11.2% in profit, result -14.5%, holding -24.8%
+   90 days 3Commas preset  coin between                211 bots, 79.1% in profit, result 3.9%, holding 0.2%
+   90 days 3Commas preset  coin rose by more than 10%  435 bots, 100.0% in profit, result 13.3%, holding 41.1%
+   90 days Block Research  coin fell by more than 10%  636 bots, 53.0% in profit, result -1.6%, holding -24.8%
+   90 days Block Research  coin between                211 bots, 87.7% in profit, result 3.7%, holding 0.2%
+   90 days Block Research  coin rose by more than 10%  435 bots, 100.0% in profit, result 5.6%, holding 41.1%
+   90 days Plain doubling  coin fell by more than 10%  636 bots, 10.1% in profit, result -18.1%, holding -24.8%
+   90 days Plain doubling  coin between                211 bots, 81.0% in profit, result 4.6%, holding 0.2%
+   90 days Plain doubling  coin rose by more than 10%  435 bots, 96.1% in profit, result 8.5%, holding 41.1%
+  365 days 3Commas preset  coin fell by more than 10%  487 bots, 11.5% in profit, result -21.6%, holding -29.9%
+  365 days 3Commas preset  coin between                114 bots, 71.9% in profit, result 3.8%, holding -3.4%
+  365 days 3Commas preset  coin rose by more than 10%  131 bots, 88.5% in profit, result 22.9%, holding 50.0%
+  365 days Block Research  coin fell by more than 10%  487 bots, 67.8% in profit, result 6.0%, holding -29.9%
+  365 days Block Research  coin between                114 bots, 97.4% in profit, result 20.8%, holding -3.4%
+  365 days Block Research  coin rose by more than 10%  131 bots, 100.0% in profit, result 23.2%, holding 50.0%
+  365 days Plain doubling  coin fell by more than 10%  487 bots, 3.9% in profit, result -29.5%, holding -29.9%
+  365 days Plain doubling  coin between                114 bots, 47.4% in profit, result -4.2%, holding -3.4%
+  365 days Plain doubling  coin rose by more than 10%  131 bots, 64.9% in profit, result 9.8%, holding 50.0%
+
+The same bots when the crash of 10 October 2025 went less or more deep
+  Bitcoin 102000 3Commas preset  90 days 55.2% in profit, -1.0%; 365 days 30.6%, -13.0%; 3x gone in a year 45.4%
+  Bitcoin 102000 Block Research  90 days 75.7% in profit, 0.7%; 365 days 82.8%, 8.5%; 3x gone in a year 0.0%
+  Bitcoin 102000 Plain doubling  90 days 59.6% in profit, -1.3%; 365 days 31.7%, -15.9%; 3x gone in a year 58.5%
+  Bitcoin 103000 3Commas preset  90 days 55.2% in profit, -1.0%; 365 days 30.6%, -13.0%; 3x gone in a year 45.4%
+  Bitcoin 103000 Block Research  90 days 75.7% in profit, 0.7%; 365 days 82.8%, 8.5%; 3x gone in a year 0.0%
+  Bitcoin 103000 Plain doubling  90 days 59.6% in profit, -1.3%; 365 days 31.7%, -15.9%; 3x gone in a year 58.5%
+  Bitcoin 104782 3Commas preset  90 days 55.2% in profit, -1.0%; 365 days 30.6%, -13.0%; 3x gone in a year 45.4%
+  Bitcoin 104782 Block Research  90 days 74.9% in profit, 0.6%; 365 days 79.0%, 7.7%; 3x gone in a year 0.0%
+  Bitcoin 104782 Plain doubling  90 days 59.6% in profit, -1.3%; 365 days 31.7%, -15.9%; 3x gone in a year 58.5%
+  Bitcoin 107000 3Commas preset  90 days 55.2% in profit, -1.0%; 365 days 30.6%, -13.0%; 3x gone in a year 45.4%
+  Bitcoin 107000 Block Research  90 days 74.9% in profit, 0.6%; 365 days 79.0%, 7.7%; 3x gone in a year 0.0%
+  Bitcoin 107000 Plain doubling  90 days 59.6% in profit, -1.3%; 365 days 31.7%, -15.9%; 3x gone in a year 58.5%
+  Ether   3350 3Commas preset  90 days 49.8% in profit, -3.0%; 365 days 38.8%, -6.4%; 3x gone in a year 65.3%
+  Ether   3350 Block Research  90 days 74.4% in profit, 2.9%; 365 days 77.3%, 15.1%; 3x gone in a year 1.1%
+  Ether   3350 Plain doubling  90 days 42.3% in profit, -9.4%; 365 days 11.5%, -21.2%; 3x gone in a year 81.7%
+  Ether   3436 3Commas preset  90 days 49.8% in profit, -3.0%; 365 days 38.8%, -6.4%; 3x gone in a year 65.3%
+  Ether   3436 Block Research  90 days 74.4% in profit, 2.9%; 365 days 77.3%, 15.1%; 3x gone in a year 1.1%
+  Ether   3436 Plain doubling  90 days 42.3% in profit, -9.4%; 365 days 11.5%, -21.2%; 3x gone in a year 81.7%
+  Ether   3600 3Commas preset  90 days 49.8% in profit, -3.0%; 365 days 38.8%, -6.4%; 3x gone in a year 65.3%
+  Ether   3600 Block Research  90 days 74.4% in profit, 2.8%; 365 days 77.3%, 15.1%; 3x gone in a year 1.1%
+  Ether   3600 Plain doubling  90 days 42.3% in profit, -9.4%; 365 days 11.5%, -21.2%; 3x gone in a year 81.7%
+
+The Block Research bot with its orders moved, by how deep the crash went, after a year
+  Bitcoin at 102000, order prices by its rule           72.8% in profit, 8.6% on both coins (Bitcoin 82.5%, 8.3%)
+  Bitcoin at 102000, every order at 90% of its distance 30.1% in profit, -12.3% on both coins (Bitcoin 33.3%, -10.7%)
+  Bitcoin at 102000, every order at 91% of its distance 29.8% in profit, -12.1% on both coins (Bitcoin 33.3%, -10.1%)
+  Bitcoin at 102000, every order at 92% of its distance 29.8% in profit, -12.0% on both coins (Bitcoin 33.3%, -10.2%)
+  Bitcoin at 102000, every order at 93% of its distance 66.7% in profit, 6.8% on both coins (Bitcoin 54.9%, 3.2%)
+  Bitcoin at 102000, every order at 94% of its distance 68.4% in profit, 6.9% on both coins (Bitcoin 58.2%, 3.5%)
+  Bitcoin at 102000, every order at 95% of its distance 68.6% in profit, 6.7% on both coins (Bitcoin 59.6%, 3.7%)
+  Bitcoin at 102000, every order at 96% of its distance 67.8% in profit, 6.1% on both coins (Bitcoin 58.2%, 2.9%)
+  Bitcoin at 102000, every order at 97% of its distance 67.9% in profit, 9.3% on both coins (Bitcoin 58.2%, 3.0%)
+  Bitcoin at 102000, every order at 98% of its distance 68.4% in profit, 9.5% on both coins (Bitcoin 59.3%, 3.3%)
+  Bitcoin at 102000, every order at 99% of its distance 79.4% in profit, 11.8% on both coins (Bitcoin 81.4%, 8.4%)
+  Bitcoin at 102000, every order at 100% of its distance 80.1% in profit, 11.8% on both coins (Bitcoin 82.8%, 8.5%)
+  Bitcoin at 102000, every order at 101% of its distance 79.9% in profit, 11.7% on both coins (Bitcoin 82.5%, 8.6%)
+  Bitcoin at 102000, every order at 102% of its distance 81.0% in profit, 11.9% on both coins (Bitcoin 83.9%, 8.6%)
+  Bitcoin at 102000, every order at 103% of its distance 73.1% in profit, 8.5% on both coins (Bitcoin 82.8%, 8.2%)
+  Bitcoin at 102000, every order at 104% of its distance 73.4% in profit, 8.5% on both coins (Bitcoin 83.1%, 8.1%)
+  Bitcoin at 102000, every order at 105% of its distance 73.4% in profit, 8.5% on both coins (Bitcoin 82.5%, 8.0%)
+  Bitcoin at 102000, every order at 106% of its distance 73.0% in profit, 8.3% on both coins (Bitcoin 81.1%, 7.6%)
+  Bitcoin at 102000, every order at 107% of its distance 72.7% in profit, 8.3% on both coins (Bitcoin 80.9%, 7.4%)
+  Bitcoin at 102000, every order at 108% of its distance 69.9% in profit, 7.2% on both coins (Bitcoin 74.3%, 5.0%)
+  Bitcoin at 102000, every order at 109% of its distance 70.6% in profit, 7.3% on both coins (Bitcoin 74.3%, 5.0%)
+  Bitcoin at 102000, every order at 110% of its distance 66.3% in profit, 6.4% on both coins (Bitcoin 69.7%, 4.4%)
+  Bitcoin at 103000, order prices by its rule           72.8% in profit, 8.6% on both coins (Bitcoin 82.5%, 8.3%)
+  Bitcoin at 103000, every order at 90% of its distance 30.1% in profit, -12.3% on both coins (Bitcoin 33.3%, -10.7%)
+  Bitcoin at 103000, every order at 91% of its distance 29.8% in profit, -12.1% on both coins (Bitcoin 33.3%, -10.1%)
+  Bitcoin at 103000, every order at 92% of its distance 29.8% in profit, -12.0% on both coins (Bitcoin 33.3%, -10.2%)
+  Bitcoin at 103000, every order at 93% of its distance 66.7% in profit, 6.8% on both coins (Bitcoin 54.9%, 3.2%)
+  Bitcoin at 103000, every order at 94% of its distance 68.4% in profit, 6.9% on both coins (Bitcoin 58.2%, 3.5%)
+  Bitcoin at 103000, every order at 95% of its distance 68.6% in profit, 6.7% on both coins (Bitcoin 59.6%, 3.7%)
+  Bitcoin at 103000, every order at 96% of its distance 67.8% in profit, 6.1% on both coins (Bitcoin 58.2%, 2.9%)
+  Bitcoin at 103000, every order at 97% of its distance 67.9% in profit, 9.3% on both coins (Bitcoin 58.2%, 3.0%)
+  Bitcoin at 103000, every order at 98% of its distance 68.4% in profit, 9.5% on both coins (Bitcoin 59.3%, 3.3%)
+  Bitcoin at 103000, every order at 99% of its distance 79.4% in profit, 11.8% on both coins (Bitcoin 81.4%, 8.4%)
+  Bitcoin at 103000, every order at 100% of its distance 80.1% in profit, 11.8% on both coins (Bitcoin 82.8%, 8.5%)
+  Bitcoin at 103000, every order at 101% of its distance 79.9% in profit, 11.7% on both coins (Bitcoin 82.5%, 8.6%)
+  Bitcoin at 103000, every order at 102% of its distance 81.0% in profit, 11.9% on both coins (Bitcoin 83.9%, 8.6%)
+  Bitcoin at 103000, every order at 103% of its distance 73.1% in profit, 8.5% on both coins (Bitcoin 82.8%, 8.2%)
+  Bitcoin at 103000, every order at 104% of its distance 73.4% in profit, 8.5% on both coins (Bitcoin 83.1%, 8.1%)
+  Bitcoin at 103000, every order at 105% of its distance 73.4% in profit, 8.5% on both coins (Bitcoin 82.5%, 8.0%)
+  Bitcoin at 103000, every order at 106% of its distance 69.8% in profit, 7.7% on both coins (Bitcoin 74.9%, 6.3%)
+  Bitcoin at 103000, every order at 107% of its distance 70.9% in profit, 7.9% on both coins (Bitcoin 77.3%, 6.8%)
+  Bitcoin at 103000, every order at 108% of its distance 72.7% in profit, 8.3% on both coins (Bitcoin 79.8%, 7.1%)
+  Bitcoin at 103000, every order at 109% of its distance 68.4% in profit, 7.1% on both coins (Bitcoin 69.9%, 4.4%)
+  Bitcoin at 103000, every order at 110% of its distance 66.3% in profit, 6.4% on both coins (Bitcoin 69.7%, 4.4%)
+  Bitcoin at 104782, order prices by its rule           41.3% in profit, -4.4% on both coins (Bitcoin 19.4%, -17.7%)
+  Bitcoin at 104782, every order at 90% of its distance 30.1% in profit, -12.3% on both coins (Bitcoin 33.3%, -10.7%)
+  Bitcoin at 104782, every order at 91% of its distance 29.8% in profit, -12.1% on both coins (Bitcoin 33.3%, -10.1%)
+  Bitcoin at 104782, every order at 92% of its distance 29.8% in profit, -12.0% on both coins (Bitcoin 33.3%, -10.2%)
+  Bitcoin at 104782, every order at 93% of its distance 66.7% in profit, 6.8% on both coins (Bitcoin 54.9%, 3.2%)
+  Bitcoin at 104782, every order at 94% of its distance 68.4% in profit, 6.9% on both coins (Bitcoin 58.2%, 3.5%)
+  Bitcoin at 104782, every order at 95% of its distance 68.6% in profit, 6.7% on both coins (Bitcoin 59.6%, 3.7%)
+  Bitcoin at 104782, every order at 96% of its distance 66.7% in profit, 5.7% on both coins (Bitcoin 56.0%, 2.2%)
+  Bitcoin at 104782, every order at 97% of its distance 66.9% in profit, 9.0% on both coins (Bitcoin 56.3%, 2.3%)
+  Bitcoin at 104782, every order at 98% of its distance 67.6% in profit, 9.1% on both coins (Bitcoin 57.7%, 2.6%)
+  Bitcoin at 104782, every order at 99% of its distance 77.7% in profit, 11.4% on both coins (Bitcoin 78.1%, 7.5%)
+  Bitcoin at 104782, every order at 100% of its distance 78.1% in profit, 11.4% on both coins (Bitcoin 79.0%, 7.7%)
+  Bitcoin at 104782, every order at 101% of its distance 78.0% in profit, 11.4% on both coins (Bitcoin 78.7%, 7.9%)
+  Bitcoin at 104782, every order at 102% of its distance 78.3% in profit, 11.2% on both coins (Bitcoin 78.4%, 7.3%)
+  Bitcoin at 104782, every order at 103% of its distance 41.3% in profit, -4.6% on both coins (Bitcoin 19.1%, -18.0%)
+  Bitcoin at 104782, every order at 104% of its distance 44.1% in profit, -3.5% on both coins (Bitcoin 24.6%, -16.0%)
+  Bitcoin at 104782, every order at 105% of its distance 69.5% in profit, 7.9% on both coins (Bitcoin 74.9%, 6.7%)
+  Bitcoin at 104782, every order at 106% of its distance 69.8% in profit, 7.7% on both coins (Bitcoin 74.9%, 6.3%)
+  Bitcoin at 104782, every order at 107% of its distance 70.9% in profit, 7.9% on both coins (Bitcoin 77.3%, 6.8%)
+  Bitcoin at 104782, every order at 108% of its distance 72.7% in profit, 8.3% on both coins (Bitcoin 79.8%, 7.1%)
+  Bitcoin at 104782, every order at 109% of its distance 68.4% in profit, 7.1% on both coins (Bitcoin 69.9%, 4.4%)
+  Bitcoin at 104782, every order at 110% of its distance 66.3% in profit, 6.4% on both coins (Bitcoin 69.7%, 4.4%)
+  Bitcoin at 107000, order prices by its rule           41.3% in profit, -4.4% on both coins (Bitcoin 19.4%, -17.7%)
+  Bitcoin at 107000, every order at 90% of its distance 29.9% in profit, -12.5% on both coins (Bitcoin 33.1%, -11.2%)
+  Bitcoin at 107000, every order at 91% of its distance 29.6% in profit, -12.7% on both coins (Bitcoin 33.1%, -11.3%)
+  Bitcoin at 107000, every order at 92% of its distance 38.7% in profit, -5.8% on both coins (Bitcoin 51.1%, 2.1%)
+  Bitcoin at 107000, every order at 93% of its distance 55.7% in profit, -0.2% on both coins (Bitcoin 33.1%, -10.7%)
+  Bitcoin at 107000, every order at 94% of its distance 67.1% in profit, 6.6% on both coins (Bitcoin 55.5%, 2.7%)
+  Bitcoin at 107000, every order at 95% of its distance 67.2% in profit, 6.3% on both coins (Bitcoin 56.8%, 3.0%)
+  Bitcoin at 107000, every order at 96% of its distance 66.3% in profit, 5.7% on both coins (Bitcoin 55.2%, 2.2%)
+  Bitcoin at 107000, every order at 97% of its distance 66.5% in profit, 9.0% on both coins (Bitcoin 55.5%, 2.2%)
+  Bitcoin at 107000, every order at 98% of its distance 67.6% in profit, 9.1% on both coins (Bitcoin 57.7%, 2.6%)
+  Bitcoin at 107000, every order at 99% of its distance 77.7% in profit, 11.4% on both coins (Bitcoin 78.1%, 7.5%)
+  Bitcoin at 107000, every order at 100% of its distance 78.1% in profit, 11.4% on both coins (Bitcoin 79.0%, 7.7%)
+  Bitcoin at 107000, every order at 101% of its distance 78.0% in profit, 11.4% on both coins (Bitcoin 78.7%, 7.9%)
+  Bitcoin at 107000, every order at 102% of its distance 78.3% in profit, 11.2% on both coins (Bitcoin 78.4%, 7.3%)
+  Bitcoin at 107000, every order at 103% of its distance 41.3% in profit, -4.6% on both coins (Bitcoin 19.1%, -18.0%)
+  Bitcoin at 107000, every order at 104% of its distance 44.1% in profit, -3.5% on both coins (Bitcoin 24.6%, -16.0%)
+  Bitcoin at 107000, every order at 105% of its distance 69.5% in profit, 7.9% on both coins (Bitcoin 74.9%, 6.7%)
+  Bitcoin at 107000, every order at 106% of its distance 69.8% in profit, 7.7% on both coins (Bitcoin 74.9%, 6.3%)
+  Bitcoin at 107000, every order at 107% of its distance 70.9% in profit, 7.9% on both coins (Bitcoin 77.3%, 6.8%)
+  Bitcoin at 107000, every order at 108% of its distance 72.7% in profit, 8.3% on both coins (Bitcoin 79.8%, 7.1%)
+  Bitcoin at 107000, every order at 109% of its distance 68.4% in profit, 7.1% on both coins (Bitcoin 69.9%, 4.4%)
+  Bitcoin at 107000, every order at 110% of its distance 66.3% in profit, 6.4% on both coins (Bitcoin 69.7%, 4.4%)
+
+One bot for the whole two years
+  Bitcoin 3Commas preset  139 deals closed, all in profit; half within 11.0 hours, longest 51 days; all orders used on 331 of 730 days; open deal at worst -47.1%; put aside 38.9%, result 14.3%; still open with 4 orders after 359 days
+  Bitcoin Block Research  215 deals closed, all in profit; half within 17.8 hours, longest 112 days; all orders used on 179 of 730 days; open deal at worst -22.7%; put aside 27.8%, result 27.7%; still open with 3 orders after 9 days
+  Bitcoin Plain doubling  136 deals closed, all in profit; half within 29.3 hours, longest 21 days; all orders used on 391 of 730 days; open deal at worst -48.7%; put aside 35.0%, result 8.1%; still open with 6 orders after 361 days
+  Ether   3Commas preset  148 deals closed, all in profit; half within 5.0 hours, longest 179 days; all orders used on 520 of 730 days; open deal at worst -58.2%; put aside 42.2%, result 13.8%; still open with 4 orders after 339 days
+  Ether   Block Research  373 deals closed, all in profit; half within 8.6 hours, longest 227 days; all orders used on 237 of 730 days; open deal at worst -38.7%; put aside 51.4%, result 51.2%; still open with 3 orders after 9 days
+  Ether   Plain doubling  113 deals closed, all in profit; half within 14.9 hours, longest 216 days; all orders used on 590 of 730 days; open deal at worst -64.0%; put aside 30.6%, result -7.6%; still open with 6 orders after 359 days
+
+The same bots with borrowed money: share whose money was gone
+  Bitcoin 3Commas preset  2x: within 90 days 0.0%, within a year 0.0% of 366 | chance 0.2%, 9.2%
+  Bitcoin 3Commas preset  3x: within 90 days 0.0%, within a year 45.4% of 366 | chance 3.4%, 31.2%
+  Bitcoin 3Commas preset  5x: within 90 days 10.9%, within a year 65.0% of 366 | chance 16.9%, 54.7%
+  Bitcoin 3Commas preset  10x: within 90 days 28.7%, within a year 74.3% of 366 | chance 41.6%, 74.5%
+  Bitcoin Block Research  2x: within 90 days 0.0%, within a year 0.0% of 366 | chance 0.1%, 7.0%
+  Bitcoin Block Research  3x: within 90 days 0.0%, within a year 0.0% of 366 | chance 2.1%, 22.5%
+  Bitcoin Block Research  5x: within 90 days 0.0%, within a year 42.1% of 366 | chance 9.8%, 41.8%
+  Bitcoin Block Research  10x: within 90 days 0.0%, within a year 64.8% of 366 | chance 24.8%, 60.8%
+  Bitcoin Plain doubling  2x: within 90 days 0.0%, within a year 0.0% of 366 | chance 0.2%, 10.0%
+  Bitcoin Plain doubling  3x: within 90 days 0.0%, within a year 58.5% of 366 | chance 4.0%, 30.6%
+  Bitcoin Plain doubling  5x: within 90 days 11.5%, within a year 65.0% of 366 | chance 17.9%, 52.5%
+  Bitcoin Plain doubling  10x: within 90 days 29.8%, within a year 72.7% of 366 | chance 42.8%, 73.5%
+  Ether   3Commas preset  2x: within 90 days 7.1%, within a year 28.7% of 366 | chance 2.6%, 25.6%
+  Ether   3Commas preset  3x: within 90 days 20.5%, within a year 65.3% of 366 | chance 16.3%, 50.1%
+  Ether   3Commas preset  5x: within 90 days 45.4%, within a year 88.5% of 366 | chance 40.4%, 70.3%
+  Ether   3Commas preset  10x: within 90 days 63.9%, within a year 98.4% of 366 | chance 67.6%, 86.0%
+  Ether   Block Research  2x: within 90 days 1.1%, within a year 1.1% of 366 | chance 1.5%, 19.2%
+  Ether   Block Research  3x: within 90 days 1.1%, within a year 1.1% of 366 | chance 9.5%, 39.0%
+  Ether   Block Research  5x: within 90 days 19.7%, within a year 51.6% of 366 | chance 26.7%, 59.0%
+  Ether   Block Research  10x: within 90 days 51.6%, within a year 85.5% of 366 | chance 50.3%, 77.7%
+  Ether   Plain doubling  2x: within 90 days 7.7%, within a year 48.1% of 366 | chance 2.9%, 24.8%
+  Ether   Plain doubling  3x: within 90 days 42.6%, within a year 81.7% of 366 | chance 16.5%, 48.1%
+  Ether   Plain doubling  5x: within 90 days 53.8%, within a year 100.0% of 366 | chance 39.7%, 67.6%
+  Ether   Plain doubling  10x: within 90 days 71.0%, within a year 100.0% of 366 | chance 66.2%, 84.6%
+
+600 settings, bots of 90 days
+  bitcoin: first year 0.0% to 12.6%, middle 6.7%, 600 above zero; second year -11.9% to 2.3%, middle -7.4%, 46 above zero
+    best of the first year: {"step":0.01,"wider":1,"larger":2,"orders":5,"target":0.02} 12.6%, then -9.6%, place 502
+    the 20 best of the first year in the second: -8.4% against -6.3% for all
+  ether: first year -10.4% to 11.2%, middle 1.7%, 407 above zero; second year -16.3% to 3.7%, middle -9.6%, 43 above zero
+    best of the first year: {"step":0.03,"wider":1,"larger":1.5,"orders":8,"target":0.05} 11.2%, then -4.4%, place 131
+    the 20 best of the first year in the second: -8.1% against -8.3% for all
+
+Doubling after a loss: did the account double before it was gone?
+  Bitcoin 1% up   fee 0.1%: 0 doubled, 631 broke, 99 open: 0.0% | chance 0.0%; middle 19.4 days; longest row 6
+  Bitcoin 1% down fee 0.1%: 0 doubled, 721 broke, 9 open: 0.0% | chance 0.0%; middle 15.4 days; longest row 7
+  Bitcoin 1% up   fee 0.0%: 252 doubled, 422 broke, 56 open: 37.4% | chance 32.9%; middle 24.6 days; longest row 7
+  Bitcoin 1% down fee 0.0%: 231 doubled, 490 broke, 9 open: 32.0% | chance 32.5%; middle 17.3 days; longest row 7
+  Bitcoin 2% up   fee 0.1%: 0 doubled, 609 broke, 121 open: 0.0% | chance 6.6%; middle 72.1 days; longest row 7
+  Bitcoin 2% down fee 0.1%: 3 doubled, 714 broke, 13 open: 0.4% | chance 5.8%; middle 91.3 days; longest row 7
+  Bitcoin 2% up   fee 0.0%: 143 doubled, 466 broke, 121 open: 23.5% | chance 31.5%; middle 72.1 days; longest row 7
+  Bitcoin 2% down fee 0.0%: 149 doubled, 568 broke, 13 open: 20.8% | chance 30.1%; middle 92.2 days; longest row 7
+  Bitcoin 3% up   fee 0.1%: 0 doubled, 609 broke, 121 open: 0.0% | chance 7.7%; middle 89.0 days; longest row 7
+  Bitcoin 3% down fee 0.1%: 0 doubled, 688 broke, 42 open: 0.0% | chance 6.2%; middle 93.9 days; longest row 7
+  Bitcoin 3% up   fee 0.0%: 79 doubled, 530 broke, 121 open: 13.0% | chance 28.7%; middle 92.0 days; longest row 7
+  Bitcoin 3% down fee 0.0%: 136 doubled, 552 broke, 42 open: 19.8% | chance 27.4%; middle 106.3 days; longest row 7
+  Ether   1% up   fee 0.1%: 0 doubled, 714 broke, 16 open: 0.0% | chance 0.0%; middle 9.5 days; longest row 6
+  Ether   1% down fee 0.1%: 0 doubled, 718 broke, 12 open: 0.0% | chance 0.0%; middle 8.6 days; longest row 7
+  Ether   1% up   fee 0.0%: 213 doubled, 501 broke, 16 open: 29.8% | chance 32.5%; middle 10.8 days; longest row 7
+  Ether   1% down fee 0.0%: 201 doubled, 517 broke, 12 open: 28.0% | chance 31.7%; middle 9.1 days; longest row 7
+  Ether   2% up   fee 0.1%: 2 doubled, 597 broke, 131 open: 0.3% | chance 6.1%; middle 25.9 days; longest row 7
+  Ether   2% down fee 0.1%: 85 doubled, 628 broke, 17 open: 11.9% | chance 6.1%; middle 20.8 days; longest row 7
+  Ether   2% up   fee 0.0%: 154 doubled, 461 broke, 115 open: 25.0% | chance 32.3%; middle 30.2 days; longest row 7
+  Ether   2% down fee 0.0%: 199 doubled, 514 broke, 17 open: 27.9% | chance 31.7%; middle 27.7 days; longest row 7
+  Ether   3% up   fee 0.1%: 15 doubled, 498 broke, 217 open: 2.9% | chance 14.3%; middle 60.1 days; longest row 7
+  Ether   3% down fee 0.1%: 56 doubled, 374 broke, 300 open: 13.0% | chance 12.6%; middle 38.8 days; longest row 7
+  Ether   3% up   fee 0.0%: 136 doubled, 437 broke, 157 open: 23.7% | chance 31.7%; middle 70.1 days; longest row 7
+  Ether   3% down fee 0.0%: 134 doubled, 374 broke, 222 open: 26.4% | chance 29.4%; middle 47.9 days; longest row 7

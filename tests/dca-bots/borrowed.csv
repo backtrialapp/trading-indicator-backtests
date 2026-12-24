@@ -1,0 +1,25 @@
+coin,bot,times,bots,gone_in_90_days,gone_in_a_year,chance_in_90_days,chance_in_a_year
+Bitcoin,3Commas preset,2,366,0,0,0.001604,0.092264
+Bitcoin,3Commas preset,3,366,0,0.453552,0.034245,0.311981
+Bitcoin,3Commas preset,5,366,0.10929,0.650273,0.169434,0.546509
+Bitcoin,3Commas preset,10,366,0.286885,0.743169,0.416321,0.744717
+Bitcoin,Block Research,2,366,0,0,0.000566,0.069528
+Bitcoin,Block Research,3,366,0,0,0.021038,0.224623
+Bitcoin,Block Research,5,366,0,0.420765,0.097925,0.418302
+Bitcoin,Block Research,10,366,0,0.647541,0.248208,0.607642
+Bitcoin,Plain doubling,2,366,0,0,0.001981,0.1
+Bitcoin,Plain doubling,3,366,0,0.584699,0.040094,0.305943
+Bitcoin,Plain doubling,5,366,0.114754,0.650273,0.179151,0.524623
+Bitcoin,Plain doubling,10,366,0.297814,0.726776,0.428019,0.735472
+Ether,3Commas preset,2,366,0.071038,0.286885,0.025566,0.255566
+Ether,3Commas preset,3,366,0.204918,0.653005,0.162547,0.501038
+Ether,3Commas preset,5,366,0.453552,0.885246,0.403774,0.702642
+Ether,3Commas preset,10,366,0.639344,0.983607,0.676038,0.859811
+Ether,Block Research,2,366,0.010929,0.010929,0.015094,0.191887
+Ether,Block Research,3,366,0.010929,0.010929,0.094623,0.390377
+Ether,Block Research,5,366,0.196721,0.516393,0.267358,0.589528
+Ether,Block Research,10,366,0.516393,0.855191,0.502925,0.777264
+Ether,Plain doubling,2,366,0.076503,0.480874,0.02934,0.248113
+Ether,Plain doubling,3,366,0.42623,0.81694,0.165189,0.480566
+Ether,Plain doubling,5,366,0.538251,1,0.396792,0.676132
+Ether,Plain doubling,10,366,0.710383,1,0.66217,0.846226

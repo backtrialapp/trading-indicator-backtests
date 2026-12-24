@@ -1,0 +1,7 @@
+coin,bot,deals_closed,closed_in_profit,one_order,all_orders,middle_hours,longest_days,days_all_orders_used,deepest_open_loss,put_aside,result,open_orders,open_for_days,candles_with_both
+Bitcoin,3Commas preset,139,139,63,2,11,50.645833,331,-0.471401,0.389196,0.14312,4,359.416667,1
+Bitcoin,Block Research,215,215,118,4,17.75,111.854167,179,-0.227404,0.277647,0.276724,3,9.190972,0
+Bitcoin,Plain doubling,136,136,75,7,29.333333,20.927083,391,-0.487446,0.349841,0.080881,6,360.892361,1
+Ether,3Commas preset,148,148,68,5,5,179.104167,520,-0.582047,0.422079,0.138498,4,338.78125,0
+Ether,Block Research,373,373,205,7,8.583333,226.59375,237,-0.386595,0.513921,0.512216,3,9.152778,2
+Ether,Plain doubling,113,113,57,8,14.916667,215.90625,590,-0.63964,0.306349,-0.075953,6,359.166667,0

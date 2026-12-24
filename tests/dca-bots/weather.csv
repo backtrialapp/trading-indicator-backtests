@@ -1,0 +1,19 @@
+days,bot,coin_did,bots,in_profit,result,holding
+90,3Commas preset,fell by more than 10%,636,0.111635,-0.144587,-0.248353
+90,3Commas preset,between,211,0.791469,0.039075,0.002432
+90,3Commas preset,rose by more than 10%,435,1,0.133329,0.410622
+90,Block Research,fell by more than 10%,636,0.529874,-0.015965,-0.248353
+90,Block Research,between,211,0.876777,0.036633,0.002432
+90,Block Research,rose by more than 10%,435,1,0.05582,0.410622
+90,Plain doubling,fell by more than 10%,636,0.100629,-0.181055,-0.248353
+90,Plain doubling,between,211,0.810427,0.045544,0.002432
+90,Plain doubling,rose by more than 10%,435,0.96092,0.0847,0.410622
+365,3Commas preset,fell by more than 10%,487,0.11499,-0.216247,-0.299271
+365,3Commas preset,between,114,0.719298,0.038296,-0.03431
+365,3Commas preset,rose by more than 10%,131,0.885496,0.228666,0.500089
+365,Block Research,fell by more than 10%,487,0.677618,0.060249,-0.299271
+365,Block Research,between,114,0.973684,0.207665,-0.03431
+365,Block Research,rose by more than 10%,131,1,0.232077,0.500089
+365,Plain doubling,fell by more than 10%,487,0.039014,-0.295093,-0.299271
+365,Plain doubling,between,114,0.473684,-0.042202,-0.03431
+365,Plain doubling,rose by more than 10%,131,0.648855,0.097653,0.500089
