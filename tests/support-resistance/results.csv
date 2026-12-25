@@ -1,0 +1,567 @@
+prices,question,which,chart,real_lines,share,other_lines,share_others,difference,margin
+Bitcoin and Ether,bounced,first test,all,38451,0.439364,385181,0.463164,-0.023800,0.005497
+Bitcoin and Ether,bounced,first test,5 minutes,26673,0.440033,267167,0.462943,-0.022910,0.005693
+Bitcoin and Ether,bounced,first test,15 minutes,8965,0.439264,89858,0.467015,-0.027751,0.009982
+Bitcoin and Ether,bounced,first test,1 hour,2209,0.440923,22105,0.453924,-0.013001,0.018828
+Bitcoin and Ether,bounced,first test,4 hours,534,0.415730,5348,0.459050,-0.043320,0.041522
+Bitcoin and Ether,bounced,first test,1 day,70,0.328571,703,0.376956,-0.048384,0.112684
+Bitcoin and Ether,bounced,"first test, support",all,19123,0.442190,191687,0.466568,-0.024378,0.008129
+Bitcoin and Ether,bounced,"first test, resistance",all,19328,0.436569,193494,0.459792,-0.023223,0.007015
+Bitcoin and Ether,bounced,"first test, random lines short of the real one",all,38451,0.439364,193842,0.482800,-0.043436,0.007187
+Bitcoin and Ether,bounced,"first test, random lines beyond the real one",all,38451,0.439364,191339,0.443271,-0.003906,0.006085
+Bitcoin and Ether,bounced,test 2,all,16614,0.464548,175437,0.478286,-0.013738,0.008226
+Bitcoin and Ether,bounced,test 3,all,7587,0.464742,82354,0.474743,-0.010001,0.011991
+Bitcoin and Ether,bounced,test 4,all,3471,0.462115,38407,0.473950,-0.011835,0.017837
+Bitcoin and Ether,bounced,test 5,all,1575,0.497143,17855,0.477793,0.019350,0.025106
+Bitcoin and Ether,bounced,zone with no other turning points,all,20639,0.441155,163764,0.465847,-0.024692,0.008619
+Bitcoin and Ether,bounced,zone with 1 other turning points,all,11232,0.440082,132900,0.461633,-0.021551,0.008984
+Bitcoin and Ether,bounced,zone with 2 other turning points,all,4567,0.431574,59653,0.460212,-0.028637,0.014900
+Bitcoin and Ether,bounced,zone with 3 or more other turning points,all,2013,0.434675,28864,0.461093,-0.026419,0.022227
+Bitcoin and Ether,bounced,the price had gone less than 2 steps away,all,14926,0.456921,149435,0.486426,-0.029505,0.008982
+Bitcoin and Ether,bounced,the price had gone 2 to 4 steps away,all,18568,0.433057,185860,0.453551,-0.020494,0.007222
+Bitcoin and Ether,bounced,the price had gone 4 or more steps away,all,4957,0.410127,49886,0.429299,-0.019172,0.015016
+Bitcoin and Ether,bounced,yesterday,1 hour,1337,0.446522,13876,0.486740,-0.040218,0.028390
+Bitcoin and Ether,bounced,last week,1 hour,185,0.454054,1892,0.445032,0.009022,0.073224
+Bitcoin and Ether,bounced,round numbers,1 hour,1855,0.492183,16536,0.503870,-0.011687,0.019314
+Bitcoin and Ether,bounced,very round numbers,1 hour,623,0.460674,5572,0.490129,-0.029455,0.043238
+Bitcoin and Ether,held after a breakout,"broken line, first return",all,36443,0.464342,363989,0.467190,-0.002848,0.005994
+Bitcoin and Ether,held after a breakout,"broken line, first return",5 minutes,25255,0.462166,252588,0.463466,-0.001300,0.006450
+Bitcoin and Ether,held after a breakout,"broken line, first return",15 minutes,8578,0.472021,85316,0.478011,-0.005990,0.011023
+Bitcoin and Ether,held after a breakout,"broken line, first return",1 hour,2076,0.465800,20675,0.469698,-0.003898,0.021903
+Bitcoin and Ether,held after a breakout,"broken line, first return",4 hours,477,0.438155,4849,0.454939,-0.016784,0.039126
+Bitcoin and Ether,held after a breakout,"broken line, first return",1 day,57,0.438596,561,0.511586,-0.072990,0.122695
+Bitcoin and Ether,turned back,0.25 step before the line,all,38406,0.452846,384998,0.467483,-0.014637,0.005675
+Bitcoin and Ether,turned back,0.5 step before the line,all,37865,0.471966,379225,0.470837,0.001130,0.005561
+Bitcoin and Ether,turned back,0.75 step before the line,all,36658,0.484805,366767,0.472807,0.011999,0.005927
+Bitcoin and Ether,turned back,1 step before the line,all,34801,0.494698,348228,0.474425,0.020274,0.006087
+Bitcoin and Ether,turned back,1.5 steps before the line,all,30017,0.492154,299846,0.476688,0.015466,0.006456
+Bitcoin and Ether,turned back,2 steps before the line,all,24081,0.489722,240553,0.479133,0.010589,0.006321
+Bitcoin and Ether,turned back,1 step before the line,5 minutes,24199,0.488367,242165,0.473186,0.015182,0.006375
+Bitcoin and Ether,turned back,1 step before the line,15 minutes,8025,0.512523,80389,0.482616,0.029908,0.010094
+Bitcoin and Ether,turned back,1 step before the line,1 hour,2022,0.498516,20158,0.463538,0.034978,0.022622
+Bitcoin and Ether,turned back,1 step before the line,4 hours,486,0.506173,4820,0.453527,0.052646,0.042128
+Bitcoin and Ether,turned back,1 step before the line,1 day,69,0.449275,696,0.419540,0.029735,0.119126
+Bitcoin and Ether,turned back,1 step before support,all,17567,0.496727,175687,0.477269,0.019458,0.007891
+Bitcoin and Ether,turned back,1 step before resistance,all,17234,0.492631,172541,0.471529,0.021102,0.008516
+Bitcoin and Ether,turned back,"1 step before the line, random lines short of the real one",all,34801,0.494698,157249,0.491030,0.003668,0.006745
+Bitcoin and Ether,turned back,"1 step before the line, random lines beyond the real one",all,34801,0.494698,190979,0.460752,0.033946,0.007615
+Bitcoin and Ether,turned back,1 step before a zone with no other turning points,all,18697,0.485265,147671,0.458750,0.026515,0.010010
+Bitcoin and Ether,turned back,1 step before a zone with 1 other turning points,all,10144,0.504535,120378,0.480470,0.024065,0.010149
+Bitcoin and Ether,turned back,1 step before a zone with 2 other turning points,all,4124,0.505335,54175,0.494139,0.011195,0.014991
+Bitcoin and Ether,turned back,1 step before a zone with 3 or more other turning points,all,1836,0.512527,26004,0.494385,0.018142,0.022440
+Bitcoin and Ether,turned back,1 step before: yesterday,1 hour,1374,0.517467,14130,0.496320,0.021147,0.029132
+Bitcoin and Ether,turned back,1 step before: last week,1 hour,212,0.542453,1995,0.465664,0.076789,0.072503
+Bitcoin and Ether,turned back,1 step before: round numbers,1 hour,1116,0.489247,10215,0.504063,-0.014815,0.027617
+Bitcoin and Ether,turned back,1 step before: very round numbers,1 hour,625,0.500800,5516,0.497281,0.003519,0.043148
+Bitcoin and Ether,bounced,"first test, after a candle that turns",all,3692,0.500813,36933,0.507459,-0.006647,0.014979
+Bitcoin and Ether,false breakout within 5 candles,any close beyond the line,all,38907,0.560028,389211,0.574997,-0.014969,0.005081
+Bitcoin and Ether,false breakout within 5 candles,any close beyond the line,5 minutes,27140,0.568902,271473,0.580629,-0.011727,0.005485
+Bitcoin and Ether,false breakout within 5 candles,any close beyond the line,15 minutes,8987,0.547680,89941,0.571552,-0.023872,0.009885
+Bitcoin and Ether,false breakout within 5 candles,any close beyond the line,1 hour,2193,0.515732,21903,0.537369,-0.021637,0.019042
+Bitcoin and Ether,false breakout within 5 candles,any close beyond the line,4 hours,522,0.511494,5255,0.515319,-0.003824,0.035539
+Bitcoin and Ether,false breakout within 5 candles,any close beyond the line,1 day,65,0.446154,639,0.447574,-0.001420,0.099243
+Bitcoin and Ether,false breakout within 5 candles,closed up to a quarter step beyond,all,12308,0.726926,136071,0.734411,-0.007485,0.008164
+Bitcoin and Ether,false breakout within 5 candles,closed a quarter to half a step beyond,all,8444,0.651350,86401,0.641011,0.010339,0.010337
+Bitcoin and Ether,false breakout within 5 candles,closed half to one step beyond,all,9412,0.516893,90404,0.515884,0.001009,0.009580
+Bitcoin and Ether,false breakout within 5 candles,closed one step or more beyond,all,8743,0.283312,76335,0.286120,-0.002808,0.008293
+Bitcoin and Ether,false breakout within 20 candles,any close beyond the line,all,38907,0.734110,389211,0.747330,-0.013220,0.004475
+Bitcoin and Ether,false breakout within 20 candles,any close beyond the line,5 minutes,27140,0.743662,271473,0.757184,-0.013521,0.004486
+Bitcoin and Ether,false breakout within 20 candles,any close beyond the line,15 minutes,8987,0.718148,89941,0.731168,-0.013020,0.008504
+Bitcoin and Ether,false breakout within 20 candles,any close beyond the line,1 hour,2193,0.694482,21903,0.707803,-0.013320,0.016097
+Bitcoin and Ether,false breakout within 20 candles,any close beyond the line,4 hours,522,0.699234,5255,0.700666,-0.001432,0.033655
+Bitcoin and Ether,false breakout within 20 candles,any close beyond the line,1 day,65,0.569231,639,0.574335,-0.005104,0.096085
+Bitcoin and Ether,false breakout within 20 candles,closed up to a quarter step beyond,all,12308,0.853754,136071,0.857824,-0.004071,0.005520
+Bitcoin and Ether,false breakout within 20 candles,closed a quarter to half a step beyond,all,8444,0.808029,86401,0.805106,0.002923,0.009239
+Bitcoin and Ether,false breakout within 20 candles,closed half to one step beyond,all,9412,0.726413,90404,0.724625,0.001788,0.009090
+Bitcoin and Ether,false breakout within 20 candles,closed one step or more beyond,all,8743,0.502573,76335,0.511862,-0.009289,0.009681
+Bitcoin and Ether,came back to the line within 20 candles,any close beyond the line,all,38907,0.832292,389211,0.845798,-0.013506,0.004042
+Bitcoin and Ether,came back to the line within 20 candles,any close beyond the line,5 minutes,27140,0.841157,271473,0.853345,-0.012188,0.003816
+Bitcoin and Ether,came back to the line within 20 candles,any close beyond the line,15 minutes,8987,0.817625,89941,0.833713,-0.016088,0.007338
+Bitcoin and Ether,came back to the line within 20 candles,any close beyond the line,1 hour,2193,0.797538,21903,0.813678,-0.016141,0.015613
+Bitcoin and Ether,came back to the line within 20 candles,any close beyond the line,4 hours,522,0.795019,5255,0.813701,-0.018682,0.031973
+Bitcoin and Ether,came back to the line within 20 candles,any close beyond the line,1 day,65,0.630769,639,0.705790,-0.075021,0.103568
+Bitcoin and Ether,came back to the line within 20 candles,closed up to a quarter step beyond,all,12308,0.954826,136071,0.956023,-0.001197,0.004011
+Bitcoin and Ether,came back to the line within 20 candles,closed a quarter to half a step beyond,all,8444,0.906324,86401,0.908786,-0.002462,0.007056
+Bitcoin and Ether,came back to the line within 20 candles,closed half to one step beyond,all,9412,0.826179,90404,0.827187,-0.001008,0.008220
+Bitcoin and Ether,came back to the line within 20 candles,closed one step or more beyond,all,8743,0.594876,76335,0.600066,-0.005190,0.009406
+Bitcoin and Ether,went on,any close beyond the line,all,38348,0.492073,384093,0.490728,0.001345,0.004516
+Bitcoin and Ether,went on,any close beyond the line,5 minutes,26643,0.484818,266884,0.483896,0.000922,0.005487
+Bitcoin and Ether,went on,any close beyond the line,15 minutes,8925,0.507563,89417,0.502377,0.005187,0.009165
+Bitcoin and Ether,went on,any close beyond the line,1 hour,2193,0.507980,21898,0.512239,-0.004259,0.019139
+Bitcoin and Ether,went on,any close beyond the line,4 hours,522,0.515326,5255,0.531684,-0.016358,0.035095
+Bitcoin and Ether,went on,any close beyond the line,1 day,65,0.615385,639,0.640063,-0.024678,0.081775
+Bitcoin and Ether,went on,closed up to a quarter step beyond,all,12200,0.494426,134966,0.489516,0.004910,0.008952
+Bitcoin and Ether,went on,closed a quarter to half a step beyond,all,8358,0.488993,85590,0.488024,0.000968,0.010764
+Bitcoin and Ether,went on,closed half to one step beyond,all,9292,0.487301,89312,0.490292,-0.002992,0.010280
+Bitcoin and Ether,went on,closed one step or more beyond,all,8498,0.496940,74225,0.496571,0.000369,0.008468
+Bitcoin,bounced,first test,all,19164,0.477197,192124,0.489647,-0.012450,0.007942
+Bitcoin,bounced,first test,5 minutes,13286,0.479979,133187,0.491197,-0.011218,0.008033
+Bitcoin,bounced,first test,15 minutes,4463,0.474121,44824,0.490385,-0.016264,0.013284
+Bitcoin,bounced,first test,1 hour,1110,0.468468,11093,0.473993,-0.005524,0.026984
+Bitcoin,bounced,first test,4 hours,272,0.441176,2709,0.477298,-0.036121,0.055768
+Bitcoin,bounced,first test,1 day,33,0.363636,311,0.385852,-0.022216,0.153427
+Bitcoin,bounced,"first test, support",all,9564,0.483166,96008,0.494615,-0.011449,0.010244
+Bitcoin,bounced,"first test, resistance",all,9600,0.471250,96116,0.484685,-0.013435,0.010844
+Bitcoin,bounced,"first test, random lines short of the real one",all,19164,0.477197,96818,0.504555,-0.027358,0.010317
+Bitcoin,bounced,"first test, random lines beyond the real one",all,19164,0.477197,95306,0.474503,0.002694,0.008242
+Bitcoin,bounced,test 2,all,8973,0.487797,92478,0.502768,-0.014972,0.011395
+Bitcoin,bounced,test 3,all,4300,0.479767,45604,0.494386,-0.014619,0.017966
+Bitcoin,bounced,test 4,all,2029,0.476097,22161,0.502098,-0.026002,0.025162
+Bitcoin,bounced,test 5,all,941,0.530287,10922,0.507599,0.022688,0.030532
+Bitcoin,bounced,zone with no other turning points,all,9955,0.479759,80548,0.485698,-0.005939,0.011689
+Bitcoin,bounced,zone with 1 other turning points,all,5619,0.476597,65456,0.491750,-0.015153,0.013553
+Bitcoin,bounced,zone with 2 other turning points,all,2412,0.470564,30131,0.493379,-0.022815,0.022340
+Bitcoin,bounced,zone with 3 or more other turning points,all,1178,0.471986,15989,0.493902,-0.021916,0.024718
+Bitcoin,bounced,the price had gone less than 2 steps away,all,7679,0.500846,77063,0.513346,-0.012500,0.011195
+Bitcoin,bounced,the price had gone 2 to 4 steps away,all,9176,0.470684,91795,0.479024,-0.008340,0.010883
+Bitcoin,bounced,the price had gone 4 or more steps away,all,2309,0.424426,23266,0.453065,-0.028638,0.022591
+Bitcoin,bounced,yesterday,1 hour,689,0.483309,7023,0.504200,-0.020891,0.032493
+Bitcoin,bounced,last week,1 hour,98,0.448980,952,0.469538,-0.020558,0.100793
+Bitcoin,bounced,round numbers,1 hour,1093,0.530650,9701,0.515205,0.015445,0.022735
+Bitcoin,bounced,very round numbers,1 hour,398,0.487437,3771,0.501724,-0.014286,0.051308
+Bitcoin,held after a breakout,"broken line, first return",all,17956,0.490922,179734,0.490875,0.000047,0.008225
+Bitcoin,held after a breakout,"broken line, first return",5 minutes,12430,0.486967,124453,0.486256,0.000711,0.008820
+Bitcoin,held after a breakout,"broken line, first return",15 minutes,4234,0.505668,42220,0.505306,0.000363,0.014921
+Bitcoin,held after a breakout,"broken line, first return",1 hour,1031,0.490786,10358,0.496138,-0.005353,0.030221
+Bitcoin,held after a breakout,"broken line, first return",4 hours,238,0.445378,2464,0.453734,-0.008356,0.050680
+Bitcoin,held after a breakout,"broken line, first return",1 day,23,0.391304,239,0.502092,-0.110788,0.191372
+Bitcoin,turned back,0.25 step before the line,all,19129,0.485650,191795,0.493449,-0.007799,0.006887
+Bitcoin,turned back,0.5 step before the line,all,18805,0.498538,188374,0.496188,0.002349,0.006505
+Bitcoin,turned back,0.75 step before the line,all,18170,0.504513,181834,0.498284,0.006229,0.007369
+Bitcoin,turned back,1 step before the line,all,17217,0.511471,172259,0.498261,0.013210,0.008049
+Bitcoin,turned back,1.5 steps before the line,all,14776,0.503384,147608,0.497480,0.005904,0.008109
+Bitcoin,turned back,2 steps before the line,all,11754,0.502978,117382,0.498279,0.004699,0.009576
+Bitcoin,turned back,1 step before the line,5 minutes,11957,0.507652,119630,0.498562,0.009090,0.008900
+Bitcoin,turned back,1 step before the line,15 minutes,3984,0.527108,39876,0.504815,0.022294,0.014243
+Bitcoin,turned back,1 step before the line,1 hour,998,0.491984,9968,0.477428,0.014556,0.031914
+Bitcoin,turned back,1 step before the line,4 hours,246,0.532520,2458,0.465419,0.067101,0.055447
+Bitcoin,turned back,1 step before the line,1 day,32,0.437500,327,0.470948,-0.033448,0.170804
+Bitcoin,turned back,1 step before support,all,8733,0.513340,87338,0.501672,0.011669,0.011435
+Bitcoin,turned back,1 step before resistance,all,8484,0.509547,84921,0.494754,0.014793,0.011612
+Bitcoin,turned back,"1 step before the line, random lines short of the real one",all,17217,0.511471,77330,0.504798,0.006674,0.008738
+Bitcoin,turned back,"1 step before the line, random lines beyond the real one",all,17217,0.511471,94929,0.492937,0.018534,0.010005
+Bitcoin,turned back,1 step before a zone with no other turning points,all,8946,0.497429,72050,0.482970,0.014459,0.012844
+Bitcoin,turned back,1 step before a zone with 1 other turning points,all,5041,0.528268,58865,0.502302,0.025966,0.015378
+Bitcoin,turned back,1 step before a zone with 2 other turning points,all,2159,0.517369,27068,0.516699,0.000670,0.022541
+Bitcoin,turned back,1 step before a zone with 3 or more other turning points,all,1071,0.537815,14276,0.523816,0.013999,0.028120
+Bitcoin,turned back,1 step before: yesterday,1 hour,681,0.506608,7011,0.511482,-0.004874,0.040831
+Bitcoin,turned back,1 step before: last week,1 hour,109,0.532110,987,0.501520,0.030590,0.103944
+Bitcoin,turned back,1 step before: round numbers,1 hour,516,0.511628,4630,0.516415,-0.004787,0.039729
+Bitcoin,turned back,1 step before: very round numbers,1 hour,404,0.514851,3665,0.497954,0.016898,0.051396
+Bitcoin,bounced,"first test, after a candle that turns",all,2181,0.492893,21740,0.488408,0.004485,0.019958
+Bitcoin,false breakout within 5 candles,any close beyond the line,all,19449,0.578333,194548,0.592687,-0.014354,0.007333
+Bitcoin,false breakout within 5 candles,any close beyond the line,5 minutes,13565,0.591596,135626,0.601220,-0.009624,0.008280
+Bitcoin,false breakout within 5 candles,any close beyond the line,15 minutes,4490,0.552561,44972,0.581028,-0.028467,0.013369
+Bitcoin,false breakout within 5 candles,any close beyond the line,1 hour,1100,0.534545,11010,0.551680,-0.017135,0.027177
+Bitcoin,false breakout within 5 candles,any close beyond the line,4 hours,265,0.528302,2667,0.538058,-0.009756,0.058434
+Bitcoin,false breakout within 5 candles,any close beyond the line,1 day,29,0.482759,273,0.461538,0.021220,0.145187
+Bitcoin,false breakout within 5 candles,closed up to a quarter step beyond,all,6744,0.729982,72486,0.742668,-0.012685,0.011572
+Bitcoin,false breakout within 5 candles,closed a quarter to half a step beyond,all,4421,0.654603,44688,0.645520,0.009083,0.013843
+Bitcoin,false breakout within 5 candles,closed half to one step beyond,all,4602,0.512386,44563,0.513386,-0.001000,0.014128
+Bitcoin,false breakout within 5 candles,closed one step or more beyond,all,3682,0.291418,32811,0.297095,-0.005678,0.013345
+Bitcoin,false breakout within 20 candles,any close beyond the line,all,19449,0.750887,194548,0.764115,-0.013228,0.006351
+Bitcoin,false breakout within 20 candles,any close beyond the line,5 minutes,13565,0.761592,135626,0.775382,-0.013790,0.006752
+Bitcoin,false breakout within 20 candles,any close beyond the line,15 minutes,4490,0.728285,44972,0.743151,-0.014866,0.011445
+Bitcoin,false breakout within 20 candles,any close beyond the line,1 hour,1100,0.721818,11010,0.724251,-0.002432,0.021026
+Bitcoin,false breakout within 20 candles,any close beyond the line,4 hours,265,0.728302,2667,0.727409,0.000893,0.048909
+Bitcoin,false breakout within 20 candles,any close beyond the line,1 day,29,0.551724,273,0.586081,-0.034356,0.140978
+Bitcoin,false breakout within 20 candles,closed up to a quarter step beyond,all,6744,0.857355,72486,0.865271,-0.007916,0.007773
+Bitcoin,false breakout within 20 candles,closed a quarter to half a step beyond,all,4421,0.814069,44688,0.812657,0.001413,0.011452
+Bitcoin,false breakout within 20 candles,closed half to one step beyond,all,4602,0.726423,44563,0.726814,-0.000390,0.013384
+Bitcoin,false breakout within 20 candles,closed one step or more beyond,all,3682,0.510592,32811,0.525190,-0.014598,0.015631
+Bitcoin,came back to the line within 20 candles,any close beyond the line,all,19449,0.852177,194548,0.864774,-0.012596,0.005662
+Bitcoin,came back to the line within 20 candles,any close beyond the line,5 minutes,13565,0.861039,135626,0.873004,-0.011964,0.005587
+Bitcoin,came back to the line within 20 candles,any close beyond the line,15 minutes,4490,0.835412,44972,0.850196,-0.014784,0.010069
+Bitcoin,came back to the line within 20 candles,any close beyond the line,1 hour,1100,0.823636,11010,0.834060,-0.010424,0.018814
+Bitcoin,came back to the line within 20 candles,any close beyond the line,4 hours,265,0.826415,2667,0.833896,-0.007481,0.044541
+Bitcoin,came back to the line within 20 candles,any close beyond the line,1 day,29,0.620690,273,0.717949,-0.097259,0.159689
+Bitcoin,came back to the line within 20 candles,closed up to a quarter step beyond,all,6744,0.958926,72486,0.962393,-0.003466,0.005179
+Bitcoin,came back to the line within 20 candles,closed a quarter to half a step beyond,all,4421,0.911558,44688,0.915615,-0.004056,0.008655
+Bitcoin,came back to the line within 20 candles,closed half to one step beyond,all,4602,0.833551,44563,0.833965,-0.000415,0.012681
+Bitcoin,came back to the line within 20 candles,closed one step or more beyond,all,3682,0.608637,32811,0.621712,-0.013076,0.016552
+Bitcoin,went on,any close beyond the line,all,19132,0.486724,191791,0.479678,0.007045,0.006829
+Bitcoin,went on,any close beyond the line,5 minutes,13276,0.477328,133080,0.470243,0.007084,0.008122
+Bitcoin,went on,any close beyond the line,15 minutes,4462,0.511878,44761,0.498336,0.013542,0.012058
+Bitcoin,went on,any close beyond the line,1 hour,1100,0.491818,11010,0.505086,-0.013268,0.025957
+Bitcoin,went on,any close beyond the line,4 hours,265,0.498113,2667,0.516685,-0.018572,0.050594
+Bitcoin,went on,any close beyond the line,1 day,29,0.620690,273,0.633700,-0.013010,0.136146
+Bitcoin,went on,closed up to a quarter step beyond,all,6666,0.490249,71824,0.476916,0.013333,0.013211
+Bitcoin,went on,closed a quarter to half a step beyond,all,4371,0.483642,44237,0.477971,0.005671,0.014185
+Bitcoin,went on,closed half to one step beyond,all,4531,0.485103,43915,0.488284,-0.003182,0.013999
+Bitcoin,went on,closed one step or more beyond,all,3564,0.485971,31815,0.476410,0.009560,0.013916
+Ether,bounced,first test,all,19287,0.401773,193057,0.436809,-0.035036,0.007323
+Ether,bounced,first test,5 minutes,13387,0.400388,133980,0.434856,-0.034468,0.007730
+Ether,bounced,first test,15 minutes,4502,0.404709,45034,0.443754,-0.039045,0.013694
+Ether,bounced,first test,1 hour,1099,0.413103,11012,0.433709,-0.020606,0.029430
+Ether,bounced,first test,4 hours,262,0.389313,2639,0.440318,-0.051005,0.060848
+Ether,bounced,first test,1 day,37,0.297297,392,0.369898,-0.072601,0.148414
+Ether,bounced,"first test, support",all,9559,0.401193,95679,0.438424,-0.037232,0.010424
+Ether,bounced,"first test, resistance",all,9728,0.402344,97378,0.435222,-0.032878,0.009725
+Ether,bounced,"first test, random lines short of the real one",all,19287,0.401773,97024,0.461092,-0.059319,0.008824
+Ether,bounced,"first test, random lines beyond the real one",all,19287,0.401773,96033,0.412275,-0.010502,0.008704
+Ether,bounced,test 2,all,7641,0.437246,82959,0.450994,-0.013747,0.011878
+Ether,bounced,test 3,all,3287,0.445087,36750,0.450367,-0.005281,0.016634
+Ether,bounced,test 4,all,1442,0.442441,16246,0.435553,0.006888,0.028290
+Ether,bounced,test 5,all,634,0.447950,6933,0.430838,0.017112,0.043108
+Ether,bounced,zone with no other turning points,all,10684,0.405185,83216,0.446633,-0.041448,0.011692
+Ether,bounced,zone with 1 other turning points,all,5613,0.403528,67444,0.432403,-0.028876,0.012449
+Ether,bounced,zone with 2 other turning points,all,2155,0.387935,29522,0.426360,-0.038425,0.019850
+Ether,bounced,zone with 3 or more other turning points,all,835,0.382036,12875,0.420350,-0.038314,0.038100
+Ether,bounced,the price had gone less than 2 steps away,all,7247,0.410377,72372,0.457760,-0.047383,0.012480
+Ether,bounced,the price had gone 2 to 4 steps away,all,9392,0.396295,94065,0.428693,-0.032398,0.009075
+Ether,bounced,the price had gone 4 or more steps away,all,2648,0.397659,26620,0.408527,-0.010869,0.019536
+Ether,bounced,yesterday,1 hour,648,0.407407,6853,0.468846,-0.061438,0.040111
+Ether,bounced,last week,1 hour,87,0.459770,940,0.420213,0.039557,0.104374
+Ether,bounced,round numbers,1 hour,762,0.437008,6835,0.487783,-0.050776,0.036064
+Ether,bounced,very round numbers,1 hour,225,0.413333,1801,0.465852,-0.052519,0.069273
+Ether,held after a breakout,"broken line, first return",all,18487,0.438524,184255,0.444086,-0.005561,0.008394
+Ether,held after a breakout,"broken line, first return",5 minutes,12825,0.438129,128135,0.441331,-0.003203,0.009097
+Ether,held after a breakout,"broken line, first return",15 minutes,4344,0.439227,43096,0.451272,-0.012045,0.015015
+Ether,held after a breakout,"broken line, first return",1 hour,1045,0.441148,10317,0.443152,-0.002004,0.029851
+Ether,held after a breakout,"broken line, first return",4 hours,239,0.430962,2385,0.456184,-0.025222,0.060516
+Ether,held after a breakout,"broken line, first return",1 day,34,0.470588,322,0.518634,-0.048045,0.156641
+Ether,turned back,0.25 step before the line,all,19277,0.420294,193203,0.441706,-0.021413,0.008272
+Ether,turned back,0.5 step before the line,all,19060,0.445750,190851,0.445814,-0.000063,0.007952
+Ether,turned back,0.75 step before the line,all,18488,0.465437,184933,0.447757,0.017680,0.007782
+Ether,turned back,1 step before the line,all,17584,0.478276,175969,0.451091,0.027185,0.007919
+Ether,turned back,1.5 steps before the line,all,15241,0.481268,152238,0.456529,0.024739,0.008817
+Ether,turned back,2 steps before the line,all,12327,0.477083,123171,0.460888,0.016195,0.008535
+Ether,turned back,1 step before the line,5 minutes,12242,0.469531,122535,0.448411,0.021120,0.008022
+Ether,turned back,1 step before the line,15 minutes,4041,0.498144,40513,0.460766,0.037378,0.015443
+Ether,turned back,1 step before the line,1 hour,1024,0.504883,10190,0.449951,0.054932,0.032244
+Ether,turned back,1 step before the line,4 hours,240,0.479167,2362,0.441152,0.038015,0.058975
+Ether,turned back,1 step before the line,1 day,37,0.459459,369,0.373984,0.085476,0.153959
+Ether,turned back,1 step before support,all,8834,0.480303,88349,0.453146,0.027157,0.009854
+Ether,turned back,1 step before resistance,all,8750,0.476229,87620,0.449018,0.027210,0.011982
+Ether,turned back,"1 step before the line, random lines short of the real one",all,17584,0.478276,79919,0.477709,0.000567,0.008956
+Ether,turned back,"1 step before the line, random lines beyond the real one",all,17584,0.478276,96050,0.428943,0.049332,0.009360
+Ether,turned back,1 step before a zone with no other turning points,all,9751,0.474105,75621,0.435673,0.038433,0.013690
+Ether,turned back,1 step before a zone with 1 other turning points,all,5103,0.481090,61513,0.459578,0.021512,0.013091
+Ether,turned back,1 step before a zone with 2 other turning points,all,1965,0.492112,27107,0.471612,0.020499,0.022614
+Ether,turned back,1 step before a zone with 3 or more other turning points,all,765,0.477124,11728,0.458561,0.018563,0.033106
+Ether,turned back,1 step before: yesterday,1 hour,693,0.528139,7119,0.481388,0.046751,0.036365
+Ether,turned back,1 step before: last week,1 hour,103,0.553398,1008,0.430556,0.122843,0.088004
+Ether,turned back,1 step before: round numbers,1 hour,600,0.470000,5585,0.493823,-0.023823,0.041155
+Ether,turned back,1 step before: very round numbers,1 hour,221,0.475113,1851,0.495948,-0.020835,0.064641
+Ether,bounced,"first test, after a candle that turns",all,1511,0.512244,15193,0.534720,-0.022476,0.026527
+Ether,false breakout within 5 candles,any close beyond the line,all,19458,0.541731,194663,0.557317,-0.015586,0.006924
+Ether,false breakout within 5 candles,any close beyond the line,5 minutes,13575,0.546225,135847,0.560071,-0.013847,0.007368
+Ether,false breakout within 5 candles,any close beyond the line,15 minutes,4497,0.542806,44969,0.562076,-0.019270,0.013282
+Ether,false breakout within 5 candles,any close beyond the line,1 hour,1093,0.496798,10893,0.522905,-0.026107,0.023928
+Ether,false breakout within 5 candles,any close beyond the line,4 hours,257,0.494163,2588,0.491886,0.002278,0.055837
+Ether,false breakout within 5 candles,any close beyond the line,1 day,36,0.416667,366,0.437158,-0.020492,0.146455
+Ether,false breakout within 5 candles,closed up to a quarter step beyond,all,5564,0.723221,63585,0.724998,-0.001777,0.011856
+Ether,false breakout within 5 candles,closed a quarter to half a step beyond,all,4023,0.647775,41713,0.636181,0.011595,0.015184
+Ether,false breakout within 5 candles,closed half to one step beyond,all,4810,0.521206,45841,0.518313,0.002893,0.013459
+Ether,false breakout within 5 candles,closed one step or more beyond,all,5061,0.277416,43524,0.277847,-0.000431,0.010451
+Ether,false breakout within 20 candles,any close beyond the line,all,19458,0.717340,194663,0.730555,-0.013215,0.006065
+Ether,false breakout within 20 candles,any close beyond the line,5 minutes,13575,0.725746,135847,0.739015,-0.013269,0.006160
+Ether,false breakout within 20 candles,any close beyond the line,15 minutes,4497,0.708028,44969,0.719184,-0.011157,0.011025
+Ether,false breakout within 20 candles,any close beyond the line,1 hour,1093,0.666972,10893,0.691178,-0.024206,0.023499
+Ether,false breakout within 20 candles,any close beyond the line,4 hours,257,0.669261,2588,0.673107,-0.003846,0.051737
+Ether,false breakout within 20 candles,any close beyond the line,1 day,36,0.583333,366,0.565574,0.017760,0.143615
+Ether,false breakout within 20 candles,closed up to a quarter step beyond,all,5564,0.849389,63585,0.849336,0.000053,0.008905
+Ether,false breakout within 20 candles,closed a quarter to half a step beyond,all,4023,0.801392,41713,0.797018,0.004374,0.013190
+Ether,false breakout within 20 candles,closed half to one step beyond,all,4810,0.726403,45841,0.722497,0.003906,0.012187
+Ether,false breakout within 20 candles,closed one step or more beyond,all,5061,0.496740,43524,0.501815,-0.005075,0.012987
+Ether,came back to the line within 20 candles,any close beyond the line,all,19458,0.812416,194663,0.826834,-0.014418,0.005992
+Ether,came back to the line within 20 candles,any close beyond the line,5 minutes,13575,0.821289,135847,0.833717,-0.012428,0.005515
+Ether,came back to the line within 20 candles,any close beyond the line,15 minutes,4497,0.799867,44969,0.817230,-0.017363,0.010404
+Ether,came back to the line within 20 candles,any close beyond the line,1 hour,1093,0.771272,10893,0.793078,-0.021806,0.024624
+Ether,came back to the line within 20 candles,any close beyond the line,4 hours,257,0.762646,2588,0.792890,-0.030244,0.042810
+Ether,came back to the line within 20 candles,any close beyond the line,1 day,36,0.638889,366,0.696721,-0.057832,0.124669
+Ether,came back to the line within 20 candles,closed up to a quarter step beyond,all,5564,0.949856,63585,0.948762,0.001095,0.006050
+Ether,came back to the line within 20 candles,closed a quarter to half a step beyond,all,4023,0.900572,41713,0.901470,-0.000898,0.010317
+Ether,came back to the line within 20 candles,closed half to one step beyond,all,4810,0.819127,45841,0.820597,-0.001470,0.010469
+Ether,came back to the line within 20 candles,closed one step or more beyond,all,5061,0.584865,43524,0.583747,0.001118,0.012465
+Ether,went on,any close beyond the line,all,19216,0.497398,192302,0.501747,-0.004349,0.005876
+Ether,went on,any close beyond the line,5 minutes,13367,0.492257,133804,0.497474,-0.005217,0.006862
+Ether,went on,any close beyond the line,15 minutes,4463,0.503249,44656,0.506427,-0.003178,0.012603
+Ether,went on,any close beyond the line,1 hour,1093,0.524245,10888,0.519471,0.004774,0.026566
+Ether,went on,any close beyond the line,4 hours,257,0.533074,2588,0.547141,-0.014067,0.049240
+Ether,went on,any close beyond the line,1 day,36,0.611111,366,0.644809,-0.033698,0.134492
+Ether,went on,closed up to a quarter step beyond,all,5534,0.499458,63142,0.503848,-0.004391,0.013030
+Ether,went on,closed a quarter to half a step beyond,all,3987,0.494858,41353,0.498779,-0.003921,0.016317
+Ether,went on,closed half to one step beyond,all,4761,0.489393,45397,0.492235,-0.002842,0.013852
+Ether,went on,closed one step or more beyond,all,4934,0.504864,42410,0.511695,-0.006831,0.011133
+October 2024 to September 2025,bounced,first test,all,18896,0.457716,189595,0.478531,-0.020815,0.006888
+October 2024 to September 2025,bounced,first test,5 minutes,13207,0.458620,132498,0.479826,-0.021206,0.007155
+October 2024 to September 2025,bounced,first test,15 minutes,4339,0.463471,43565,0.478320,-0.014849,0.013251
+October 2024 to September 2025,bounced,first test,1 hour,1063,0.444967,10670,0.473852,-0.028885,0.025471
+October 2024 to September 2025,bounced,first test,4 hours,255,0.376471,2559,0.449785,-0.073314,0.049927
+October 2024 to September 2025,bounced,first test,1 day,32,0.375000,303,0.349835,0.025165,0.153809
+October 2024 to September 2025,bounced,"first test, support",all,9200,0.465000,92568,0.486345,-0.021345,0.010130
+October 2024 to September 2025,bounced,"first test, resistance",all,9696,0.450804,97027,0.471075,-0.020271,0.010682
+October 2024 to September 2025,bounced,"first test, random lines short of the real one",all,18896,0.457716,96798,0.494080,-0.036365,0.010055
+October 2024 to September 2025,bounced,"first test, random lines beyond the real one",all,18896,0.457716,92797,0.462310,-0.004594,0.007928
+October 2024 to September 2025,bounced,test 2,all,8479,0.476825,88817,0.485391,-0.008566,0.012106
+October 2024 to September 2025,bounced,test 3,all,3966,0.477811,42186,0.487840,-0.010028,0.015965
+October 2024 to September 2025,bounced,test 4,all,1859,0.464228,20226,0.484574,-0.020346,0.026848
+October 2024 to September 2025,bounced,test 5,all,837,0.516129,9563,0.486354,0.029775,0.028214
+October 2024 to September 2025,bounced,zone with no other turning points,all,10010,0.456444,79271,0.481096,-0.024653,0.011880
+October 2024 to September 2025,bounced,zone with 1 other turning points,all,5540,0.461552,65539,0.476739,-0.015187,0.012369
+October 2024 to September 2025,bounced,zone with 2 other turning points,all,2313,0.450497,30038,0.475132,-0.024634,0.020506
+October 2024 to September 2025,bounced,zone with 3 or more other turning points,all,1033,0.465634,14747,0.479623,-0.013989,0.032113
+October 2024 to September 2025,bounced,the price had gone less than 2 steps away,all,7432,0.480893,76843,0.499668,-0.018775,0.012158
+October 2024 to September 2025,bounced,the price had gone 2 to 4 steps away,all,9208,0.447980,90320,0.467837,-0.019857,0.009330
+October 2024 to September 2025,bounced,the price had gone 4 or more steps away,all,2256,0.421099,22432,0.449180,-0.028080,0.021650
+October 2024 to September 2025,bounced,yesterday,1 hour,680,0.491176,6855,0.496426,-0.005249,0.043940
+October 2024 to September 2025,bounced,last week,1 hour,95,0.473684,963,0.455867,0.017817,0.102293
+October 2024 to September 2025,bounced,round numbers,1 hour,994,0.519115,8785,0.510985,0.008130,0.025304
+October 2024 to September 2025,bounced,very round numbers,1 hour,336,0.479167,3070,0.498371,-0.019205,0.059313
+October 2024 to September 2025,held after a breakout,"broken line, first return",all,17673,0.482204,176716,0.483663,-0.001459,0.008543
+October 2024 to September 2025,held after a breakout,"broken line, first return",5 minutes,12387,0.476548,123952,0.480670,-0.004122,0.008942
+October 2024 to September 2025,held after a breakout,"broken line, first return",15 minutes,4063,0.496677,40665,0.493078,0.003600,0.015842
+October 2024 to September 2025,held after a breakout,"broken line, first return",1 hour,976,0.504098,9719,0.483898,0.020201,0.029313
+October 2024 to September 2025,held after a breakout,"broken line, first return",4 hours,222,0.463964,2153,0.478867,-0.014903,0.059095
+October 2024 to September 2025,held after a breakout,"broken line, first return",1 day,25,0.240000,227,0.466960,-0.226960,0.147950
+October 2024 to September 2025,turned back,0.25 step before the line,all,18895,0.463350,189679,0.481055,-0.017705,0.006935
+October 2024 to September 2025,turned back,0.5 step before the line,all,18634,0.482344,186642,0.484162,-0.001818,0.007254
+October 2024 to September 2025,turned back,0.75 step before the line,all,18034,0.497061,180232,0.485103,0.011959,0.008009
+October 2024 to September 2025,turned back,1 step before the line,all,17145,0.501604,170810,0.486728,0.014876,0.008738
+October 2024 to September 2025,turned back,1.5 steps before the line,all,14763,0.496850,146152,0.487458,0.009392,0.008149
+October 2024 to September 2025,turned back,2 steps before the line,all,11804,0.498560,115945,0.488654,0.009906,0.009992
+October 2024 to September 2025,turned back,1 step before the line,5 minutes,11985,0.496120,119472,0.486315,0.009805,0.009037
+October 2024 to September 2025,turned back,1 step before the line,15 minutes,3919,0.510334,38898,0.492108,0.018227,0.013716
+October 2024 to September 2025,turned back,1 step before the line,1 hour,983,0.530010,9780,0.479448,0.050562,0.027470
+October 2024 to September 2025,turned back,1 step before the line,4 hours,226,0.539823,2345,0.460981,0.078842,0.065069
+October 2024 to September 2025,turned back,1 step before the line,1 day,32,0.343750,315,0.396825,-0.053075,0.180958
+October 2024 to September 2025,turned back,1 step before support,all,8550,0.510292,85076,0.492078,0.018215,0.011467
+October 2024 to September 2025,turned back,1 step before resistance,all,8595,0.492961,85734,0.481419,0.011542,0.012117
+October 2024 to September 2025,turned back,"1 step before the line, random lines short of the real one",all,17145,0.501604,77955,0.499583,0.002021,0.008763
+October 2024 to September 2025,turned back,"1 step before the line, random lines beyond the real one",all,17145,0.501604,92855,0.475936,0.025668,0.011067
+October 2024 to September 2025,turned back,1 step before a zone with no other turning points,all,9120,0.489035,71287,0.471306,0.017729,0.015057
+October 2024 to September 2025,turned back,1 step before a zone with 1 other turning points,all,5005,0.522877,59154,0.491581,0.031296,0.014716
+October 2024 to September 2025,turned back,1 step before a zone with 2 other turning points,all,2078,0.502406,27172,0.506956,-0.004550,0.020984
+October 2024 to September 2025,turned back,1 step before a zone with 3 or more other turning points,all,942,0.508493,13197,0.506630,0.001862,0.027398
+October 2024 to September 2025,turned back,1 step before: yesterday,1 hour,693,0.535354,7011,0.499643,0.035710,0.033882
+October 2024 to September 2025,turned back,1 step before: last week,1 hour,110,0.581818,1005,0.490547,0.091271,0.102924
+October 2024 to September 2025,turned back,1 step before: round numbers,1 hour,520,0.459615,5047,0.513374,-0.053759,0.039700
+October 2024 to September 2025,turned back,1 step before: very round numbers,1 hour,350,0.525714,3003,0.502165,0.023550,0.062174
+October 2024 to September 2025,bounced,"first test, after a candle that turns",all,1986,0.505539,19837,0.509301,-0.003762,0.019566
+October 2024 to September 2025,false breakout within 5 candles,any close beyond the line,all,19076,0.572814,190871,0.588628,-0.015814,0.007709
+October 2024 to September 2025,false breakout within 5 candles,any close beyond the line,5 minutes,13406,0.582948,134159,0.595010,-0.012062,0.008093
+October 2024 to September 2025,false breakout within 5 candles,any close beyond the line,15 minutes,4340,0.556682,43416,0.580708,-0.024026,0.014680
+October 2024 to September 2025,false breakout within 5 candles,any close beyond the line,1 hour,1050,0.528571,10518,0.560278,-0.031706,0.027859
+October 2024 to September 2025,false breakout within 5 candles,any close beyond the line,4 hours,250,0.508000,2483,0.511075,-0.003075,0.051676
+October 2024 to September 2025,false breakout within 5 candles,any close beyond the line,1 day,30,0.466667,295,0.515254,-0.048588,0.131995
+October 2024 to September 2025,false breakout within 5 candles,closed up to a quarter step beyond,all,6475,0.733127,70973,0.737731,-0.004604,0.011126
+October 2024 to September 2025,false breakout within 5 candles,closed a quarter to half a step beyond,all,4288,0.652052,43895,0.643490,0.008562,0.014495
+October 2024 to September 2025,false breakout within 5 candles,closed half to one step beyond,all,4621,0.514174,44043,0.519719,-0.005545,0.015573
+October 2024 to September 2025,false breakout within 5 candles,closed one step or more beyond,all,3692,0.273023,31960,0.277128,-0.004105,0.013549
+October 2024 to September 2025,false breakout within 20 candles,any close beyond the line,all,19076,0.744967,190871,0.758208,-0.013241,0.006171
+October 2024 to September 2025,false breakout within 20 candles,any close beyond the line,5 minutes,13406,0.755930,134159,0.769214,-0.013284,0.005937
+October 2024 to September 2025,false breakout within 20 candles,any close beyond the line,15 minutes,4340,0.726267,43416,0.738069,-0.011802,0.012054
+October 2024 to September 2025,false breakout within 20 candles,any close beyond the line,1 hour,1050,0.701905,10518,0.722856,-0.020951,0.025670
+October 2024 to September 2025,false breakout within 20 candles,any close beyond the line,4 hours,250,0.676000,2483,0.679823,-0.003823,0.049682
+October 2024 to September 2025,false breakout within 20 candles,any close beyond the line,1 day,30,0.633333,295,0.637288,-0.003955,0.136291
+October 2024 to September 2025,false breakout within 20 candles,closed up to a quarter step beyond,all,6475,0.854054,70973,0.859834,-0.005780,0.008313
+October 2024 to September 2025,false breakout within 20 candles,closed a quarter to half a step beyond,all,4288,0.810168,43895,0.807450,0.002718,0.012618
+October 2024 to September 2025,false breakout within 20 candles,closed half to one step beyond,all,4621,0.729712,44043,0.729900,-0.000188,0.012779
+October 2024 to September 2025,false breakout within 20 candles,closed one step or more beyond,all,3692,0.497021,31960,0.503911,-0.006891,0.016185
+October 2024 to September 2025,came back to the line within 20 candles,any close beyond the line,all,19076,0.843730,190871,0.855609,-0.011879,0.005466
+October 2024 to September 2025,came back to the line within 20 candles,any close beyond the line,5 minutes,13406,0.852752,134159,0.864116,-0.011364,0.004983
+October 2024 to September 2025,came back to the line within 20 candles,any close beyond the line,15 minutes,4340,0.828341,43416,0.840934,-0.012593,0.009179
+October 2024 to September 2025,came back to the line within 20 candles,any close beyond the line,1 hour,1050,0.811429,10518,0.825442,-0.014014,0.023453
+October 2024 to September 2025,came back to the line within 20 candles,any close beyond the line,4 hours,250,0.788000,2483,0.794603,-0.006603,0.045950
+October 2024 to September 2025,came back to the line within 20 candles,any close beyond the line,1 day,30,0.633333,295,0.735593,-0.102260,0.148592
+October 2024 to September 2025,came back to the line within 20 candles,closed up to a quarter step beyond,all,6475,0.957529,70973,0.957660,-0.000131,0.005814
+October 2024 to September 2025,came back to the line within 20 candles,closed a quarter to half a step beyond,all,4288,0.905317,43895,0.908395,-0.003078,0.009696
+October 2024 to September 2025,came back to the line within 20 candles,closed half to one step beyond,all,4621,0.827959,44043,0.827078,0.000881,0.011608
+October 2024 to September 2025,came back to the line within 20 candles,closed one step or more beyond,all,3692,0.592362,31960,0.595807,-0.003445,0.015427
+October 2024 to September 2025,went on,any close beyond the line,all,18813,0.496412,188529,0.492932,0.003480,0.005975
+October 2024 to September 2025,went on,any close beyond the line,5 minutes,13175,0.490247,132044,0.486603,0.003644,0.007345
+October 2024 to September 2025,went on,any close beyond the line,15 minutes,4308,0.512535,43193,0.511032,0.001503,0.012948
+October 2024 to September 2025,went on,any close beyond the line,1 hour,1050,0.497143,10514,0.486589,0.010554,0.027688
+October 2024 to September 2025,went on,any close beyond the line,4 hours,250,0.524000,2483,0.522755,0.001245,0.045634
+October 2024 to September 2025,went on,any close beyond the line,1 day,30,0.633333,295,0.650847,-0.017514,0.128485
+October 2024 to September 2025,went on,closed up to a quarter step beyond,all,6417,0.493844,70470,0.488094,0.005750,0.011669
+October 2024 to September 2025,went on,closed a quarter to half a step beyond,all,4250,0.490118,43541,0.487540,0.002577,0.016370
+October 2024 to September 2025,went on,closed half to one step beyond,all,4572,0.484908,43539,0.489997,-0.005089,0.013902
+October 2024 to September 2025,went on,closed one step or more beyond,all,3574,0.523223,30979,0.515640,0.007584,0.012251
+October 2025 to September 2026,bounced,first test,all,19555,0.421631,195586,0.448268,-0.026637,0.008444
+October 2025 to September 2026,bounced,first test,5 minutes,13466,0.421803,134669,0.446331,-0.024528,0.008784
+October 2025 to September 2026,bounced,first test,15 minutes,4626,0.416559,46293,0.456376,-0.039817,0.014176
+October 2025 to September 2026,bounced,first test,1 hour,1146,0.437173,11435,0.435330,0.001843,0.027006
+October 2025 to September 2026,bounced,first test,4 hours,279,0.451613,2789,0.467551,-0.015938,0.064134
+October 2025 to September 2026,bounced,first test,1 day,38,0.289474,400,0.397500,-0.108026,0.152503
+October 2025 to September 2026,bounced,"first test, support",all,9923,0.421042,99119,0.448098,-0.027056,0.012609
+October 2025 to September 2026,bounced,"first test, resistance",all,9632,0.422238,96467,0.448444,-0.026205,0.009090
+October 2025 to September 2026,bounced,"first test, random lines short of the real one",all,19555,0.421631,97044,0.471549,-0.049918,0.009906
+October 2025 to September 2026,bounced,"first test, random lines beyond the real one",all,19555,0.421631,98542,0.425341,-0.003710,0.009169
+October 2025 to September 2026,bounced,test 2,all,8135,0.451752,86620,0.471000,-0.019248,0.010782
+October 2025 to September 2026,bounced,test 3,all,3621,0.450428,40168,0.460989,-0.010561,0.017386
+October 2025 to September 2026,bounced,test 4,all,1612,0.459677,18181,0.462131,-0.002453,0.023299
+October 2025 to September 2026,bounced,test 5,all,738,0.475610,8292,0.467921,0.007689,0.042207
+October 2025 to September 2026,bounced,zone with no other turning points,all,10629,0.426757,84493,0.451540,-0.024783,0.012387
+October 2025 to September 2026,bounced,zone with 1 other turning points,all,5692,0.419185,67361,0.446935,-0.027750,0.012789
+October 2025 to September 2026,bounced,zone with 2 other turning points,all,2254,0.412156,29615,0.445079,-0.032922,0.021479
+October 2025 to September 2026,bounced,zone with 3 or more other turning points,all,980,0.402041,14117,0.441737,-0.039696,0.030101
+October 2025 to September 2026,bounced,the price had gone less than 2 steps away,all,7494,0.433147,72592,0.472407,-0.039261,0.012551
+October 2025 to September 2026,bounced,the price had gone 2 to 4 steps away,all,9360,0.418376,95540,0.440046,-0.021670,0.010900
+October 2025 to September 2026,bounced,the price had gone 4 or more steps away,all,2701,0.400963,27454,0.413055,-0.012092,0.020786
+October 2025 to September 2026,bounced,yesterday,1 hour,657,0.400304,7021,0.477282,-0.076978,0.033734
+October 2025 to September 2026,bounced,last week,1 hour,90,0.433333,929,0.433800,-0.000466,0.104345
+October 2025 to September 2026,bounced,round numbers,1 hour,861,0.461092,7751,0.495807,-0.034715,0.028248
+October 2025 to September 2026,bounced,very round numbers,1 hour,287,0.439024,2502,0.480016,-0.040992,0.062833
+October 2025 to September 2026,held after a breakout,"broken line, first return",all,18770,0.447523,187273,0.451645,-0.004123,0.008371
+October 2025 to September 2026,held after a breakout,"broken line, first return",5 minutes,12868,0.448321,128636,0.446889,0.001433,0.009268
+October 2025 to September 2026,held after a breakout,"broken line, first return",15 minutes,4515,0.449834,44651,0.464290,-0.014456,0.014951
+October 2025 to September 2026,held after a breakout,"broken line, first return",1 hour,1100,0.431818,10956,0.457101,-0.025283,0.030039
+October 2025 to September 2026,held after a breakout,"broken line, first return",4 hours,255,0.415686,2696,0.435831,-0.020145,0.051312
+October 2025 to September 2026,held after a breakout,"broken line, first return",1 day,32,0.593750,334,0.541916,0.051834,0.159045
+October 2025 to September 2026,turned back,0.25 step before the line,all,19511,0.442673,195319,0.454303,-0.011630,0.008871
+October 2025 to September 2026,turned back,0.5 step before the line,all,19231,0.461910,192583,0.457922,0.003988,0.008270
+October 2025 to September 2026,turned back,0.75 step before the line,all,18624,0.472938,186535,0.460927,0.012011,0.008694
+October 2025 to September 2026,turned back,1 step before the line,all,17656,0.487993,177418,0.462580,0.025413,0.008249
+October 2025 to September 2026,turned back,1.5 steps before the line,all,15254,0.487610,153694,0.466446,0.021163,0.009633
+October 2025 to September 2026,turned back,2 steps before the line,all,12277,0.481225,124608,0.470275,0.010950,0.007809
+October 2025 to September 2026,turned back,1 step before the line,5 minutes,12214,0.480760,122693,0.460401,0.020359,0.008741
+October 2025 to September 2026,turned back,1 step before the line,15 minutes,4106,0.514613,41491,0.473717,0.040896,0.014228
+October 2025 to September 2026,turned back,1 step before the line,1 hour,1039,0.468720,10378,0.448545,0.020175,0.034702
+October 2025 to September 2026,turned back,1 step before the line,4 hours,260,0.476923,2475,0.446465,0.030458,0.053238
+October 2025 to September 2026,turned back,1 step before the line,1 day,37,0.540541,381,0.438320,0.102220,0.153176
+October 2025 to September 2026,turned back,1 step before support,all,9017,0.483864,90611,0.463365,0.020498,0.010915
+October 2025 to September 2026,turned back,1 step before resistance,all,8639,0.492302,86807,0.461760,0.030542,0.011220
+October 2025 to September 2026,turned back,"1 step before the line, random lines short of the real one",all,17656,0.487993,79294,0.482622,0.005371,0.010215
+October 2025 to September 2026,turned back,"1 step before the line, random lines beyond the real one",all,17656,0.487993,98124,0.446384,0.041609,0.009951
+October 2025 to September 2026,turned back,1 step before a zone with no other turning points,all,9577,0.481675,76384,0.447031,0.034644,0.012951
+October 2025 to September 2026,turned back,1 step before a zone with 1 other turning points,all,5139,0.486671,61224,0.469734,0.016936,0.013804
+October 2025 to September 2026,turned back,1 step before a zone with 2 other turning points,all,2046,0.508309,27003,0.481243,0.027066,0.020380
+October 2025 to September 2026,turned back,1 step before a zone with 3 or more other turning points,all,894,0.516779,12807,0.481768,0.035011,0.035004
+October 2025 to September 2026,turned back,1 step before: yesterday,1 hour,681,0.499266,7119,0.493047,0.006219,0.047275
+October 2025 to September 2026,turned back,1 step before: last week,1 hour,102,0.500000,990,0.440404,0.059596,0.101569
+October 2025 to September 2026,turned back,1 step before: round numbers,1 hour,596,0.515101,5168,0.494969,0.020132,0.035062
+October 2025 to September 2026,turned back,1 step before: very round numbers,1 hour,275,0.469091,2513,0.491444,-0.022354,0.057653
+October 2025 to September 2026,bounced,"first test, after a candle that turns",all,1706,0.495311,17096,0.505323,-0.010012,0.023048
+October 2025 to September 2026,false breakout within 5 candles,any close beyond the line,all,19831,0.547728,198340,0.561879,-0.014150,0.006655
+October 2025 to September 2026,false breakout within 5 candles,any close beyond the line,5 minutes,13734,0.555191,137314,0.566577,-0.011386,0.007373
+October 2025 to September 2026,false breakout within 5 candles,any close beyond the line,15 minutes,4647,0.539273,46525,0.563009,-0.023736,0.013297
+October 2025 to September 2026,false breakout within 5 candles,any close beyond the line,1 hour,1143,0.503937,11385,0.516206,-0.012269,0.025471
+October 2025 to September 2026,false breakout within 5 candles,any close beyond the line,4 hours,272,0.514706,2772,0.519120,-0.004414,0.048959
+October 2025 to September 2026,false breakout within 5 candles,any close beyond the line,1 day,35,0.428571,344,0.389535,0.039037,0.149981
+October 2025 to September 2026,false breakout within 5 candles,closed up to a quarter step beyond,all,5833,0.720041,65098,0.730791,-0.010749,0.011905
+October 2025 to September 2026,false breakout within 5 candles,closed a quarter to half a step beyond,all,4156,0.650626,42506,0.638451,0.012175,0.014722
+October 2025 to September 2026,false breakout within 5 candles,closed half to one step beyond,all,4791,0.519516,46361,0.512241,0.007275,0.011150
+October 2025 to September 2026,false breakout within 5 candles,closed one step or more beyond,all,5051,0.290833,44375,0.292597,-0.001764,0.010409
+October 2025 to September 2026,false breakout within 20 candles,any close beyond the line,all,19831,0.723665,198340,0.736861,-0.013196,0.006459
+October 2025 to September 2026,false breakout within 20 candles,any close beyond the line,5 minutes,13734,0.731688,137314,0.745430,-0.013742,0.006689
+October 2025 to September 2026,false breakout within 20 candles,any close beyond the line,15 minutes,4647,0.710566,46525,0.724729,-0.014163,0.011990
+October 2025 to September 2026,false breakout within 20 candles,any close beyond the line,1 hour,1143,0.687664,11385,0.693895,-0.006231,0.019603
+October 2025 to September 2026,false breakout within 20 candles,any close beyond the line,4 hours,272,0.720588,2772,0.719336,0.001252,0.046145
+October 2025 to September 2026,false breakout within 20 candles,any close beyond the line,1 day,35,0.514286,344,0.520349,-0.006063,0.135871
+October 2025 to September 2026,false breakout within 20 candles,closed up to a quarter step beyond,all,5833,0.853420,65098,0.855633,-0.002213,0.007210
+October 2025 to September 2026,false breakout within 20 candles,closed a quarter to half a step beyond,all,4156,0.805823,42506,0.802687,0.003136,0.013418
+October 2025 to September 2026,false breakout within 20 candles,closed half to one step beyond,all,4791,0.723231,46361,0.719613,0.003618,0.012926
+October 2025 to September 2026,false breakout within 20 candles,closed one step or more beyond,all,5051,0.506632,44375,0.517589,-0.010956,0.011810
+October 2025 to September 2026,came back to the line within 20 candles,any close beyond the line,all,19831,0.821290,198340,0.836357,-0.015067,0.005894
+October 2025 to September 2026,came back to the line within 20 candles,any close beyond the line,5 minutes,13734,0.829838,137314,0.842820,-0.012982,0.005767
+October 2025 to September 2026,came back to the line within 20 candles,any close beyond the line,15 minutes,4647,0.807618,46525,0.826975,-0.019357,0.011230
+October 2025 to September 2026,came back to the line within 20 candles,any close beyond the line,1 hour,1143,0.784777,11385,0.802811,-0.018034,0.020465
+October 2025 to September 2026,came back to the line within 20 candles,any close beyond the line,4 hours,272,0.801471,2772,0.830808,-0.029337,0.043984
+October 2025 to September 2026,came back to the line within 20 candles,any close beyond the line,1 day,35,0.628571,344,0.680233,-0.051661,0.143488
+October 2025 to September 2026,came back to the line within 20 candles,closed up to a quarter step beyond,all,5833,0.951826,65098,0.954238,-0.002412,0.005470
+October 2025 to September 2026,came back to the line within 20 candles,closed a quarter to half a step beyond,all,4156,0.907363,42506,0.909189,-0.001826,0.010266
+October 2025 to September 2026,came back to the line within 20 candles,closed half to one step beyond,all,4791,0.824463,46361,0.827290,-0.002828,0.011609
+October 2025 to September 2026,came back to the line within 20 candles,closed one step or more beyond,all,5051,0.596714,44375,0.603132,-0.006419,0.011708
+October 2025 to September 2026,went on,any close beyond the line,all,19535,0.487894,195564,0.488602,-0.000709,0.006694
+October 2025 to September 2026,went on,any close beyond the line,5 minutes,13468,0.479507,134840,0.481244,-0.001737,0.008060
+October 2025 to September 2026,went on,any close beyond the line,15 minutes,4617,0.502924,46224,0.494289,0.008635,0.012917
+October 2025 to September 2026,went on,any close beyond the line,1 hour,1143,0.517935,11384,0.535928,-0.017992,0.025566
+October 2025 to September 2026,went on,any close beyond the line,4 hours,272,0.507353,2772,0.539683,-0.032330,0.051811
+October 2025 to September 2026,went on,any close beyond the line,1 day,35,0.600000,344,0.630814,-0.030814,0.104940
+October 2025 to September 2026,went on,closed up to a quarter step beyond,all,5783,0.495072,64496,0.491069,0.004003,0.013771
+October 2025 to September 2026,went on,closed a quarter to half a step beyond,all,4108,0.487829,42049,0.488525,-0.000697,0.013965
+October 2025 to September 2026,went on,closed half to one step beyond,all,4720,0.489619,45773,0.490573,-0.000954,0.015108
+October 2025 to September 2026,went on,closed one step or more beyond,all,4924,0.477864,43246,0.482912,-0.005048,0.011332
+Pure chance,bounced,first test,all,71650,0.478702,716515,0.476393,0.002309,0.003673
+Pure chance,bounced,first test,5 minutes,50063,0.474722,500531,0.471859,0.002863,0.003710
+Pure chance,bounced,first test,15 minutes,16551,0.485288,165515,0.482869,0.002419,0.007235
+Pure chance,bounced,first test,1 hour,3959,0.491033,39611,0.494433,-0.003400,0.015353
+Pure chance,bounced,first test,4 hours,945,0.518519,9464,0.520710,-0.002192,0.030777
+Pure chance,bounced,first test,1 day,132,0.507576,1394,0.522238,-0.014662,0.070855
+Pure chance,bounced,"first test, support",all,35730,0.476798,357412,0.478014,-0.001216,0.005196
+Pure chance,bounced,"first test, resistance",all,35920,0.480596,359103,0.474780,0.005816,0.005400
+Pure chance,bounced,"first test, random lines short of the real one",all,71650,0.478702,360520,0.477896,0.000806,0.004380
+Pure chance,bounced,"first test, random lines beyond the real one",all,71650,0.478702,355995,0.474872,0.003830,0.004113
+Pure chance,bounced,test 2,all,33968,0.480334,337949,0.480081,0.000253,0.006016
+Pure chance,bounced,test 3,all,16157,0.486167,160660,0.476933,0.009234,0.007910
+Pure chance,bounced,test 4,all,7775,0.486945,75844,0.481409,0.005536,0.011368
+Pure chance,bounced,test 5,all,3744,0.488248,36147,0.478823,0.009425,0.014551
+Pure chance,bounced,zone with no other turning points,all,38447,0.479725,329241,0.474172,0.005553,0.005777
+Pure chance,bounced,zone with 1 other turning points,all,21712,0.479550,237129,0.478592,0.000959,0.007582
+Pure chance,bounced,zone with 2 other turning points,all,8430,0.474496,105008,0.477859,-0.003363,0.010427
+Pure chance,bounced,zone with 3 or more other turning points,all,3061,0.471415,45137,0.477635,-0.006220,0.016819
+Pure chance,bounced,the price had gone less than 2 steps away,all,24851,0.478854,248416,0.477276,0.001578,0.006402
+Pure chance,bounced,the price had gone 2 to 4 steps away,all,34079,0.479093,340674,0.475689,0.003403,0.004922
+Pure chance,bounced,the price had gone 4 or more steps away,all,12720,0.477358,127425,0.476555,0.000804,0.008071
+Pure chance,bounced,yesterday,1 hour,2913,0.486783,29197,0.498579,-0.011795,0.017191
+Pure chance,bounced,last week,1 hour,420,0.478571,4118,0.500486,-0.021914,0.048610
+Pure chance,held after a breakout,"broken line, first return",all,68556,0.478018,686186,0.477939,0.000079,0.004306
+Pure chance,held after a breakout,"broken line, first return",5 minutes,48160,0.471802,482198,0.473233,-0.001431,0.004816
+Pure chance,held after a breakout,"broken line, first return",15 minutes,15743,0.489741,157615,0.487409,0.002332,0.007331
+Pure chance,held after a breakout,"broken line, first return",1 hour,3704,0.507289,36831,0.497054,0.010235,0.016906
+Pure chance,held after a breakout,"broken line, first return",4 hours,844,0.479858,8454,0.482967,-0.003109,0.031829
+Pure chance,held after a breakout,"broken line, first return",1 day,105,0.523810,1088,0.505515,0.018295,0.098291
+Pure chance,turned back,0.25 step before the line,all,71236,0.477048,712291,0.476675,0.000374,0.003370
+Pure chance,turned back,0.5 step before the line,all,69882,0.477033,698850,0.476287,0.000746,0.003650
+Pure chance,turned back,0.75 step before the line,all,67619,0.476316,676176,0.476848,-0.000532,0.004029
+Pure chance,turned back,1 step before the line,all,64741,0.475016,647526,0.477488,-0.002472,0.004160
+Pure chance,turned back,1.5 steps before the line,all,57030,0.476802,570296,0.477177,-0.000375,0.003846
+Pure chance,turned back,2 steps before the line,all,47652,0.476223,476579,0.476798,-0.000575,0.004192
+Pure chance,turned back,1 step before the line,5 minutes,45169,0.470522,451681,0.473571,-0.003049,0.004452
+Pure chance,turned back,1 step before the line,15 minutes,14968,0.482362,149635,0.482207,0.000156,0.007916
+Pure chance,turned back,1 step before the line,1 hour,3588,0.492754,35988,0.497221,-0.004468,0.017780
+Pure chance,turned back,1 step before the line,4 hours,881,0.498297,8874,0.514762,-0.016465,0.030374
+Pure chance,turned back,1 step before the line,1 day,135,0.540741,1348,0.494065,0.046675,0.076405
+Pure chance,turned back,1 step before support,all,32341,0.476609,323358,0.477579,-0.000970,0.005221
+Pure chance,turned back,1 step before resistance,all,32400,0.473426,324168,0.477398,-0.003972,0.006261
+Pure chance,turned back,"1 step before the line, random lines short of the real one",all,64741,0.475016,292235,0.478930,-0.003914,0.004545
+Pure chance,turned back,"1 step before the line, random lines beyond the real one",all,64741,0.475016,355291,0.476303,-0.001287,0.004768
+Pure chance,turned back,1 step before a zone with no other turning points,all,34740,0.477634,298400,0.476810,0.000824,0.006788
+Pure chance,turned back,1 step before a zone with 1 other turning points,all,19607,0.471770,213701,0.477639,-0.005869,0.007843
+Pure chance,turned back,1 step before a zone with 2 other turning points,all,7603,0.467579,94575,0.478541,-0.010962,0.012065
+Pure chance,turned back,1 step before a zone with 3 or more other turning points,all,2791,0.485489,40850,0.479217,0.006272,0.019800
+Pure chance,turned back,1 step before: yesterday,1 hour,2397,0.509804,23986,0.501251,0.008553,0.019141
+Pure chance,turned back,1 step before: last week,1 hour,386,0.487047,3842,0.501041,-0.013994,0.053119
+Pure chance,bounced,"first test, after a candle that turns",all,8943,0.500839,90323,0.499363,0.001475,0.011374
+Pure chance,false breakout within 5 candles,any close beyond the line,all,71423,0.599975,714247,0.601096,-0.001121,0.003676
+Pure chance,false breakout within 5 candles,any close beyond the line,5 minutes,49973,0.600244,499668,0.600339,-0.000094,0.003967
+Pure chance,false breakout within 5 candles,any close beyond the line,15 minutes,16477,0.596468,164829,0.599294,-0.002826,0.007226
+Pure chance,false breakout within 5 candles,any close beyond the line,1 hour,3920,0.602041,39197,0.608746,-0.006705,0.013393
+Pure chance,false breakout within 5 candles,any close beyond the line,4 hours,925,0.640000,9259,0.640566,-0.000566,0.028803
+Pure chance,false breakout within 5 candles,any close beyond the line,1 day,128,0.593750,1294,0.608964,-0.015214,0.089463
+Pure chance,false breakout within 5 candles,closed up to a quarter step beyond,all,30625,0.707331,307330,0.708447,-0.001116,0.005360
+Pure chance,false breakout within 5 candles,closed a quarter to half a step beyond,all,19699,0.609320,195226,0.608305,0.001015,0.007479
+Pure chance,false breakout within 5 candles,closed half to one step beyond,all,16983,0.472944,170895,0.475274,-0.002331,0.007910
+Pure chance,false breakout within 5 candles,closed one step or more beyond,all,4116,0.280612,40796,0.284954,-0.004342,0.013796
+Pure chance,false breakout within 20 candles,any close beyond the line,all,71423,0.788051,714247,0.788619,-0.000568,0.002698
+Pure chance,false breakout within 20 candles,any close beyond the line,5 minutes,49973,0.786605,499668,0.787001,-0.000396,0.002842
+Pure chance,false breakout within 20 candles,any close beyond the line,15 minutes,16477,0.786551,164829,0.788290,-0.001739,0.005220
+Pure chance,false breakout within 20 candles,any close beyond the line,1 hour,3920,0.803571,39197,0.801720,0.001852,0.011133
+Pure chance,false breakout within 20 candles,any close beyond the line,4 hours,925,0.821622,9259,0.821363,0.000259,0.022293
+Pure chance,false breakout within 20 candles,any close beyond the line,1 day,128,0.828125,1294,0.824575,0.003550,0.064359
+Pure chance,false breakout within 20 candles,closed up to a quarter step beyond,all,30625,0.849078,307330,0.849940,-0.000862,0.003881
+Pure chance,false breakout within 20 candles,closed a quarter to half a step beyond,all,19699,0.792781,195226,0.796661,-0.003880,0.006031
+Pure chance,false breakout within 20 candles,closed half to one step beyond,all,16983,0.721957,170895,0.716756,0.005201,0.007056
+Pure chance,false breakout within 20 candles,closed one step or more beyond,all,4116,0.584062,40796,0.589224,-0.005162,0.015812
+Pure chance,came back to the line within 20 candles,any close beyond the line,all,71423,0.886045,714247,0.885779,0.000266,0.001961
+Pure chance,came back to the line within 20 candles,any close beyond the line,5 minutes,49973,0.882597,499668,0.882542,0.000055,0.001911
+Pure chance,came back to the line within 20 candles,any close beyond the line,15 minutes,16477,0.889361,164829,0.889407,-0.000046,0.004394
+Pure chance,came back to the line within 20 candles,any close beyond the line,1 hour,3920,0.905102,39197,0.902875,0.002227,0.009331
+Pure chance,came back to the line within 20 candles,any close beyond the line,4 hours,925,0.925405,9259,0.918458,0.006948,0.015638
+Pure chance,came back to the line within 20 candles,any close beyond the line,1 day,128,0.937500,1294,0.921947,0.015553,0.048496
+Pure chance,came back to the line within 20 candles,closed up to a quarter step beyond,all,30625,0.958041,307330,0.956916,0.001125,0.002307
+Pure chance,came back to the line within 20 candles,closed a quarter to half a step beyond,all,19699,0.889994,195226,0.891290,-0.001296,0.004138
+Pure chance,came back to the line within 20 candles,closed half to one step beyond,all,16983,0.806925,170895,0.803482,0.003443,0.005918
+Pure chance,came back to the line within 20 candles,closed one step or more beyond,all,4116,0.657920,40796,0.668252,-0.010331,0.016140
+Pure chance,went on,any close beyond the line,all,71407,0.498298,714099,0.500674,-0.002376,0.003906
+Pure chance,went on,any close beyond the line,5 minutes,49957,0.497368,499520,0.501125,-0.003757,0.004070
+Pure chance,went on,any close beyond the line,15 minutes,16477,0.504036,164829,0.501975,0.002061,0.007557
+Pure chance,went on,any close beyond the line,1 hour,3920,0.500765,39197,0.495446,0.005319,0.014534
+Pure chance,went on,any close beyond the line,4 hours,925,0.438919,9259,0.472405,-0.033486,0.031056
+Pure chance,went on,any close beyond the line,1 day,128,0.476562,1294,0.521638,-0.045076,0.067063
+Pure chance,went on,closed up to a quarter step beyond,all,30615,0.498122,307239,0.502270,-0.004148,0.006710
+Pure chance,went on,closed a quarter to half a step beyond,all,19695,0.495710,195184,0.501655,-0.005945,0.007751
+Pure chance,went on,closed half to one step beyond,all,16981,0.500324,170880,0.498613,0.001711,0.007272
+Pure chance,went on,closed one step or more beyond,all,4116,0.503644,40796,0.492597,0.011047,0.016477

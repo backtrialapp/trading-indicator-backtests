@@ -35,6 +35,7 @@ TESTS = {
     "chatgpt-vs-claude": ("ChatGPT or Claude? The right answers, worked out", [], ["right_answer.py", "random_prices.py", "best_settings.py"], ["right_answer.mjs"], ["random-prices.csv"]),
     "dca-bots": ("Are DCA and martingale bots profitable?", CANDLES, ["check.py"], ["dca-bots.mjs"],
                  ["bots.csv", "chance.csv", "variants.csv", "crash.csv", "crash-moved.csv", "weather.csv", "settings.csv", "weekly.csv", "borrowed.csv", "doubling.csv", "deals.csv", "example.csv"]),
+    "support-resistance": ("Does support and resistance work, compared with random lines?", CANDLES, ["levels.py", "variants.py"], ["check.mjs"], ["results.csv", "trades.csv", "variants.csv"]),
 }
 NODE_FIRST = {"dca-bots"}  # here the program in JavaScript makes the results, and the one in Python checks them
 

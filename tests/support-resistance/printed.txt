@@ -1,0 +1,802 @@
+39,679 lines at old highs and lows on the five charts, 27,271 of them different
+
+Bitcoin and Ether
+  bounced                                  first test                                                   all        38,451:  43.9%   nobody's lines 385,181:  46.3%    -2.4 (give or take 0.5)
+  bounced                                  first test                                                   5 minutes  26,673:  44.0%   nobody's lines 267,167:  46.3%    -2.3 (give or take 0.6)
+  bounced                                  first test                                                   15 minutes  8,965:  43.9%   nobody's lines  89,858:  46.7%    -2.8 (give or take 1.0)
+  bounced                                  first test                                                   1 hour      2,209:  44.1%   nobody's lines  22,105:  45.4%    -1.3 (give or take 1.9)
+  bounced                                  first test                                                   4 hours       534:  41.6%   nobody's lines   5,348:  45.9%    -4.3 (give or take 4.2)
+  bounced                                  first test                                                   1 day          70:  32.9%   nobody's lines     703:  37.7%    -4.8 (give or take 11.3)
+  bounced                                  first test, support                                          all        19,123:  44.2%   nobody's lines 191,687:  46.7%    -2.4 (give or take 0.8)
+  bounced                                  first test, resistance                                       all        19,328:  43.7%   nobody's lines 193,494:  46.0%    -2.3 (give or take 0.7)
+  bounced                                  first test, random lines short of the real one               all        38,451:  43.9%   nobody's lines 193,842:  48.3%    -4.3 (give or take 0.7)
+  bounced                                  first test, random lines beyond the real one                 all        38,451:  43.9%   nobody's lines 191,339:  44.3%    -0.4 (give or take 0.6)
+  bounced                                  test 2                                                       all        16,614:  46.5%   nobody's lines 175,437:  47.8%    -1.4 (give or take 0.8)
+  bounced                                  test 3                                                       all         7,587:  46.5%   nobody's lines  82,354:  47.5%    -1.0 (give or take 1.2)
+  bounced                                  test 4                                                       all         3,471:  46.2%   nobody's lines  38,407:  47.4%    -1.2 (give or take 1.8)
+  bounced                                  test 5                                                       all         1,575:  49.7%   nobody's lines  17,855:  47.8%    +1.9 (give or take 2.5)
+  bounced                                  zone with no other turning points                            all        20,639:  44.1%   nobody's lines 163,764:  46.6%    -2.5 (give or take 0.9)
+  bounced                                  zone with 1 other turning points                             all        11,232:  44.0%   nobody's lines 132,900:  46.2%    -2.2 (give or take 0.9)
+  bounced                                  zone with 2 other turning points                             all         4,567:  43.2%   nobody's lines  59,653:  46.0%    -2.9 (give or take 1.5)
+  bounced                                  zone with 3 or more other turning points                     all         2,013:  43.5%   nobody's lines  28,864:  46.1%    -2.6 (give or take 2.2)
+  bounced                                  the price had gone less than 2 steps away                    all        14,926:  45.7%   nobody's lines 149,435:  48.6%    -3.0 (give or take 0.9)
+  bounced                                  the price had gone 2 to 4 steps away                         all        18,568:  43.3%   nobody's lines 185,860:  45.4%    -2.0 (give or take 0.7)
+  bounced                                  the price had gone 4 or more steps away                      all         4,957:  41.0%   nobody's lines  49,886:  42.9%    -1.9 (give or take 1.5)
+  bounced                                  yesterday                                                    1 hour      1,337:  44.7%   nobody's lines  13,876:  48.7%    -4.0 (give or take 2.8)
+  bounced                                  last week                                                    1 hour        185:  45.4%   nobody's lines   1,892:  44.5%    +0.9 (give or take 7.3)
+  bounced                                  round numbers                                                1 hour      1,855:  49.2%   nobody's lines  16,536:  50.4%    -1.2 (give or take 1.9)
+  bounced                                  very round numbers                                           1 hour        623:  46.1%   nobody's lines   5,572:  49.0%    -2.9 (give or take 4.3)
+  held after a breakout                    broken line, first return                                    all        36,443:  46.4%   nobody's lines 363,989:  46.7%    -0.3 (give or take 0.6)
+  held after a breakout                    broken line, first return                                    5 minutes  25,255:  46.2%   nobody's lines 252,588:  46.3%    -0.1 (give or take 0.6)
+  held after a breakout                    broken line, first return                                    15 minutes  8,578:  47.2%   nobody's lines  85,316:  47.8%    -0.6 (give or take 1.1)
+  held after a breakout                    broken line, first return                                    1 hour      2,076:  46.6%   nobody's lines  20,675:  47.0%    -0.4 (give or take 2.2)
+  held after a breakout                    broken line, first return                                    4 hours       477:  43.8%   nobody's lines   4,849:  45.5%    -1.7 (give or take 3.9)
+  held after a breakout                    broken line, first return                                    1 day          57:  43.9%   nobody's lines     561:  51.2%    -7.3 (give or take 12.3)
+  turned back                              0.25 step before the line                                    all        38,406:  45.3%   nobody's lines 384,998:  46.7%    -1.5 (give or take 0.6)
+  turned back                              0.5 step before the line                                     all        37,865:  47.2%   nobody's lines 379,225:  47.1%    +0.1 (give or take 0.6)
+  turned back                              0.75 step before the line                                    all        36,658:  48.5%   nobody's lines 366,767:  47.3%    +1.2 (give or take 0.6)
+  turned back                              1 step before the line                                       all        34,801:  49.5%   nobody's lines 348,228:  47.4%    +2.0 (give or take 0.6)
+  turned back                              1.5 steps before the line                                    all        30,017:  49.2%   nobody's lines 299,846:  47.7%    +1.5 (give or take 0.6)
+  turned back                              2 steps before the line                                      all        24,081:  49.0%   nobody's lines 240,553:  47.9%    +1.1 (give or take 0.6)
+  turned back                              1 step before the line                                       5 minutes  24,199:  48.8%   nobody's lines 242,165:  47.3%    +1.5 (give or take 0.6)
+  turned back                              1 step before the line                                       15 minutes  8,025:  51.3%   nobody's lines  80,389:  48.3%    +3.0 (give or take 1.0)
+  turned back                              1 step before the line                                       1 hour      2,022:  49.9%   nobody's lines  20,158:  46.4%    +3.5 (give or take 2.3)
+  turned back                              1 step before the line                                       4 hours       486:  50.6%   nobody's lines   4,820:  45.4%    +5.3 (give or take 4.2)
+  turned back                              1 step before the line                                       1 day          69:  44.9%   nobody's lines     696:  42.0%    +3.0 (give or take 11.9)
+  turned back                              1 step before support                                        all        17,567:  49.7%   nobody's lines 175,687:  47.7%    +1.9 (give or take 0.8)
+  turned back                              1 step before resistance                                     all        17,234:  49.3%   nobody's lines 172,541:  47.2%    +2.1 (give or take 0.9)
+  turned back                              1 step before the line, random lines short of the real one   all        34,801:  49.5%   nobody's lines 157,249:  49.1%    +0.4 (give or take 0.7)
+  turned back                              1 step before the line, random lines beyond the real one     all        34,801:  49.5%   nobody's lines 190,979:  46.1%    +3.4 (give or take 0.8)
+  turned back                              1 step before a zone with no other turning points            all        18,697:  48.5%   nobody's lines 147,671:  45.9%    +2.7 (give or take 1.0)
+  turned back                              1 step before a zone with 1 other turning points             all        10,144:  50.5%   nobody's lines 120,378:  48.0%    +2.4 (give or take 1.0)
+  turned back                              1 step before a zone with 2 other turning points             all         4,124:  50.5%   nobody's lines  54,175:  49.4%    +1.1 (give or take 1.5)
+  turned back                              1 step before a zone with 3 or more other turning points     all         1,836:  51.3%   nobody's lines  26,004:  49.4%    +1.8 (give or take 2.2)
+  turned back                              1 step before: yesterday                                     1 hour      1,374:  51.7%   nobody's lines  14,130:  49.6%    +2.1 (give or take 2.9)
+  turned back                              1 step before: last week                                     1 hour        212:  54.2%   nobody's lines   1,995:  46.6%    +7.7 (give or take 7.3)
+  turned back                              1 step before: round numbers                                 1 hour      1,116:  48.9%   nobody's lines  10,215:  50.4%    -1.5 (give or take 2.8)
+  turned back                              1 step before: very round numbers                            1 hour        625:  50.1%   nobody's lines   5,516:  49.7%    +0.4 (give or take 4.3)
+  bounced                                  first test, after a candle that turns                        all         3,692:  50.1%   nobody's lines  36,933:  50.7%    -0.7 (give or take 1.5)
+  false breakout within 5 candles          any close beyond the line                                    all        38,907:  56.0%   nobody's lines 389,211:  57.5%    -1.5 (give or take 0.5)
+  false breakout within 5 candles          any close beyond the line                                    5 minutes  27,140:  56.9%   nobody's lines 271,473:  58.1%    -1.2 (give or take 0.5)
+  false breakout within 5 candles          any close beyond the line                                    15 minutes  8,987:  54.8%   nobody's lines  89,941:  57.2%    -2.4 (give or take 1.0)
+  false breakout within 5 candles          any close beyond the line                                    1 hour      2,193:  51.6%   nobody's lines  21,903:  53.7%    -2.2 (give or take 1.9)
+  false breakout within 5 candles          any close beyond the line                                    4 hours       522:  51.1%   nobody's lines   5,255:  51.5%    -0.4 (give or take 3.6)
+  false breakout within 5 candles          any close beyond the line                                    1 day          65:  44.6%   nobody's lines     639:  44.8%    -0.1 (give or take 9.9)
+  false breakout within 5 candles          closed up to a quarter step beyond                           all        12,308:  72.7%   nobody's lines 136,071:  73.4%    -0.7 (give or take 0.8)
+  false breakout within 5 candles          closed a quarter to half a step beyond                       all         8,444:  65.1%   nobody's lines  86,401:  64.1%    +1.0 (give or take 1.0)
+  false breakout within 5 candles          closed half to one step beyond                               all         9,412:  51.7%   nobody's lines  90,404:  51.6%    +0.1 (give or take 1.0)
+  false breakout within 5 candles          closed one step or more beyond                               all         8,743:  28.3%   nobody's lines  76,335:  28.6%    -0.3 (give or take 0.8)
+  false breakout within 20 candles         any close beyond the line                                    all        38,907:  73.4%   nobody's lines 389,211:  74.7%    -1.3 (give or take 0.4)
+  false breakout within 20 candles         any close beyond the line                                    5 minutes  27,140:  74.4%   nobody's lines 271,473:  75.7%    -1.4 (give or take 0.4)
+  false breakout within 20 candles         any close beyond the line                                    15 minutes  8,987:  71.8%   nobody's lines  89,941:  73.1%    -1.3 (give or take 0.9)
+  false breakout within 20 candles         any close beyond the line                                    1 hour      2,193:  69.4%   nobody's lines  21,903:  70.8%    -1.3 (give or take 1.6)
+  false breakout within 20 candles         any close beyond the line                                    4 hours       522:  69.9%   nobody's lines   5,255:  70.1%    -0.1 (give or take 3.4)
+  false breakout within 20 candles         any close beyond the line                                    1 day          65:  56.9%   nobody's lines     639:  57.4%    -0.5 (give or take 9.6)
+  false breakout within 20 candles         closed up to a quarter step beyond                           all        12,308:  85.4%   nobody's lines 136,071:  85.8%    -0.4 (give or take 0.6)
+  false breakout within 20 candles         closed a quarter to half a step beyond                       all         8,444:  80.8%   nobody's lines  86,401:  80.5%    +0.3 (give or take 0.9)
+  false breakout within 20 candles         closed half to one step beyond                               all         9,412:  72.6%   nobody's lines  90,404:  72.5%    +0.2 (give or take 0.9)
+  false breakout within 20 candles         closed one step or more beyond                               all         8,743:  50.3%   nobody's lines  76,335:  51.2%    -0.9 (give or take 1.0)
+  came back to the line within 20 candles  any close beyond the line                                    all        38,907:  83.2%   nobody's lines 389,211:  84.6%    -1.4 (give or take 0.4)
+  came back to the line within 20 candles  any close beyond the line                                    5 minutes  27,140:  84.1%   nobody's lines 271,473:  85.3%    -1.2 (give or take 0.4)
+  came back to the line within 20 candles  any close beyond the line                                    15 minutes  8,987:  81.8%   nobody's lines  89,941:  83.4%    -1.6 (give or take 0.7)
+  came back to the line within 20 candles  any close beyond the line                                    1 hour      2,193:  79.8%   nobody's lines  21,903:  81.4%    -1.6 (give or take 1.6)
+  came back to the line within 20 candles  any close beyond the line                                    4 hours       522:  79.5%   nobody's lines   5,255:  81.4%    -1.9 (give or take 3.2)
+  came back to the line within 20 candles  any close beyond the line                                    1 day          65:  63.1%   nobody's lines     639:  70.6%    -7.5 (give or take 10.4)
+  came back to the line within 20 candles  closed up to a quarter step beyond                           all        12,308:  95.5%   nobody's lines 136,071:  95.6%    -0.1 (give or take 0.4)
+  came back to the line within 20 candles  closed a quarter to half a step beyond                       all         8,444:  90.6%   nobody's lines  86,401:  90.9%    -0.2 (give or take 0.7)
+  came back to the line within 20 candles  closed half to one step beyond                               all         9,412:  82.6%   nobody's lines  90,404:  82.7%    -0.1 (give or take 0.8)
+  came back to the line within 20 candles  closed one step or more beyond                               all         8,743:  59.5%   nobody's lines  76,335:  60.0%    -0.5 (give or take 0.9)
+  went on                                  any close beyond the line                                    all        38,348:  49.2%   nobody's lines 384,093:  49.1%    +0.1 (give or take 0.5)
+  went on                                  any close beyond the line                                    5 minutes  26,643:  48.5%   nobody's lines 266,884:  48.4%    +0.1 (give or take 0.5)
+  went on                                  any close beyond the line                                    15 minutes  8,925:  50.8%   nobody's lines  89,417:  50.2%    +0.5 (give or take 0.9)
+  went on                                  any close beyond the line                                    1 hour      2,193:  50.8%   nobody's lines  21,898:  51.2%    -0.4 (give or take 1.9)
+  went on                                  any close beyond the line                                    4 hours       522:  51.5%   nobody's lines   5,255:  53.2%    -1.6 (give or take 3.5)
+  went on                                  any close beyond the line                                    1 day          65:  61.5%   nobody's lines     639:  64.0%    -2.5 (give or take 8.2)
+  went on                                  closed up to a quarter step beyond                           all        12,200:  49.4%   nobody's lines 134,966:  49.0%    +0.5 (give or take 0.9)
+  went on                                  closed a quarter to half a step beyond                       all         8,358:  48.9%   nobody's lines  85,590:  48.8%    +0.1 (give or take 1.1)
+  went on                                  closed half to one step beyond                               all         9,292:  48.7%   nobody's lines  89,312:  49.0%    -0.3 (give or take 1.0)
+  went on                                  closed one step or more beyond                               all         8,498:  49.7%   nobody's lines  74,225:  49.7%    +0.0 (give or take 0.8)
+  trade: order at the line, first test              all        39,033:  29.6% won, nobody's lines  31.7%,  -2.1 (give or take 0.5); average -0.042%, after fees -0.241%; nobody's -0.023%, -0.223%
+  trade: order at the line, first test              5 minutes  27,194:  30.0% won, nobody's lines  32.0%,  -2.0 (give or take 0.6); average -0.027%, after fees -0.227%; nobody's -0.014%, -0.214%
+  trade: order at the line, first test              15 minutes  9,023:  28.7% won, nobody's lines  31.3%,  -2.5 (give or take 0.9); average -0.056%, after fees -0.256%; nobody's -0.028%, -0.228%
+  trade: order at the line, first test              1 hour      2,213:  29.1% won, nobody's lines  30.3%,  -1.2 (give or take 1.5); average -0.079%, after fees -0.279%; nobody's -0.060%, -0.259%
+  trade: order at the line, first test              4 hours       533:  27.6% won, nobody's lines  31.4%,  -3.8 (give or take 3.6); average -0.203%, after fees -0.402%; nobody's -0.080%, -0.280%
+  trade: order at the line, first test              1 day          70:  22.9% won, nobody's lines  23.0%,  -0.1 (give or take 9.2); average -1.388%, after fees -1.585%; nobody's -1.186%, -1.383%
+  trade: order at a broken line, first return       all        36,700:  31.2% won, nobody's lines  31.7%,  -0.5 (give or take 0.5); average -0.042%, after fees -0.241%; nobody's -0.027%, -0.227%
+  trade: order at a broken line, first return       5 minutes  25,492:  31.4% won, nobody's lines  31.6%,  -0.1 (give or take 0.6); average -0.025%, after fees -0.225%; nobody's -0.022%, -0.222%
+  trade: order at a broken line, first return       15 minutes  8,597:  30.5% won, nobody's lines  32.0%,  -1.4 (give or take 1.0); average -0.064%, after fees -0.264%; nobody's -0.038%, -0.238%
+  trade: order at a broken line, first return       1 hour      2,077:  31.4% won, nobody's lines  31.7%,  -0.3 (give or take 1.9); average -0.090%, after fees -0.289%; nobody's -0.068%, -0.267%
+  trade: order at a broken line, first return       4 hours       478:  29.1% won, nobody's lines  31.7%,  -2.6 (give or take 3.6); average -0.231%, after fees -0.430%; nobody's -0.062%, -0.261%
+  trade: order at a broken line, first return       1 day          56:  30.4% won, nobody's lines  39.9%,  -9.5 (give or take 10.4); average -0.586%, after fees -0.785%; nobody's +1.056%, +0.854%
+  trade: order one step before the line             all        35,187:  33.8% won, nobody's lines  32.3%,  +1.5 (give or take 0.5); average -0.000%, after fees -0.200%; nobody's -0.016%, -0.216%
+  trade: order one step before the line             5 minutes  24,548:  33.5% won, nobody's lines  32.4%,  +1.1 (give or take 0.6); average -0.003%, after fees -0.203%; nobody's -0.011%, -0.211%
+  trade: order one step before the line             15 minutes  8,059:  34.6% won, nobody's lines  32.3%,  +2.3 (give or take 1.0); average +0.010%, after fees -0.190%; nobody's -0.016%, -0.216%
+  trade: order one step before the line             1 hour      2,026:  33.6% won, nobody's lines  30.8%,  +2.7 (give or take 2.0); average +0.023%, after fees -0.177%; nobody's -0.046%, -0.246%
+  trade: order one step before the line             4 hours       485:  33.8% won, nobody's lines  30.8%,  +3.0 (give or take 4.0); average +0.036%, after fees -0.164%; nobody's -0.116%, -0.315%
+  trade: order one step before the line             1 day          69:  24.6% won, nobody's lines  28.7%,  -4.0 (give or take 10.5); average -1.166%, after fees -1.364%; nobody's -0.454%, -0.653%
+  trade: order one step before the line, random lines short of the real one all        35,187:  33.8% won, nobody's lines  33.4%,  +0.3 (give or take 0.6); average -0.000%, after fees -0.200%; nobody's -0.007%, -0.206%
+  trade: order one step before the line, random lines beyond the real one all        35,187:  33.8% won, nobody's lines  31.3%,  +2.4 (give or take 0.6); average -0.000%, after fees -0.200%; nobody's -0.024%, -0.224%
+  trade: after a candle that turns, first test      all         3,705:  32.7% won, nobody's lines  33.4%,  -0.7 (give or take 1.4); average +0.019%, after fees -0.181%; nobody's +0.015%, -0.185%
+  trade: after a candle that turns, first test      5 minutes   2,349:  32.7% won, nobody's lines  33.6%,  -0.9 (give or take 1.8); average -0.007%, after fees -0.207%; nobody's -0.002%, -0.202%
+  trade: after a candle that turns, first test      15 minutes  1,036:  31.0% won, nobody's lines  32.8%,  -1.8 (give or take 2.6); average -0.016%, after fees -0.216%; nobody's +0.013%, -0.187%
+  trade: after a candle that turns, first test      1 hour        260:  40.4% won, nobody's lines  34.4%,  +6.0 (give or take 5.1); average +0.470%, after fees +0.270%; nobody's +0.212%, +0.012%
+  trade: after a candle that turns, first test      4 hours        49:  32.7% won, nobody's lines  34.1%,  -1.4 (give or take 12.6); average +0.278%, after fees +0.078%; nobody's +0.188%, -0.013%
+  trade: after a candle that turns, first test      1 day          11:  18.2% won, nobody's lines  26.6%,  -8.4 (give or take 19.3); average -2.996%, after fees -3.190%; nobody's -2.068%, -2.264%
+  trade: breakout                                   all        38,907:  33.5% won, nobody's lines  33.2%,  +0.3 (give or take 0.5); average +0.003%, after fees -0.197%; nobody's +0.007%, -0.193%
+  trade: breakout                                   5 minutes  27,140:  33.0% won, nobody's lines  32.5%,  +0.5 (give or take 0.5); average -0.006%, after fees -0.206%; nobody's -0.007%, -0.207%
+  trade: breakout                                   15 minutes  8,987:  34.3% won, nobody's lines  34.2%,  +0.1 (give or take 0.9); average +0.001%, after fees -0.199%; nobody's +0.004%, -0.196%
+  trade: breakout                                   1 hour      2,193:  34.9% won, nobody's lines  35.4%,  -0.5 (give or take 1.6); average +0.026%, after fees -0.174%; nobody's +0.053%, -0.147%
+  trade: breakout                                   4 hours       522:  37.0% won, nobody's lines  38.9%,  -1.9 (give or take 3.4); average +0.205%, after fees +0.004%; nobody's +0.294%, +0.094%
+  trade: breakout                                   1 day          65:  50.8% won, nobody's lines  53.4%,  -2.6 (give or take 8.3); average +1.806%, after fees +1.602%; nobody's +2.484%, +2.279%
+  trade: breakout, closed one step or more beyond   all         8,743:  34.6% won, nobody's lines  34.3%,  +0.3 (give or take 0.8); average +0.007%, after fees -0.193%; nobody's +0.005%, -0.194%
+  trade: breakout, closed one step or more beyond   5 minutes   5,953:  33.6% won, nobody's lines  32.7%,  +0.9 (give or take 0.9); average -0.019%, after fees -0.219%; nobody's -0.025%, -0.225%
+  trade: breakout, closed one step or more beyond   15 minutes  2,105:  36.3% won, nobody's lines  37.0%,  -0.7 (give or take 1.7); average +0.014%, after fees -0.186%; nobody's +0.020%, -0.180%
+  trade: breakout, closed one step or more beyond   1 hour        560:  37.0% won, nobody's lines  38.8%,  -1.8 (give or take 3.4); average +0.112%, after fees -0.088%; nobody's +0.166%, -0.034%
+  trade: breakout, closed one step or more beyond   4 hours       107:  40.2% won, nobody's lines  43.7%,  -3.5 (give or take 7.7); average +0.263%, after fees +0.063%; nobody's +0.394%, +0.193%
+  trade: breakout, closed one step or more beyond   1 day          18:  66.7% won, nobody's lines  58.5%,  +8.2 (give or take 10.9); average +2.791%, after fees +2.586%; nobody's +1.688%, +1.484%
+Bitcoin
+  bounced                                  first test                                                   all        19,164:  47.7%   nobody's lines 192,124:  49.0%    -1.2 (give or take 0.8)
+  bounced                                  first test                                                   5 minutes  13,286:  48.0%   nobody's lines 133,187:  49.1%    -1.1 (give or take 0.8)
+  bounced                                  first test                                                   15 minutes  4,463:  47.4%   nobody's lines  44,824:  49.0%    -1.6 (give or take 1.3)
+  bounced                                  first test                                                   1 hour      1,110:  46.8%   nobody's lines  11,093:  47.4%    -0.6 (give or take 2.7)
+  bounced                                  first test                                                   4 hours       272:  44.1%   nobody's lines   2,709:  47.7%    -3.6 (give or take 5.6)
+  bounced                                  first test                                                   1 day          33:  36.4%   nobody's lines     311:  38.6%    -2.2 (give or take 15.3)
+  bounced                                  first test, support                                          all         9,564:  48.3%   nobody's lines  96,008:  49.5%    -1.1 (give or take 1.0)
+  bounced                                  first test, resistance                                       all         9,600:  47.1%   nobody's lines  96,116:  48.5%    -1.3 (give or take 1.1)
+  bounced                                  first test, random lines short of the real one               all        19,164:  47.7%   nobody's lines  96,818:  50.5%    -2.7 (give or take 1.0)
+  bounced                                  first test, random lines beyond the real one                 all        19,164:  47.7%   nobody's lines  95,306:  47.5%    +0.3 (give or take 0.8)
+  bounced                                  test 2                                                       all         8,973:  48.8%   nobody's lines  92,478:  50.3%    -1.5 (give or take 1.1)
+  bounced                                  test 3                                                       all         4,300:  48.0%   nobody's lines  45,604:  49.4%    -1.5 (give or take 1.8)
+  bounced                                  test 4                                                       all         2,029:  47.6%   nobody's lines  22,161:  50.2%    -2.6 (give or take 2.5)
+  bounced                                  test 5                                                       all           941:  53.0%   nobody's lines  10,922:  50.8%    +2.3 (give or take 3.1)
+  bounced                                  zone with no other turning points                            all         9,955:  48.0%   nobody's lines  80,548:  48.6%    -0.6 (give or take 1.2)
+  bounced                                  zone with 1 other turning points                             all         5,619:  47.7%   nobody's lines  65,456:  49.2%    -1.5 (give or take 1.4)
+  bounced                                  zone with 2 other turning points                             all         2,412:  47.1%   nobody's lines  30,131:  49.3%    -2.3 (give or take 2.2)
+  bounced                                  zone with 3 or more other turning points                     all         1,178:  47.2%   nobody's lines  15,989:  49.4%    -2.2 (give or take 2.5)
+  bounced                                  the price had gone less than 2 steps away                    all         7,679:  50.1%   nobody's lines  77,063:  51.3%    -1.2 (give or take 1.1)
+  bounced                                  the price had gone 2 to 4 steps away                         all         9,176:  47.1%   nobody's lines  91,795:  47.9%    -0.8 (give or take 1.1)
+  bounced                                  the price had gone 4 or more steps away                      all         2,309:  42.4%   nobody's lines  23,266:  45.3%    -2.9 (give or take 2.3)
+  bounced                                  yesterday                                                    1 hour        689:  48.3%   nobody's lines   7,023:  50.4%    -2.1 (give or take 3.2)
+  bounced                                  last week                                                    1 hour         98:  44.9%   nobody's lines     952:  47.0%    -2.1 (give or take 10.1)
+  bounced                                  round numbers                                                1 hour      1,093:  53.1%   nobody's lines   9,701:  51.5%    +1.5 (give or take 2.3)
+  bounced                                  very round numbers                                           1 hour        398:  48.7%   nobody's lines   3,771:  50.2%    -1.4 (give or take 5.1)
+  held after a breakout                    broken line, first return                                    all        17,956:  49.1%   nobody's lines 179,734:  49.1%    +0.0 (give or take 0.8)
+  held after a breakout                    broken line, first return                                    5 minutes  12,430:  48.7%   nobody's lines 124,453:  48.6%    +0.1 (give or take 0.9)
+  held after a breakout                    broken line, first return                                    15 minutes  4,234:  50.6%   nobody's lines  42,220:  50.5%    +0.0 (give or take 1.5)
+  held after a breakout                    broken line, first return                                    1 hour      1,031:  49.1%   nobody's lines  10,358:  49.6%    -0.5 (give or take 3.0)
+  held after a breakout                    broken line, first return                                    4 hours       238:  44.5%   nobody's lines   2,464:  45.4%    -0.8 (give or take 5.1)
+  held after a breakout                    broken line, first return                                    1 day          23:  39.1%   nobody's lines     239:  50.2%   -11.1 (give or take 19.1)
+  turned back                              0.25 step before the line                                    all        19,129:  48.6%   nobody's lines 191,795:  49.3%    -0.8 (give or take 0.7)
+  turned back                              0.5 step before the line                                     all        18,805:  49.9%   nobody's lines 188,374:  49.6%    +0.2 (give or take 0.7)
+  turned back                              0.75 step before the line                                    all        18,170:  50.5%   nobody's lines 181,834:  49.8%    +0.6 (give or take 0.7)
+  turned back                              1 step before the line                                       all        17,217:  51.1%   nobody's lines 172,259:  49.8%    +1.3 (give or take 0.8)
+  turned back                              1.5 steps before the line                                    all        14,776:  50.3%   nobody's lines 147,608:  49.7%    +0.6 (give or take 0.8)
+  turned back                              2 steps before the line                                      all        11,754:  50.3%   nobody's lines 117,382:  49.8%    +0.5 (give or take 1.0)
+  turned back                              1 step before the line                                       5 minutes  11,957:  50.8%   nobody's lines 119,630:  49.9%    +0.9 (give or take 0.9)
+  turned back                              1 step before the line                                       15 minutes  3,984:  52.7%   nobody's lines  39,876:  50.5%    +2.2 (give or take 1.4)
+  turned back                              1 step before the line                                       1 hour        998:  49.2%   nobody's lines   9,968:  47.7%    +1.5 (give or take 3.2)
+  turned back                              1 step before the line                                       4 hours       246:  53.3%   nobody's lines   2,458:  46.5%    +6.7 (give or take 5.5)
+  turned back                              1 step before the line                                       1 day          32:  43.8%   nobody's lines     327:  47.1%    -3.3 (give or take 17.1)
+  turned back                              1 step before support                                        all         8,733:  51.3%   nobody's lines  87,338:  50.2%    +1.2 (give or take 1.1)
+  turned back                              1 step before resistance                                     all         8,484:  51.0%   nobody's lines  84,921:  49.5%    +1.5 (give or take 1.2)
+  turned back                              1 step before the line, random lines short of the real one   all        17,217:  51.1%   nobody's lines  77,330:  50.5%    +0.7 (give or take 0.9)
+  turned back                              1 step before the line, random lines beyond the real one     all        17,217:  51.1%   nobody's lines  94,929:  49.3%    +1.9 (give or take 1.0)
+  turned back                              1 step before a zone with no other turning points            all         8,946:  49.7%   nobody's lines  72,050:  48.3%    +1.4 (give or take 1.3)
+  turned back                              1 step before a zone with 1 other turning points             all         5,041:  52.8%   nobody's lines  58,865:  50.2%    +2.6 (give or take 1.5)
+  turned back                              1 step before a zone with 2 other turning points             all         2,159:  51.7%   nobody's lines  27,068:  51.7%    +0.1 (give or take 2.3)
+  turned back                              1 step before a zone with 3 or more other turning points     all         1,071:  53.8%   nobody's lines  14,276:  52.4%    +1.4 (give or take 2.8)
+  turned back                              1 step before: yesterday                                     1 hour        681:  50.7%   nobody's lines   7,011:  51.1%    -0.5 (give or take 4.1)
+  turned back                              1 step before: last week                                     1 hour        109:  53.2%   nobody's lines     987:  50.2%    +3.1 (give or take 10.4)
+  turned back                              1 step before: round numbers                                 1 hour        516:  51.2%   nobody's lines   4,630:  51.6%    -0.5 (give or take 4.0)
+  turned back                              1 step before: very round numbers                            1 hour        404:  51.5%   nobody's lines   3,665:  49.8%    +1.7 (give or take 5.1)
+  bounced                                  first test, after a candle that turns                        all         2,181:  49.3%   nobody's lines  21,740:  48.8%    +0.4 (give or take 2.0)
+  false breakout within 5 candles          any close beyond the line                                    all        19,449:  57.8%   nobody's lines 194,548:  59.3%    -1.4 (give or take 0.7)
+  false breakout within 5 candles          any close beyond the line                                    5 minutes  13,565:  59.2%   nobody's lines 135,626:  60.1%    -1.0 (give or take 0.8)
+  false breakout within 5 candles          any close beyond the line                                    15 minutes  4,490:  55.3%   nobody's lines  44,972:  58.1%    -2.8 (give or take 1.3)
+  false breakout within 5 candles          any close beyond the line                                    1 hour      1,100:  53.5%   nobody's lines  11,010:  55.2%    -1.7 (give or take 2.7)
+  false breakout within 5 candles          any close beyond the line                                    4 hours       265:  52.8%   nobody's lines   2,667:  53.8%    -1.0 (give or take 5.8)
+  false breakout within 5 candles          any close beyond the line                                    1 day          29:  48.3%   nobody's lines     273:  46.2%    +2.1 (give or take 14.5)
+  false breakout within 5 candles          closed up to a quarter step beyond                           all         6,744:  73.0%   nobody's lines  72,486:  74.3%    -1.3 (give or take 1.2)
+  false breakout within 5 candles          closed a quarter to half a step beyond                       all         4,421:  65.5%   nobody's lines  44,688:  64.6%    +0.9 (give or take 1.4)
+  false breakout within 5 candles          closed half to one step beyond                               all         4,602:  51.2%   nobody's lines  44,563:  51.3%    -0.1 (give or take 1.4)
+  false breakout within 5 candles          closed one step or more beyond                               all         3,682:  29.1%   nobody's lines  32,811:  29.7%    -0.6 (give or take 1.3)
+  false breakout within 20 candles         any close beyond the line                                    all        19,449:  75.1%   nobody's lines 194,548:  76.4%    -1.3 (give or take 0.6)
+  false breakout within 20 candles         any close beyond the line                                    5 minutes  13,565:  76.2%   nobody's lines 135,626:  77.5%    -1.4 (give or take 0.7)
+  false breakout within 20 candles         any close beyond the line                                    15 minutes  4,490:  72.8%   nobody's lines  44,972:  74.3%    -1.5 (give or take 1.1)
+  false breakout within 20 candles         any close beyond the line                                    1 hour      1,100:  72.2%   nobody's lines  11,010:  72.4%    -0.2 (give or take 2.1)
+  false breakout within 20 candles         any close beyond the line                                    4 hours       265:  72.8%   nobody's lines   2,667:  72.7%    +0.1 (give or take 4.9)
+  false breakout within 20 candles         any close beyond the line                                    1 day          29:  55.2%   nobody's lines     273:  58.6%    -3.4 (give or take 14.1)
+  false breakout within 20 candles         closed up to a quarter step beyond                           all         6,744:  85.7%   nobody's lines  72,486:  86.5%    -0.8 (give or take 0.8)
+  false breakout within 20 candles         closed a quarter to half a step beyond                       all         4,421:  81.4%   nobody's lines  44,688:  81.3%    +0.1 (give or take 1.1)
+  false breakout within 20 candles         closed half to one step beyond                               all         4,602:  72.6%   nobody's lines  44,563:  72.7%    -0.0 (give or take 1.3)
+  false breakout within 20 candles         closed one step or more beyond                               all         3,682:  51.1%   nobody's lines  32,811:  52.5%    -1.5 (give or take 1.6)
+  came back to the line within 20 candles  any close beyond the line                                    all        19,449:  85.2%   nobody's lines 194,548:  86.5%    -1.3 (give or take 0.6)
+  came back to the line within 20 candles  any close beyond the line                                    5 minutes  13,565:  86.1%   nobody's lines 135,626:  87.3%    -1.2 (give or take 0.6)
+  came back to the line within 20 candles  any close beyond the line                                    15 minutes  4,490:  83.5%   nobody's lines  44,972:  85.0%    -1.5 (give or take 1.0)
+  came back to the line within 20 candles  any close beyond the line                                    1 hour      1,100:  82.4%   nobody's lines  11,010:  83.4%    -1.0 (give or take 1.9)
+  came back to the line within 20 candles  any close beyond the line                                    4 hours       265:  82.6%   nobody's lines   2,667:  83.4%    -0.7 (give or take 4.5)
+  came back to the line within 20 candles  any close beyond the line                                    1 day          29:  62.1%   nobody's lines     273:  71.8%    -9.7 (give or take 16.0)
+  came back to the line within 20 candles  closed up to a quarter step beyond                           all         6,744:  95.9%   nobody's lines  72,486:  96.2%    -0.3 (give or take 0.5)
+  came back to the line within 20 candles  closed a quarter to half a step beyond                       all         4,421:  91.2%   nobody's lines  44,688:  91.6%    -0.4 (give or take 0.9)
+  came back to the line within 20 candles  closed half to one step beyond                               all         4,602:  83.4%   nobody's lines  44,563:  83.4%    -0.0 (give or take 1.3)
+  came back to the line within 20 candles  closed one step or more beyond                               all         3,682:  60.9%   nobody's lines  32,811:  62.2%    -1.3 (give or take 1.7)
+  went on                                  any close beyond the line                                    all        19,132:  48.7%   nobody's lines 191,791:  48.0%    +0.7 (give or take 0.7)
+  went on                                  any close beyond the line                                    5 minutes  13,276:  47.7%   nobody's lines 133,080:  47.0%    +0.7 (give or take 0.8)
+  went on                                  any close beyond the line                                    15 minutes  4,462:  51.2%   nobody's lines  44,761:  49.8%    +1.4 (give or take 1.2)
+  went on                                  any close beyond the line                                    1 hour      1,100:  49.2%   nobody's lines  11,010:  50.5%    -1.3 (give or take 2.6)
+  went on                                  any close beyond the line                                    4 hours       265:  49.8%   nobody's lines   2,667:  51.7%    -1.9 (give or take 5.1)
+  went on                                  any close beyond the line                                    1 day          29:  62.1%   nobody's lines     273:  63.4%    -1.3 (give or take 13.6)
+  went on                                  closed up to a quarter step beyond                           all         6,666:  49.0%   nobody's lines  71,824:  47.7%    +1.3 (give or take 1.3)
+  went on                                  closed a quarter to half a step beyond                       all         4,371:  48.4%   nobody's lines  44,237:  47.8%    +0.6 (give or take 1.4)
+  went on                                  closed half to one step beyond                               all         4,531:  48.5%   nobody's lines  43,915:  48.8%    -0.3 (give or take 1.4)
+  went on                                  closed one step or more beyond                               all         3,564:  48.6%   nobody's lines  31,815:  47.6%    +1.0 (give or take 1.4)
+  trade: order at the line, first test              all        19,521:  31.9% won, nobody's lines  33.3%,  -1.4 (give or take 0.7); average -0.022%, after fees -0.222%; nobody's -0.009%, -0.209%
+  trade: order at the line, first test              5 minutes  13,597:  32.6% won, nobody's lines  33.7%,  -1.1 (give or take 0.8); average -0.010%, after fees -0.210%; nobody's -0.003%, -0.203%
+  trade: order at the line, first test              15 minutes  4,507:  30.4% won, nobody's lines  32.7%,  -2.2 (give or take 1.2); average -0.035%, after fees -0.235%; nobody's -0.012%, -0.211%
+  trade: order at the line, first test              1 hour      1,112:  30.0% won, nobody's lines  30.9%,  -0.9 (give or take 2.5); average -0.057%, after fees -0.257%; nobody's -0.039%, -0.239%
+  trade: order at the line, first test              4 hours       272:  28.7% won, nobody's lines  32.1%,  -3.4 (give or take 4.9); average -0.193%, after fees -0.393%; nobody's -0.091%, -0.290%
+  trade: order at the line, first test              1 day          33:  27.3% won, nobody's lines  23.7%,  +3.6 (give or take 14.0); average -0.527%, after fees -0.726%; nobody's -0.803%, -1.001%
+  trade: order at a broken line, first return       all        18,100:  32.7% won, nobody's lines  33.0%,  -0.3 (give or take 0.7); average -0.025%, after fees -0.225%; nobody's -0.015%, -0.215%
+  trade: order at a broken line, first return       5 minutes  12,563:  33.1% won, nobody's lines  33.0%,  +0.1 (give or take 0.7); average -0.010%, after fees -0.210%; nobody's -0.010%, -0.210%
+  trade: order at a broken line, first return       15 minutes  4,244:  32.1% won, nobody's lines  33.4%,  -1.3 (give or take 1.4); average -0.041%, after fees -0.241%; nobody's -0.021%, -0.221%
+  trade: order at a broken line, first return       1 hour      1,031:  33.1% won, nobody's lines  32.8%,  +0.3 (give or take 2.9); average -0.055%, after fees -0.254%; nobody's -0.039%, -0.238%
+  trade: order at a broken line, first return       4 hours       239:  26.8% won, nobody's lines  30.1%,  -3.3 (give or take 4.8); average -0.323%, after fees -0.522%; nobody's -0.118%, -0.318%
+  trade: order at a broken line, first return       1 day          23:  26.1% won, nobody's lines  36.7%, -10.6 (give or take 14.9); average -0.955%, after fees -1.153%; nobody's +0.302%, +0.102%
+  trade: order one step before the line             all        17,448:  34.5% won, nobody's lines  33.6%,  +0.9 (give or take 0.7); average +0.003%, after fees -0.197%; nobody's -0.004%, -0.204%
+  trade: order one step before the line             5 minutes  12,165:  34.6% won, nobody's lines  33.9%,  +0.7 (give or take 0.8); average +0.002%, after fees -0.198%; nobody's -0.001%, -0.201%
+  trade: order one step before the line             15 minutes  4,005:  34.7% won, nobody's lines  33.6%,  +1.1 (give or take 1.5); average +0.007%, after fees -0.193%; nobody's -0.002%, -0.202%
+  trade: order one step before the line             1 hour      1,000:  32.9% won, nobody's lines  31.4%,  +1.5 (give or take 2.8); average +0.004%, after fees -0.196%; nobody's -0.028%, -0.228%
+  trade: order one step before the line             4 hours       246:  35.4% won, nobody's lines  31.2%,  +4.2 (give or take 5.3); average +0.076%, after fees -0.124%; nobody's -0.109%, -0.309%
+  trade: order one step before the line             1 day          32:  25.0% won, nobody's lines  31.9%,  -6.9 (give or take 15.1); average -0.848%, after fees -1.046%; nobody's -0.059%, -0.258%
+  trade: order one step before the line, random lines short of the real one all        17,448:  34.5% won, nobody's lines  34.1%,  +0.4 (give or take 0.9); average +0.003%, after fees -0.197%; nobody's -0.001%, -0.200%
+  trade: order one step before the line, random lines beyond the real one all        17,448:  34.5% won, nobody's lines  33.3%,  +1.2 (give or take 0.8); average +0.003%, after fees -0.197%; nobody's -0.008%, -0.208%
+  trade: after a candle that turns, first test      all         2,190:  32.0% won, nobody's lines  31.8%,  +0.2 (give or take 1.9); average +0.000%, after fees -0.200%; nobody's -0.004%, -0.204%
+  trade: after a candle that turns, first test      5 minutes   1,423:  31.4% won, nobody's lines  31.8%,  -0.4 (give or take 2.3); average -0.023%, after fees -0.223%; nobody's -0.015%, -0.215%
+  trade: after a candle that turns, first test      15 minutes    579:  31.4% won, nobody's lines  31.1%,  +0.3 (give or take 3.2); average -0.016%, after fees -0.216%; nobody's -0.013%, -0.213%
+  trade: after a candle that turns, first test      1 hour        150:  38.7% won, nobody's lines  33.8%,  +4.9 (give or take 7.5); average +0.318%, after fees +0.118%; nobody's +0.165%, -0.036%
+  trade: after a candle that turns, first test      4 hours        32:  37.5% won, nobody's lines  33.9%,  +3.6 (give or take 16.3); average +0.238%, after fees +0.038%; nobody's +0.044%, -0.156%
+  trade: after a candle that turns, first test      1 day           6:  16.7% won, nobody's lines  26.7%, -10.0 (give or take 26.4); average -2.093%, after fees -2.289%; nobody's -0.940%, -1.138%
+  trade: breakout                                   all        19,449:  32.5% won, nobody's lines  31.8%,  +0.6 (give or take 0.7); average -0.009%, after fees -0.209%; nobody's -0.009%, -0.209%
+  trade: breakout                                   5 minutes  13,565:  31.9% won, nobody's lines  31.0%,  +0.9 (give or take 0.7); average -0.012%, after fees -0.212%; nobody's -0.017%, -0.217%
+  trade: breakout                                   15 minutes  4,490:  33.5% won, nobody's lines  33.3%,  +0.2 (give or take 1.2); average -0.015%, after fees -0.214%; nobody's -0.013%, -0.213%
+  trade: breakout                                   1 hour      1,100:  34.2% won, nobody's lines  34.8%,  -0.6 (give or take 2.2); average +0.006%, after fees -0.194%; nobody's +0.027%, -0.172%
+  trade: breakout                                   4 hours       265:  32.5% won, nobody's lines  35.1%,  -2.6 (give or take 4.9); average +0.000%, after fees -0.199%; nobody's +0.126%, -0.074%
+  trade: breakout                                   1 day          29:  51.7% won, nobody's lines  51.3%,  +0.4 (give or take 14.4); average +1.692%, after fees +1.488%; nobody's +1.667%, +1.464%
+  trade: breakout, closed one step or more beyond   all         3,682:  32.4% won, nobody's lines  31.7%,  +0.7 (give or take 1.3); average -0.036%, after fees -0.236%; nobody's -0.040%, -0.240%
+  trade: breakout, closed one step or more beyond   5 minutes   2,454:  31.9% won, nobody's lines  30.0%,  +2.0 (give or take 1.6); average -0.036%, after fees -0.236%; nobody's -0.050%, -0.250%
+  trade: breakout, closed one step or more beyond   15 minutes    916:  32.8% won, nobody's lines  35.1%,  -2.3 (give or take 2.5); average -0.070%, after fees -0.269%; nobody's -0.048%, -0.248%
+  trade: breakout, closed one step or more beyond   1 hour        251:  33.9% won, nobody's lines  35.7%,  -1.8 (give or take 5.0); average -0.046%, after fees -0.246%; nobody's +0.031%, -0.169%
+  trade: breakout, closed one step or more beyond   4 hours        54:  33.3% won, nobody's lines  36.2%,  -2.9 (give or take 11.6); average +0.020%, after fees -0.180%; nobody's +0.049%, -0.151%
+  trade: breakout, closed one step or more beyond   1 day           7:  85.7% won, nobody's lines  65.2%, +20.5 (give or take 16.6); average +4.184%, after fees +3.976%; nobody's +2.105%, +1.901%
+Ether
+  bounced                                  first test                                                   all        19,287:  40.2%   nobody's lines 193,057:  43.7%    -3.5 (give or take 0.7)
+  bounced                                  first test                                                   5 minutes  13,387:  40.0%   nobody's lines 133,980:  43.5%    -3.4 (give or take 0.8)
+  bounced                                  first test                                                   15 minutes  4,502:  40.5%   nobody's lines  45,034:  44.4%    -3.9 (give or take 1.4)
+  bounced                                  first test                                                   1 hour      1,099:  41.3%   nobody's lines  11,012:  43.4%    -2.1 (give or take 2.9)
+  bounced                                  first test                                                   4 hours       262:  38.9%   nobody's lines   2,639:  44.0%    -5.1 (give or take 6.1)
+  bounced                                  first test                                                   1 day          37:  29.7%   nobody's lines     392:  37.0%    -7.3 (give or take 14.8)
+  bounced                                  first test, support                                          all         9,559:  40.1%   nobody's lines  95,679:  43.8%    -3.7 (give or take 1.0)
+  bounced                                  first test, resistance                                       all         9,728:  40.2%   nobody's lines  97,378:  43.5%    -3.3 (give or take 1.0)
+  bounced                                  first test, random lines short of the real one               all        19,287:  40.2%   nobody's lines  97,024:  46.1%    -5.9 (give or take 0.9)
+  bounced                                  first test, random lines beyond the real one                 all        19,287:  40.2%   nobody's lines  96,033:  41.2%    -1.1 (give or take 0.9)
+  bounced                                  test 2                                                       all         7,641:  43.7%   nobody's lines  82,959:  45.1%    -1.4 (give or take 1.2)
+  bounced                                  test 3                                                       all         3,287:  44.5%   nobody's lines  36,750:  45.0%    -0.5 (give or take 1.7)
+  bounced                                  test 4                                                       all         1,442:  44.2%   nobody's lines  16,246:  43.6%    +0.7 (give or take 2.8)
+  bounced                                  test 5                                                       all           634:  44.8%   nobody's lines   6,933:  43.1%    +1.7 (give or take 4.3)
+  bounced                                  zone with no other turning points                            all        10,684:  40.5%   nobody's lines  83,216:  44.7%    -4.1 (give or take 1.2)
+  bounced                                  zone with 1 other turning points                             all         5,613:  40.4%   nobody's lines  67,444:  43.2%    -2.9 (give or take 1.2)
+  bounced                                  zone with 2 other turning points                             all         2,155:  38.8%   nobody's lines  29,522:  42.6%    -3.8 (give or take 2.0)
+  bounced                                  zone with 3 or more other turning points                     all           835:  38.2%   nobody's lines  12,875:  42.0%    -3.8 (give or take 3.8)
+  bounced                                  the price had gone less than 2 steps away                    all         7,247:  41.0%   nobody's lines  72,372:  45.8%    -4.7 (give or take 1.2)
+  bounced                                  the price had gone 2 to 4 steps away                         all         9,392:  39.6%   nobody's lines  94,065:  42.9%    -3.2 (give or take 0.9)
+  bounced                                  the price had gone 4 or more steps away                      all         2,648:  39.8%   nobody's lines  26,620:  40.9%    -1.1 (give or take 2.0)
+  bounced                                  yesterday                                                    1 hour        648:  40.7%   nobody's lines   6,853:  46.9%    -6.1 (give or take 4.0)
+  bounced                                  last week                                                    1 hour         87:  46.0%   nobody's lines     940:  42.0%    +4.0 (give or take 10.4)
+  bounced                                  round numbers                                                1 hour        762:  43.7%   nobody's lines   6,835:  48.8%    -5.1 (give or take 3.6)
+  bounced                                  very round numbers                                           1 hour        225:  41.3%   nobody's lines   1,801:  46.6%    -5.3 (give or take 6.9)
+  held after a breakout                    broken line, first return                                    all        18,487:  43.9%   nobody's lines 184,255:  44.4%    -0.6 (give or take 0.8)
+  held after a breakout                    broken line, first return                                    5 minutes  12,825:  43.8%   nobody's lines 128,135:  44.1%    -0.3 (give or take 0.9)
+  held after a breakout                    broken line, first return                                    15 minutes  4,344:  43.9%   nobody's lines  43,096:  45.1%    -1.2 (give or take 1.5)
+  held after a breakout                    broken line, first return                                    1 hour      1,045:  44.1%   nobody's lines  10,317:  44.3%    -0.2 (give or take 3.0)
+  held after a breakout                    broken line, first return                                    4 hours       239:  43.1%   nobody's lines   2,385:  45.6%    -2.5 (give or take 6.1)
+  held after a breakout                    broken line, first return                                    1 day          34:  47.1%   nobody's lines     322:  51.9%    -4.8 (give or take 15.7)
+  turned back                              0.25 step before the line                                    all        19,277:  42.0%   nobody's lines 193,203:  44.2%    -2.1 (give or take 0.8)
+  turned back                              0.5 step before the line                                     all        19,060:  44.6%   nobody's lines 190,851:  44.6%    -0.0 (give or take 0.8)
+  turned back                              0.75 step before the line                                    all        18,488:  46.5%   nobody's lines 184,933:  44.8%    +1.8 (give or take 0.8)
+  turned back                              1 step before the line                                       all        17,584:  47.8%   nobody's lines 175,969:  45.1%    +2.7 (give or take 0.8)
+  turned back                              1.5 steps before the line                                    all        15,241:  48.1%   nobody's lines 152,238:  45.7%    +2.5 (give or take 0.9)
+  turned back                              2 steps before the line                                      all        12,327:  47.7%   nobody's lines 123,171:  46.1%    +1.6 (give or take 0.9)
+  turned back                              1 step before the line                                       5 minutes  12,242:  47.0%   nobody's lines 122,535:  44.8%    +2.1 (give or take 0.8)
+  turned back                              1 step before the line                                       15 minutes  4,041:  49.8%   nobody's lines  40,513:  46.1%    +3.7 (give or take 1.5)
+  turned back                              1 step before the line                                       1 hour      1,024:  50.5%   nobody's lines  10,190:  45.0%    +5.5 (give or take 3.2)
+  turned back                              1 step before the line                                       4 hours       240:  47.9%   nobody's lines   2,362:  44.1%    +3.8 (give or take 5.9)
+  turned back                              1 step before the line                                       1 day          37:  45.9%   nobody's lines     369:  37.4%    +8.5 (give or take 15.4)
+  turned back                              1 step before support                                        all         8,834:  48.0%   nobody's lines  88,349:  45.3%    +2.7 (give or take 1.0)
+  turned back                              1 step before resistance                                     all         8,750:  47.6%   nobody's lines  87,620:  44.9%    +2.7 (give or take 1.2)
+  turned back                              1 step before the line, random lines short of the real one   all        17,584:  47.8%   nobody's lines  79,919:  47.8%    +0.1 (give or take 0.9)
+  turned back                              1 step before the line, random lines beyond the real one     all        17,584:  47.8%   nobody's lines  96,050:  42.9%    +4.9 (give or take 0.9)
+  turned back                              1 step before a zone with no other turning points            all         9,751:  47.4%   nobody's lines  75,621:  43.6%    +3.8 (give or take 1.4)
+  turned back                              1 step before a zone with 1 other turning points             all         5,103:  48.1%   nobody's lines  61,513:  46.0%    +2.2 (give or take 1.3)
+  turned back                              1 step before a zone with 2 other turning points             all         1,965:  49.2%   nobody's lines  27,107:  47.2%    +2.0 (give or take 2.3)
+  turned back                              1 step before a zone with 3 or more other turning points     all           765:  47.7%   nobody's lines  11,728:  45.9%    +1.9 (give or take 3.3)
+  turned back                              1 step before: yesterday                                     1 hour        693:  52.8%   nobody's lines   7,119:  48.1%    +4.7 (give or take 3.6)
+  turned back                              1 step before: last week                                     1 hour        103:  55.3%   nobody's lines   1,008:  43.1%   +12.3 (give or take 8.8)
+  turned back                              1 step before: round numbers                                 1 hour        600:  47.0%   nobody's lines   5,585:  49.4%    -2.4 (give or take 4.1)
+  turned back                              1 step before: very round numbers                            1 hour        221:  47.5%   nobody's lines   1,851:  49.6%    -2.1 (give or take 6.5)
+  bounced                                  first test, after a candle that turns                        all         1,511:  51.2%   nobody's lines  15,193:  53.5%    -2.2 (give or take 2.7)
+  false breakout within 5 candles          any close beyond the line                                    all        19,458:  54.2%   nobody's lines 194,663:  55.7%    -1.6 (give or take 0.7)
+  false breakout within 5 candles          any close beyond the line                                    5 minutes  13,575:  54.6%   nobody's lines 135,847:  56.0%    -1.4 (give or take 0.7)
+  false breakout within 5 candles          any close beyond the line                                    15 minutes  4,497:  54.3%   nobody's lines  44,969:  56.2%    -1.9 (give or take 1.3)
+  false breakout within 5 candles          any close beyond the line                                    1 hour      1,093:  49.7%   nobody's lines  10,893:  52.3%    -2.6 (give or take 2.4)
+  false breakout within 5 candles          any close beyond the line                                    4 hours       257:  49.4%   nobody's lines   2,588:  49.2%    +0.2 (give or take 5.6)
+  false breakout within 5 candles          any close beyond the line                                    1 day          36:  41.7%   nobody's lines     366:  43.7%    -2.0 (give or take 14.6)
+  false breakout within 5 candles          closed up to a quarter step beyond                           all         5,564:  72.3%   nobody's lines  63,585:  72.5%    -0.2 (give or take 1.2)
+  false breakout within 5 candles          closed a quarter to half a step beyond                       all         4,023:  64.8%   nobody's lines  41,713:  63.6%    +1.2 (give or take 1.5)
+  false breakout within 5 candles          closed half to one step beyond                               all         4,810:  52.1%   nobody's lines  45,841:  51.8%    +0.3 (give or take 1.3)
+  false breakout within 5 candles          closed one step or more beyond                               all         5,061:  27.7%   nobody's lines  43,524:  27.8%    -0.0 (give or take 1.0)
+  false breakout within 20 candles         any close beyond the line                                    all        19,458:  71.7%   nobody's lines 194,663:  73.1%    -1.3 (give or take 0.6)
+  false breakout within 20 candles         any close beyond the line                                    5 minutes  13,575:  72.6%   nobody's lines 135,847:  73.9%    -1.3 (give or take 0.6)
+  false breakout within 20 candles         any close beyond the line                                    15 minutes  4,497:  70.8%   nobody's lines  44,969:  71.9%    -1.1 (give or take 1.1)
+  false breakout within 20 candles         any close beyond the line                                    1 hour      1,093:  66.7%   nobody's lines  10,893:  69.1%    -2.4 (give or take 2.3)
+  false breakout within 20 candles         any close beyond the line                                    4 hours       257:  66.9%   nobody's lines   2,588:  67.3%    -0.4 (give or take 5.2)
+  false breakout within 20 candles         any close beyond the line                                    1 day          36:  58.3%   nobody's lines     366:  56.6%    +1.8 (give or take 14.4)
+  false breakout within 20 candles         closed up to a quarter step beyond                           all         5,564:  84.9%   nobody's lines  63,585:  84.9%    +0.0 (give or take 0.9)
+  false breakout within 20 candles         closed a quarter to half a step beyond                       all         4,023:  80.1%   nobody's lines  41,713:  79.7%    +0.4 (give or take 1.3)
+  false breakout within 20 candles         closed half to one step beyond                               all         4,810:  72.6%   nobody's lines  45,841:  72.2%    +0.4 (give or take 1.2)
+  false breakout within 20 candles         closed one step or more beyond                               all         5,061:  49.7%   nobody's lines  43,524:  50.2%    -0.5 (give or take 1.3)
+  came back to the line within 20 candles  any close beyond the line                                    all        19,458:  81.2%   nobody's lines 194,663:  82.7%    -1.4 (give or take 0.6)
+  came back to the line within 20 candles  any close beyond the line                                    5 minutes  13,575:  82.1%   nobody's lines 135,847:  83.4%    -1.2 (give or take 0.6)
+  came back to the line within 20 candles  any close beyond the line                                    15 minutes  4,497:  80.0%   nobody's lines  44,969:  81.7%    -1.7 (give or take 1.0)
+  came back to the line within 20 candles  any close beyond the line                                    1 hour      1,093:  77.1%   nobody's lines  10,893:  79.3%    -2.2 (give or take 2.5)
+  came back to the line within 20 candles  any close beyond the line                                    4 hours       257:  76.3%   nobody's lines   2,588:  79.3%    -3.0 (give or take 4.3)
+  came back to the line within 20 candles  any close beyond the line                                    1 day          36:  63.9%   nobody's lines     366:  69.7%    -5.8 (give or take 12.5)
+  came back to the line within 20 candles  closed up to a quarter step beyond                           all         5,564:  95.0%   nobody's lines  63,585:  94.9%    +0.1 (give or take 0.6)
+  came back to the line within 20 candles  closed a quarter to half a step beyond                       all         4,023:  90.1%   nobody's lines  41,713:  90.1%    -0.1 (give or take 1.0)
+  came back to the line within 20 candles  closed half to one step beyond                               all         4,810:  81.9%   nobody's lines  45,841:  82.1%    -0.1 (give or take 1.0)
+  came back to the line within 20 candles  closed one step or more beyond                               all         5,061:  58.5%   nobody's lines  43,524:  58.4%    +0.1 (give or take 1.2)
+  went on                                  any close beyond the line                                    all        19,216:  49.7%   nobody's lines 192,302:  50.2%    -0.4 (give or take 0.6)
+  went on                                  any close beyond the line                                    5 minutes  13,367:  49.2%   nobody's lines 133,804:  49.7%    -0.5 (give or take 0.7)
+  went on                                  any close beyond the line                                    15 minutes  4,463:  50.3%   nobody's lines  44,656:  50.6%    -0.3 (give or take 1.3)
+  went on                                  any close beyond the line                                    1 hour      1,093:  52.4%   nobody's lines  10,888:  51.9%    +0.5 (give or take 2.7)
+  went on                                  any close beyond the line                                    4 hours       257:  53.3%   nobody's lines   2,588:  54.7%    -1.4 (give or take 4.9)
+  went on                                  any close beyond the line                                    1 day          36:  61.1%   nobody's lines     366:  64.5%    -3.4 (give or take 13.4)
+  went on                                  closed up to a quarter step beyond                           all         5,534:  49.9%   nobody's lines  63,142:  50.4%    -0.4 (give or take 1.3)
+  went on                                  closed a quarter to half a step beyond                       all         3,987:  49.5%   nobody's lines  41,353:  49.9%    -0.4 (give or take 1.6)
+  went on                                  closed half to one step beyond                               all         4,761:  48.9%   nobody's lines  45,397:  49.2%    -0.3 (give or take 1.4)
+  went on                                  closed one step or more beyond                               all         4,934:  50.5%   nobody's lines  42,410:  51.2%    -0.7 (give or take 1.1)
+  trade: order at the line, first test              all        19,512:  27.4% won, nobody's lines  30.2%,  -2.8 (give or take 0.7); average -0.061%, after fees -0.261%; nobody's -0.037%, -0.237%
+  trade: order at the line, first test              5 minutes  13,597:  27.5% won, nobody's lines  30.3%,  -2.9 (give or take 0.7); average -0.044%, after fees -0.244%; nobody's -0.026%, -0.226%
+  trade: order at the line, first test              15 minutes  4,516:  27.0% won, nobody's lines  29.8%,  -2.8 (give or take 1.3); average -0.078%, after fees -0.277%; nobody's -0.045%, -0.245%
+  trade: order at the line, first test              1 hour      1,101:  28.1% won, nobody's lines  29.6%,  -1.5 (give or take 2.4); average -0.102%, after fees -0.302%; nobody's -0.080%, -0.280%
+  trade: order at the line, first test              4 hours       261:  26.4% won, nobody's lines  30.6%,  -4.2 (give or take 5.4); average -0.213%, after fees -0.412%; nobody's -0.069%, -0.269%
+  trade: order at the line, first test              1 day          37:  18.9% won, nobody's lines  22.4%,  -3.5 (give or take 12.3); average -2.157%, after fees -2.352%; nobody's -1.490%, -1.687%
+  trade: order at a broken line, first return       all        18,600:  29.7% won, nobody's lines  30.4%,  -0.6 (give or take 0.8); average -0.057%, after fees -0.257%; nobody's -0.039%, -0.239%
+  trade: order at a broken line, first return       5 minutes  12,929:  29.9% won, nobody's lines  30.2%,  -0.3 (give or take 0.8); average -0.040%, after fees -0.239%; nobody's -0.034%, -0.234%
+  trade: order at a broken line, first return       15 minutes  4,353:  29.1% won, nobody's lines  30.5%,  -1.5 (give or take 1.3); average -0.087%, after fees -0.287%; nobody's -0.054%, -0.254%
+  trade: order at a broken line, first return       1 hour      1,046:  29.8% won, nobody's lines  30.7%,  -0.8 (give or take 2.6); average -0.124%, after fees -0.324%; nobody's -0.097%, -0.297%
+  trade: order at a broken line, first return       4 hours       239:  31.4% won, nobody's lines  33.3%,  -2.0 (give or take 5.3); average -0.139%, after fees -0.338%; nobody's -0.003%, -0.203%
+  trade: order at a broken line, first return       1 day          33:  33.3% won, nobody's lines  42.3%,  -9.0 (give or take 14.7); average -0.329%, after fees -0.528%; nobody's +1.629%, +1.426%
+  trade: order one step before the line             all        17,739:  33.1% won, nobody's lines  31.0%,  +2.1 (give or take 0.7); average -0.004%, after fees -0.204%; nobody's -0.028%, -0.228%
+  trade: order one step before the line             5 minutes  12,383:  32.5% won, nobody's lines  31.0%,  +1.5 (give or take 0.7); average -0.008%, after fees -0.208%; nobody's -0.020%, -0.220%
+  trade: order one step before the line             15 minutes  4,054:  34.6% won, nobody's lines  31.1%,  +3.5 (give or take 1.4); average +0.013%, after fees -0.187%; nobody's -0.029%, -0.229%
+  trade: order one step before the line             1 hour      1,026:  34.2% won, nobody's lines  30.3%,  +3.9 (give or take 3.0); average +0.041%, after fees -0.159%; nobody's -0.064%, -0.264%
+  trade: order one step before the line             4 hours       239:  32.2% won, nobody's lines  30.4%,  +1.8 (give or take 5.5); average -0.006%, after fees -0.206%; nobody's -0.122%, -0.322%
+  trade: order one step before the line             1 day          37:  24.3% won, nobody's lines  25.8%,  -1.4 (give or take 13.8); average -1.441%, after fees -1.638%; nobody's -0.806%, -1.005%
+  trade: order one step before the line, random lines short of the real one all        17,739:  33.1% won, nobody's lines  32.8%,  +0.3 (give or take 0.8); average -0.004%, after fees -0.204%; nobody's -0.012%, -0.212%
+  trade: order one step before the line, random lines beyond the real one all        17,739:  33.1% won, nobody's lines  29.4%,  +3.6 (give or take 0.8); average -0.004%, after fees -0.204%; nobody's -0.040%, -0.240%
+  trade: after a candle that turns, first test      all         1,515:  33.8% won, nobody's lines  35.8%,  -2.0 (give or take 2.3); average +0.045%, after fees -0.155%; nobody's +0.042%, -0.158%
+  trade: after a candle that turns, first test      5 minutes     926:  34.7% won, nobody's lines  36.4%,  -1.7 (give or take 2.7); average +0.016%, after fees -0.184%; nobody's +0.017%, -0.183%
+  trade: after a candle that turns, first test      15 minutes    457:  30.4% won, nobody's lines  35.0%,  -4.5 (give or take 4.5); average -0.015%, after fees -0.215%; nobody's +0.046%, -0.154%
+  trade: after a candle that turns, first test      1 hour        110:  42.7% won, nobody's lines  35.1%,  +7.7 (give or take 7.7); average +0.678%, after fees +0.477%; nobody's +0.274%, +0.074%
+  trade: after a candle that turns, first test      4 hours        17:  23.5% won, nobody's lines  34.3%, -10.7 (give or take 19.1); average +0.353%, after fees +0.153%; nobody's +0.358%, +0.158%
+  trade: after a candle that turns, first test      1 day           5:  20.0% won, nobody's lines  26.5%,  -6.5 (give or take 24.8); average -4.080%, after fees -4.271%; nobody's -3.064%, -3.258%
+  trade: breakout                                   all        19,458:  34.6% won, nobody's lines  34.5%,  +0.0 (give or take 0.6); average +0.016%, after fees -0.184%; nobody's +0.023%, -0.177%
+  trade: breakout                                   5 minutes  13,575:  34.2% won, nobody's lines  34.0%,  +0.1 (give or take 0.6); average +0.001%, after fees -0.199%; nobody's +0.002%, -0.197%
+  trade: breakout                                   15 minutes  4,497:  35.0% won, nobody's lines  35.1%,  -0.1 (give or take 1.2); average +0.016%, after fees -0.184%; nobody's +0.022%, -0.178%
+  trade: breakout                                   1 hour      1,093:  35.7% won, nobody's lines  36.1%,  -0.4 (give or take 2.1); average +0.046%, after fees -0.154%; nobody's +0.078%, -0.122%
+  trade: breakout                                   4 hours       257:  41.6% won, nobody's lines  42.8%,  -1.1 (give or take 4.6); average +0.415%, after fees +0.215%; nobody's +0.468%, +0.267%
+  trade: breakout                                   1 day          36:  50.0% won, nobody's lines  54.9%,  -4.9 (give or take 12.9); average +1.897%, after fees +1.694%; nobody's +3.092%, +2.886%
+  trade: breakout, closed one step or more beyond   all         5,061:  36.2% won, nobody's lines  36.2%,  +0.0 (give or take 1.2); average +0.038%, after fees -0.162%; nobody's +0.040%, -0.160%
+  trade: breakout, closed one step or more beyond   5 minutes   3,499:  34.7% won, nobody's lines  34.6%,  +0.1 (give or take 1.3); average -0.007%, after fees -0.207%; nobody's -0.007%, -0.207%
+  trade: breakout, closed one step or more beyond   15 minutes  1,189:  39.1% won, nobody's lines  38.5%,  +0.6 (give or take 2.3); average +0.079%, after fees -0.121%; nobody's +0.073%, -0.127%
+  trade: breakout, closed one step or more beyond   1 hour        309:  39.5% won, nobody's lines  41.3%,  -1.8 (give or take 4.5); average +0.241%, after fees +0.040%; nobody's +0.275%, +0.074%
+  trade: breakout, closed one step or more beyond   4 hours        53:  47.2% won, nobody's lines  50.4%,  -3.2 (give or take 10.8); average +0.512%, after fees +0.311%; nobody's +0.702%, +0.501%
+  trade: breakout, closed one step or more beyond   1 day          11:  54.5% won, nobody's lines  54.2%,  +0.4 (give or take 19.9); average +1.904%, after fees +1.701%; nobody's +1.421%, +1.218%
+October 2024 to September 2025
+  bounced                                  first test                                                   all        18,896:  45.8%   nobody's lines 189,595:  47.9%    -2.1 (give or take 0.7)
+  bounced                                  first test                                                   5 minutes  13,207:  45.9%   nobody's lines 132,498:  48.0%    -2.1 (give or take 0.7)
+  bounced                                  first test                                                   15 minutes  4,339:  46.3%   nobody's lines  43,565:  47.8%    -1.5 (give or take 1.3)
+  bounced                                  first test                                                   1 hour      1,063:  44.5%   nobody's lines  10,670:  47.4%    -2.9 (give or take 2.5)
+  bounced                                  first test                                                   4 hours       255:  37.6%   nobody's lines   2,559:  45.0%    -7.3 (give or take 5.0)
+  bounced                                  first test                                                   1 day          32:  37.5%   nobody's lines     303:  35.0%    +2.5 (give or take 15.4)
+  bounced                                  first test, support                                          all         9,200:  46.5%   nobody's lines  92,568:  48.6%    -2.1 (give or take 1.0)
+  bounced                                  first test, resistance                                       all         9,696:  45.1%   nobody's lines  97,027:  47.1%    -2.0 (give or take 1.1)
+  bounced                                  first test, random lines short of the real one               all        18,896:  45.8%   nobody's lines  96,798:  49.4%    -3.6 (give or take 1.0)
+  bounced                                  first test, random lines beyond the real one                 all        18,896:  45.8%   nobody's lines  92,797:  46.2%    -0.5 (give or take 0.8)
+  bounced                                  test 2                                                       all         8,479:  47.7%   nobody's lines  88,817:  48.5%    -0.9 (give or take 1.2)
+  bounced                                  test 3                                                       all         3,966:  47.8%   nobody's lines  42,186:  48.8%    -1.0 (give or take 1.6)
+  bounced                                  test 4                                                       all         1,859:  46.4%   nobody's lines  20,226:  48.5%    -2.0 (give or take 2.7)
+  bounced                                  test 5                                                       all           837:  51.6%   nobody's lines   9,563:  48.6%    +3.0 (give or take 2.8)
+  bounced                                  zone with no other turning points                            all        10,010:  45.6%   nobody's lines  79,271:  48.1%    -2.5 (give or take 1.2)
+  bounced                                  zone with 1 other turning points                             all         5,540:  46.2%   nobody's lines  65,539:  47.7%    -1.5 (give or take 1.2)
+  bounced                                  zone with 2 other turning points                             all         2,313:  45.0%   nobody's lines  30,038:  47.5%    -2.5 (give or take 2.1)
+  bounced                                  zone with 3 or more other turning points                     all         1,033:  46.6%   nobody's lines  14,747:  48.0%    -1.4 (give or take 3.2)
+  bounced                                  the price had gone less than 2 steps away                    all         7,432:  48.1%   nobody's lines  76,843:  50.0%    -1.9 (give or take 1.2)
+  bounced                                  the price had gone 2 to 4 steps away                         all         9,208:  44.8%   nobody's lines  90,320:  46.8%    -2.0 (give or take 0.9)
+  bounced                                  the price had gone 4 or more steps away                      all         2,256:  42.1%   nobody's lines  22,432:  44.9%    -2.8 (give or take 2.2)
+  bounced                                  yesterday                                                    1 hour        680:  49.1%   nobody's lines   6,855:  49.6%    -0.5 (give or take 4.4)
+  bounced                                  last week                                                    1 hour         95:  47.4%   nobody's lines     963:  45.6%    +1.8 (give or take 10.2)
+  bounced                                  round numbers                                                1 hour        994:  51.9%   nobody's lines   8,785:  51.1%    +0.8 (give or take 2.5)
+  bounced                                  very round numbers                                           1 hour        336:  47.9%   nobody's lines   3,070:  49.8%    -1.9 (give or take 5.9)
+  held after a breakout                    broken line, first return                                    all        17,673:  48.2%   nobody's lines 176,716:  48.4%    -0.1 (give or take 0.9)
+  held after a breakout                    broken line, first return                                    5 minutes  12,387:  47.7%   nobody's lines 123,952:  48.1%    -0.4 (give or take 0.9)
+  held after a breakout                    broken line, first return                                    15 minutes  4,063:  49.7%   nobody's lines  40,665:  49.3%    +0.4 (give or take 1.6)
+  held after a breakout                    broken line, first return                                    1 hour        976:  50.4%   nobody's lines   9,719:  48.4%    +2.0 (give or take 2.9)
+  held after a breakout                    broken line, first return                                    4 hours       222:  46.4%   nobody's lines   2,153:  47.9%    -1.5 (give or take 5.9)
+  held after a breakout                    broken line, first return                                    1 day          25:  24.0%   nobody's lines     227:  46.7%   -22.7 (give or take 14.8)
+  turned back                              0.25 step before the line                                    all        18,895:  46.3%   nobody's lines 189,679:  48.1%    -1.8 (give or take 0.7)
+  turned back                              0.5 step before the line                                     all        18,634:  48.2%   nobody's lines 186,642:  48.4%    -0.2 (give or take 0.7)
+  turned back                              0.75 step before the line                                    all        18,034:  49.7%   nobody's lines 180,232:  48.5%    +1.2 (give or take 0.8)
+  turned back                              1 step before the line                                       all        17,145:  50.2%   nobody's lines 170,810:  48.7%    +1.5 (give or take 0.9)
+  turned back                              1.5 steps before the line                                    all        14,763:  49.7%   nobody's lines 146,152:  48.7%    +0.9 (give or take 0.8)
+  turned back                              2 steps before the line                                      all        11,804:  49.9%   nobody's lines 115,945:  48.9%    +1.0 (give or take 1.0)
+  turned back                              1 step before the line                                       5 minutes  11,985:  49.6%   nobody's lines 119,472:  48.6%    +1.0 (give or take 0.9)
+  turned back                              1 step before the line                                       15 minutes  3,919:  51.0%   nobody's lines  38,898:  49.2%    +1.8 (give or take 1.4)
+  turned back                              1 step before the line                                       1 hour        983:  53.0%   nobody's lines   9,780:  47.9%    +5.1 (give or take 2.7)
+  turned back                              1 step before the line                                       4 hours       226:  54.0%   nobody's lines   2,345:  46.1%    +7.9 (give or take 6.5)
+  turned back                              1 step before the line                                       1 day          32:  34.4%   nobody's lines     315:  39.7%    -5.3 (give or take 18.1)
+  turned back                              1 step before support                                        all         8,550:  51.0%   nobody's lines  85,076:  49.2%    +1.8 (give or take 1.1)
+  turned back                              1 step before resistance                                     all         8,595:  49.3%   nobody's lines  85,734:  48.1%    +1.2 (give or take 1.2)
+  turned back                              1 step before the line, random lines short of the real one   all        17,145:  50.2%   nobody's lines  77,955:  50.0%    +0.2 (give or take 0.9)
+  turned back                              1 step before the line, random lines beyond the real one     all        17,145:  50.2%   nobody's lines  92,855:  47.6%    +2.6 (give or take 1.1)
+  turned back                              1 step before a zone with no other turning points            all         9,120:  48.9%   nobody's lines  71,287:  47.1%    +1.8 (give or take 1.5)
+  turned back                              1 step before a zone with 1 other turning points             all         5,005:  52.3%   nobody's lines  59,154:  49.2%    +3.1 (give or take 1.5)
+  turned back                              1 step before a zone with 2 other turning points             all         2,078:  50.2%   nobody's lines  27,172:  50.7%    -0.5 (give or take 2.1)
+  turned back                              1 step before a zone with 3 or more other turning points     all           942:  50.8%   nobody's lines  13,197:  50.7%    +0.2 (give or take 2.7)
+  turned back                              1 step before: yesterday                                     1 hour        693:  53.5%   nobody's lines   7,011:  50.0%    +3.6 (give or take 3.4)
+  turned back                              1 step before: last week                                     1 hour        110:  58.2%   nobody's lines   1,005:  49.1%    +9.1 (give or take 10.3)
+  turned back                              1 step before: round numbers                                 1 hour        520:  46.0%   nobody's lines   5,047:  51.3%    -5.4 (give or take 4.0)
+  turned back                              1 step before: very round numbers                            1 hour        350:  52.6%   nobody's lines   3,003:  50.2%    +2.4 (give or take 6.2)
+  bounced                                  first test, after a candle that turns                        all         1,986:  50.6%   nobody's lines  19,837:  50.9%    -0.4 (give or take 2.0)
+  false breakout within 5 candles          any close beyond the line                                    all        19,076:  57.3%   nobody's lines 190,871:  58.9%    -1.6 (give or take 0.8)
+  false breakout within 5 candles          any close beyond the line                                    5 minutes  13,406:  58.3%   nobody's lines 134,159:  59.5%    -1.2 (give or take 0.8)
+  false breakout within 5 candles          any close beyond the line                                    15 minutes  4,340:  55.7%   nobody's lines  43,416:  58.1%    -2.4 (give or take 1.5)
+  false breakout within 5 candles          any close beyond the line                                    1 hour      1,050:  52.9%   nobody's lines  10,518:  56.0%    -3.2 (give or take 2.8)
+  false breakout within 5 candles          any close beyond the line                                    4 hours       250:  50.8%   nobody's lines   2,483:  51.1%    -0.3 (give or take 5.2)
+  false breakout within 5 candles          any close beyond the line                                    1 day          30:  46.7%   nobody's lines     295:  51.5%    -4.9 (give or take 13.2)
+  false breakout within 5 candles          closed up to a quarter step beyond                           all         6,475:  73.3%   nobody's lines  70,973:  73.8%    -0.5 (give or take 1.1)
+  false breakout within 5 candles          closed a quarter to half a step beyond                       all         4,288:  65.2%   nobody's lines  43,895:  64.3%    +0.9 (give or take 1.4)
+  false breakout within 5 candles          closed half to one step beyond                               all         4,621:  51.4%   nobody's lines  44,043:  52.0%    -0.6 (give or take 1.6)
+  false breakout within 5 candles          closed one step or more beyond                               all         3,692:  27.3%   nobody's lines  31,960:  27.7%    -0.4 (give or take 1.4)
+  false breakout within 20 candles         any close beyond the line                                    all        19,076:  74.5%   nobody's lines 190,871:  75.8%    -1.3 (give or take 0.6)
+  false breakout within 20 candles         any close beyond the line                                    5 minutes  13,406:  75.6%   nobody's lines 134,159:  76.9%    -1.3 (give or take 0.6)
+  false breakout within 20 candles         any close beyond the line                                    15 minutes  4,340:  72.6%   nobody's lines  43,416:  73.8%    -1.2 (give or take 1.2)
+  false breakout within 20 candles         any close beyond the line                                    1 hour      1,050:  70.2%   nobody's lines  10,518:  72.3%    -2.1 (give or take 2.6)
+  false breakout within 20 candles         any close beyond the line                                    4 hours       250:  67.6%   nobody's lines   2,483:  68.0%    -0.4 (give or take 5.0)
+  false breakout within 20 candles         any close beyond the line                                    1 day          30:  63.3%   nobody's lines     295:  63.7%    -0.4 (give or take 13.6)
+  false breakout within 20 candles         closed up to a quarter step beyond                           all         6,475:  85.4%   nobody's lines  70,973:  86.0%    -0.6 (give or take 0.8)
+  false breakout within 20 candles         closed a quarter to half a step beyond                       all         4,288:  81.0%   nobody's lines  43,895:  80.7%    +0.3 (give or take 1.3)
+  false breakout within 20 candles         closed half to one step beyond                               all         4,621:  73.0%   nobody's lines  44,043:  73.0%    -0.0 (give or take 1.3)
+  false breakout within 20 candles         closed one step or more beyond                               all         3,692:  49.7%   nobody's lines  31,960:  50.4%    -0.7 (give or take 1.6)
+  came back to the line within 20 candles  any close beyond the line                                    all        19,076:  84.4%   nobody's lines 190,871:  85.6%    -1.2 (give or take 0.5)
+  came back to the line within 20 candles  any close beyond the line                                    5 minutes  13,406:  85.3%   nobody's lines 134,159:  86.4%    -1.1 (give or take 0.5)
+  came back to the line within 20 candles  any close beyond the line                                    15 minutes  4,340:  82.8%   nobody's lines  43,416:  84.1%    -1.3 (give or take 0.9)
+  came back to the line within 20 candles  any close beyond the line                                    1 hour      1,050:  81.1%   nobody's lines  10,518:  82.5%    -1.4 (give or take 2.3)
+  came back to the line within 20 candles  any close beyond the line                                    4 hours       250:  78.8%   nobody's lines   2,483:  79.5%    -0.7 (give or take 4.6)
+  came back to the line within 20 candles  any close beyond the line                                    1 day          30:  63.3%   nobody's lines     295:  73.6%   -10.2 (give or take 14.9)
+  came back to the line within 20 candles  closed up to a quarter step beyond                           all         6,475:  95.8%   nobody's lines  70,973:  95.8%    -0.0 (give or take 0.6)
+  came back to the line within 20 candles  closed a quarter to half a step beyond                       all         4,288:  90.5%   nobody's lines  43,895:  90.8%    -0.3 (give or take 1.0)
+  came back to the line within 20 candles  closed half to one step beyond                               all         4,621:  82.8%   nobody's lines  44,043:  82.7%    +0.1 (give or take 1.2)
+  came back to the line within 20 candles  closed one step or more beyond                               all         3,692:  59.2%   nobody's lines  31,960:  59.6%    -0.3 (give or take 1.5)
+  went on                                  any close beyond the line                                    all        18,813:  49.6%   nobody's lines 188,529:  49.3%    +0.3 (give or take 0.6)
+  went on                                  any close beyond the line                                    5 minutes  13,175:  49.0%   nobody's lines 132,044:  48.7%    +0.4 (give or take 0.7)
+  went on                                  any close beyond the line                                    15 minutes  4,308:  51.3%   nobody's lines  43,193:  51.1%    +0.2 (give or take 1.3)
+  went on                                  any close beyond the line                                    1 hour      1,050:  49.7%   nobody's lines  10,514:  48.7%    +1.1 (give or take 2.8)
+  went on                                  any close beyond the line                                    4 hours       250:  52.4%   nobody's lines   2,483:  52.3%    +0.1 (give or take 4.6)
+  went on                                  any close beyond the line                                    1 day          30:  63.3%   nobody's lines     295:  65.1%    -1.8 (give or take 12.8)
+  went on                                  closed up to a quarter step beyond                           all         6,417:  49.4%   nobody's lines  70,470:  48.8%    +0.6 (give or take 1.2)
+  went on                                  closed a quarter to half a step beyond                       all         4,250:  49.0%   nobody's lines  43,541:  48.8%    +0.3 (give or take 1.6)
+  went on                                  closed half to one step beyond                               all         4,572:  48.5%   nobody's lines  43,539:  49.0%    -0.5 (give or take 1.4)
+  went on                                  closed one step or more beyond                               all         3,574:  52.3%   nobody's lines  30,979:  51.6%    +0.8 (give or take 1.2)
+  trade: order at the line, first test              all        19,183:  30.5% won, nobody's lines  32.4%,  -2.0 (give or take 0.6); average -0.039%, after fees -0.239%; nobody's -0.020%, -0.220%
+  trade: order at the line, first test              5 minutes  13,458:  30.7% won, nobody's lines  32.9%,  -2.1 (give or take 0.7); average -0.024%, after fees -0.224%; nobody's -0.010%, -0.209%
+  trade: order at the line, first test              15 minutes  4,372:  30.1% won, nobody's lines  31.6%,  -1.5 (give or take 1.2); average -0.048%, after fees -0.248%; nobody's -0.029%, -0.229%
+  trade: order at the line, first test              1 hour      1,066:  29.6% won, nobody's lines  31.4%,  -1.8 (give or take 2.2); average -0.081%, after fees -0.280%; nobody's -0.042%, -0.242%
+  trade: order at the line, first test              4 hours       255:  26.7% won, nobody's lines  30.1%,  -3.5 (give or take 4.5); average -0.275%, after fees -0.475%; nobody's -0.139%, -0.338%
+  trade: order at the line, first test              1 day          32:  21.9% won, nobody's lines  23.1%,  -1.2 (give or take 13.7); average -1.730%, after fees -1.926%; nobody's -1.411%, -1.608%
+  trade: order at a broken line, first return       all        17,794:  32.6% won, nobody's lines  32.9%,  -0.3 (give or take 0.7); average -0.024%, after fees -0.224%; nobody's -0.013%, -0.213%
+  trade: order at a broken line, first return       5 minutes  12,496:  32.7% won, nobody's lines  32.9%,  -0.2 (give or take 0.8); average -0.014%, after fees -0.214%; nobody's -0.011%, -0.210%
+  trade: order at a broken line, first return       15 minutes  4,073:  32.2% won, nobody's lines  33.0%,  -0.8 (give or take 1.3); average -0.039%, after fees -0.239%; nobody's -0.021%, -0.221%
+  trade: order at a broken line, first return       1 hour        977:  33.6% won, nobody's lines  32.8%,  +0.8 (give or take 2.6); average -0.050%, after fees -0.250%; nobody's -0.044%, -0.244%
+  trade: order at a broken line, first return       4 hours       223:  32.7% won, nobody's lines  33.5%,  -0.8 (give or take 6.0); average -0.060%, after fees -0.260%; nobody's +0.044%, -0.156%
+  trade: order at a broken line, first return       1 day          25:  24.0% won, nobody's lines  38.3%, -14.3 (give or take 14.0); average -1.327%, after fees -1.525%; nobody's +0.673%, +0.471%
+  trade: order one step before the line             all        17,308:  34.3% won, nobody's lines  32.9%,  +1.4 (give or take 0.7); average +0.002%, after fees -0.198%; nobody's -0.012%, -0.212%
+  trade: order one step before the line             5 minutes  12,126:  34.3% won, nobody's lines  33.1%,  +1.2 (give or take 0.8); average +0.001%, after fees -0.199%; nobody's -0.008%, -0.207%
+  trade: order one step before the line             15 minutes  3,939:  34.2% won, nobody's lines  32.9%,  +1.3 (give or take 1.4); average +0.006%, after fees -0.194%; nobody's -0.013%, -0.213%
+  trade: order one step before the line             1 hour        985:  34.6% won, nobody's lines  31.6%,  +3.0 (give or take 2.7); average +0.036%, after fees -0.164%; nobody's -0.029%, -0.229%
+  trade: order one step before the line             4 hours       226:  35.4% won, nobody's lines  31.5%,  +3.9 (give or take 5.7); average +0.148%, after fees -0.052%; nobody's -0.072%, -0.272%
+  trade: order one step before the line             1 day          32:  21.9% won, nobody's lines  30.8%,  -8.9 (give or take 15.0); average -2.077%, after fees -2.272%; nobody's -0.476%, -0.675%
+  trade: order one step before the line, random lines short of the real one all        17,308:  34.3% won, nobody's lines  34.0%,  +0.3 (give or take 0.8); average +0.002%, after fees -0.198%; nobody's +0.000%, -0.200%
+  trade: order one step before the line, random lines beyond the real one all        17,308:  34.3% won, nobody's lines  32.0%,  +2.3 (give or take 0.8); average +0.002%, after fees -0.198%; nobody's -0.022%, -0.222%
+  trade: after a candle that turns, first test      all         1,988:  32.0% won, nobody's lines  32.6%,  -0.6 (give or take 1.9); average +0.000%, after fees -0.200%; nobody's +0.003%, -0.197%
+  trade: after a candle that turns, first test      5 minutes   1,260:  31.4% won, nobody's lines  32.7%,  -1.3 (give or take 2.4); average -0.017%, after fees -0.217%; nobody's -0.010%, -0.210%
+  trade: after a candle that turns, first test      15 minutes    562:  31.0% won, nobody's lines  31.5%,  -0.5 (give or take 3.3); average -0.034%, after fees -0.234%; nobody's -0.007%, -0.207%
+  trade: after a candle that turns, first test      1 hour        141:  44.0% won, nobody's lines  36.6%,  +7.4 (give or take 6.9); average +0.626%, after fees +0.425%; nobody's +0.326%, +0.125%
+  trade: after a candle that turns, first test      4 hours        16:  18.8% won, nobody's lines  31.9%, -13.1 (give or take 17.6); average -0.637%, after fees -0.836%; nobody's -0.116%, -0.316%
+  trade: after a candle that turns, first test      1 day           9:  11.1% won, nobody's lines  17.8%,  -6.7 (give or take 15.5); average -4.126%, after fees -4.317%; nobody's -3.432%, -3.625%
+  trade: breakout                                   all        19,076:  33.8% won, nobody's lines  33.3%,  +0.5 (give or take 0.6); average +0.007%, after fees -0.193%; nobody's +0.007%, -0.193%
+  trade: breakout                                   5 minutes  13,406:  33.5% won, nobody's lines  32.7%,  +0.8 (give or take 0.7); average -0.002%, after fees -0.202%; nobody's -0.005%, -0.205%
+  trade: breakout                                   15 minutes  4,340:  34.1% won, nobody's lines  34.6%,  -0.5 (give or take 1.2); average -0.000%, after fees -0.200%; nobody's +0.014%, -0.186%
+  trade: breakout                                   1 hour      1,050:  33.9% won, nobody's lines  33.5%,  +0.4 (give or take 2.2); average -0.015%, after fees -0.215%; nobody's +0.003%, -0.197%
+  trade: breakout                                   4 hours       250:  40.8% won, nobody's lines  40.3%,  +0.5 (give or take 4.9); average +0.384%, after fees +0.183%; nobody's +0.303%, +0.102%
+  trade: breakout                                   1 day          30:  53.3% won, nobody's lines  50.5%,  +2.8 (give or take 13.1); average +2.613%, after fees +2.408%; nobody's +2.372%, +2.168%
+  trade: breakout, closed one step or more beyond   all         3,692:  36.8% won, nobody's lines  36.4%,  +0.5 (give or take 1.3); average +0.041%, after fees -0.159%; nobody's +0.042%, -0.158%
+  trade: breakout, closed one step or more beyond   5 minutes   2,465:  35.8% won, nobody's lines  34.5%,  +1.3 (give or take 1.5); average +0.001%, after fees -0.199%; nobody's -0.011%, -0.211%
+  trade: breakout, closed one step or more beyond   15 minutes    900:  38.6% won, nobody's lines  39.9%,  -1.3 (give or take 2.5); average +0.067%, after fees -0.133%; nobody's +0.092%, -0.108%
+  trade: breakout, closed one step or more beyond   1 hour        272:  38.2% won, nobody's lines  39.5%,  -1.2 (give or take 5.2); average +0.147%, after fees -0.053%; nobody's +0.228%, +0.028%
+  trade: breakout, closed one step or more beyond   4 hours        48:  43.8% won, nobody's lines  46.9%,  -3.1 (give or take 10.8); average +0.476%, after fees +0.275%; nobody's +0.519%, +0.318%
+  trade: breakout, closed one step or more beyond   1 day           7:  71.4% won, nobody's lines  65.7%,  +5.7 (give or take 16.4); average +3.575%, after fees +3.368%; nobody's +3.036%, +2.830%
+October 2025 to September 2026
+  bounced                                  first test                                                   all        19,555:  42.2%   nobody's lines 195,586:  44.8%    -2.7 (give or take 0.8)
+  bounced                                  first test                                                   5 minutes  13,466:  42.2%   nobody's lines 134,669:  44.6%    -2.5 (give or take 0.9)
+  bounced                                  first test                                                   15 minutes  4,626:  41.7%   nobody's lines  46,293:  45.6%    -4.0 (give or take 1.4)
+  bounced                                  first test                                                   1 hour      1,146:  43.7%   nobody's lines  11,435:  43.5%    +0.2 (give or take 2.7)
+  bounced                                  first test                                                   4 hours       279:  45.2%   nobody's lines   2,789:  46.8%    -1.6 (give or take 6.4)
+  bounced                                  first test                                                   1 day          38:  28.9%   nobody's lines     400:  39.8%   -10.8 (give or take 15.3)
+  bounced                                  first test, support                                          all         9,923:  42.1%   nobody's lines  99,119:  44.8%    -2.7 (give or take 1.3)
+  bounced                                  first test, resistance                                       all         9,632:  42.2%   nobody's lines  96,467:  44.8%    -2.6 (give or take 0.9)
+  bounced                                  first test, random lines short of the real one               all        19,555:  42.2%   nobody's lines  97,044:  47.2%    -5.0 (give or take 1.0)
+  bounced                                  first test, random lines beyond the real one                 all        19,555:  42.2%   nobody's lines  98,542:  42.5%    -0.4 (give or take 0.9)
+  bounced                                  test 2                                                       all         8,135:  45.2%   nobody's lines  86,620:  47.1%    -1.9 (give or take 1.1)
+  bounced                                  test 3                                                       all         3,621:  45.0%   nobody's lines  40,168:  46.1%    -1.1 (give or take 1.7)
+  bounced                                  test 4                                                       all         1,612:  46.0%   nobody's lines  18,181:  46.2%    -0.2 (give or take 2.3)
+  bounced                                  test 5                                                       all           738:  47.6%   nobody's lines   8,292:  46.8%    +0.8 (give or take 4.2)
+  bounced                                  zone with no other turning points                            all        10,629:  42.7%   nobody's lines  84,493:  45.2%    -2.5 (give or take 1.2)
+  bounced                                  zone with 1 other turning points                             all         5,692:  41.9%   nobody's lines  67,361:  44.7%    -2.8 (give or take 1.3)
+  bounced                                  zone with 2 other turning points                             all         2,254:  41.2%   nobody's lines  29,615:  44.5%    -3.3 (give or take 2.1)
+  bounced                                  zone with 3 or more other turning points                     all           980:  40.2%   nobody's lines  14,117:  44.2%    -4.0 (give or take 3.0)
+  bounced                                  the price had gone less than 2 steps away                    all         7,494:  43.3%   nobody's lines  72,592:  47.2%    -3.9 (give or take 1.3)
+  bounced                                  the price had gone 2 to 4 steps away                         all         9,360:  41.8%   nobody's lines  95,540:  44.0%    -2.2 (give or take 1.1)
+  bounced                                  the price had gone 4 or more steps away                      all         2,701:  40.1%   nobody's lines  27,454:  41.3%    -1.2 (give or take 2.1)
+  bounced                                  yesterday                                                    1 hour        657:  40.0%   nobody's lines   7,021:  47.7%    -7.7 (give or take 3.4)
+  bounced                                  last week                                                    1 hour         90:  43.3%   nobody's lines     929:  43.4%    -0.0 (give or take 10.4)
+  bounced                                  round numbers                                                1 hour        861:  46.1%   nobody's lines   7,751:  49.6%    -3.5 (give or take 2.8)
+  bounced                                  very round numbers                                           1 hour        287:  43.9%   nobody's lines   2,502:  48.0%    -4.1 (give or take 6.3)
+  held after a breakout                    broken line, first return                                    all        18,770:  44.8%   nobody's lines 187,273:  45.2%    -0.4 (give or take 0.8)
+  held after a breakout                    broken line, first return                                    5 minutes  12,868:  44.8%   nobody's lines 128,636:  44.7%    +0.1 (give or take 0.9)
+  held after a breakout                    broken line, first return                                    15 minutes  4,515:  45.0%   nobody's lines  44,651:  46.4%    -1.4 (give or take 1.5)
+  held after a breakout                    broken line, first return                                    1 hour      1,100:  43.2%   nobody's lines  10,956:  45.7%    -2.5 (give or take 3.0)
+  held after a breakout                    broken line, first return                                    4 hours       255:  41.6%   nobody's lines   2,696:  43.6%    -2.0 (give or take 5.1)
+  held after a breakout                    broken line, first return                                    1 day          32:  59.4%   nobody's lines     334:  54.2%    +5.2 (give or take 15.9)
+  turned back                              0.25 step before the line                                    all        19,511:  44.3%   nobody's lines 195,319:  45.4%    -1.2 (give or take 0.9)
+  turned back                              0.5 step before the line                                     all        19,231:  46.2%   nobody's lines 192,583:  45.8%    +0.4 (give or take 0.8)
+  turned back                              0.75 step before the line                                    all        18,624:  47.3%   nobody's lines 186,535:  46.1%    +1.2 (give or take 0.9)
+  turned back                              1 step before the line                                       all        17,656:  48.8%   nobody's lines 177,418:  46.3%    +2.5 (give or take 0.8)
+  turned back                              1.5 steps before the line                                    all        15,254:  48.8%   nobody's lines 153,694:  46.6%    +2.1 (give or take 1.0)
+  turned back                              2 steps before the line                                      all        12,277:  48.1%   nobody's lines 124,608:  47.0%    +1.1 (give or take 0.8)
+  turned back                              1 step before the line                                       5 minutes  12,214:  48.1%   nobody's lines 122,693:  46.0%    +2.0 (give or take 0.9)
+  turned back                              1 step before the line                                       15 minutes  4,106:  51.5%   nobody's lines  41,491:  47.4%    +4.1 (give or take 1.4)
+  turned back                              1 step before the line                                       1 hour      1,039:  46.9%   nobody's lines  10,378:  44.9%    +2.0 (give or take 3.5)
+  turned back                              1 step before the line                                       4 hours       260:  47.7%   nobody's lines   2,475:  44.6%    +3.0 (give or take 5.3)
+  turned back                              1 step before the line                                       1 day          37:  54.1%   nobody's lines     381:  43.8%   +10.2 (give or take 15.3)
+  turned back                              1 step before support                                        all         9,017:  48.4%   nobody's lines  90,611:  46.3%    +2.0 (give or take 1.1)
+  turned back                              1 step before resistance                                     all         8,639:  49.2%   nobody's lines  86,807:  46.2%    +3.1 (give or take 1.1)
+  turned back                              1 step before the line, random lines short of the real one   all        17,656:  48.8%   nobody's lines  79,294:  48.3%    +0.5 (give or take 1.0)
+  turned back                              1 step before the line, random lines beyond the real one     all        17,656:  48.8%   nobody's lines  98,124:  44.6%    +4.2 (give or take 1.0)
+  turned back                              1 step before a zone with no other turning points            all         9,577:  48.2%   nobody's lines  76,384:  44.7%    +3.5 (give or take 1.3)
+  turned back                              1 step before a zone with 1 other turning points             all         5,139:  48.7%   nobody's lines  61,224:  47.0%    +1.7 (give or take 1.4)
+  turned back                              1 step before a zone with 2 other turning points             all         2,046:  50.8%   nobody's lines  27,003:  48.1%    +2.7 (give or take 2.0)
+  turned back                              1 step before a zone with 3 or more other turning points     all           894:  51.7%   nobody's lines  12,807:  48.2%    +3.5 (give or take 3.5)
+  turned back                              1 step before: yesterday                                     1 hour        681:  49.9%   nobody's lines   7,119:  49.3%    +0.6 (give or take 4.7)
+  turned back                              1 step before: last week                                     1 hour        102:  50.0%   nobody's lines     990:  44.0%    +6.0 (give or take 10.2)
+  turned back                              1 step before: round numbers                                 1 hour        596:  51.5%   nobody's lines   5,168:  49.5%    +2.0 (give or take 3.5)
+  turned back                              1 step before: very round numbers                            1 hour        275:  46.9%   nobody's lines   2,513:  49.1%    -2.2 (give or take 5.8)
+  bounced                                  first test, after a candle that turns                        all         1,706:  49.5%   nobody's lines  17,096:  50.5%    -1.0 (give or take 2.3)
+  false breakout within 5 candles          any close beyond the line                                    all        19,831:  54.8%   nobody's lines 198,340:  56.2%    -1.4 (give or take 0.7)
+  false breakout within 5 candles          any close beyond the line                                    5 minutes  13,734:  55.5%   nobody's lines 137,314:  56.7%    -1.1 (give or take 0.7)
+  false breakout within 5 candles          any close beyond the line                                    15 minutes  4,647:  53.9%   nobody's lines  46,525:  56.3%    -2.4 (give or take 1.3)
+  false breakout within 5 candles          any close beyond the line                                    1 hour      1,143:  50.4%   nobody's lines  11,385:  51.6%    -1.2 (give or take 2.5)
+  false breakout within 5 candles          any close beyond the line                                    4 hours       272:  51.5%   nobody's lines   2,772:  51.9%    -0.4 (give or take 4.9)
+  false breakout within 5 candles          any close beyond the line                                    1 day          35:  42.9%   nobody's lines     344:  39.0%    +3.9 (give or take 15.0)
+  false breakout within 5 candles          closed up to a quarter step beyond                           all         5,833:  72.0%   nobody's lines  65,098:  73.1%    -1.1 (give or take 1.2)
+  false breakout within 5 candles          closed a quarter to half a step beyond                       all         4,156:  65.1%   nobody's lines  42,506:  63.8%    +1.2 (give or take 1.5)
+  false breakout within 5 candles          closed half to one step beyond                               all         4,791:  52.0%   nobody's lines  46,361:  51.2%    +0.7 (give or take 1.1)
+  false breakout within 5 candles          closed one step or more beyond                               all         5,051:  29.1%   nobody's lines  44,375:  29.3%    -0.2 (give or take 1.0)
+  false breakout within 20 candles         any close beyond the line                                    all        19,831:  72.4%   nobody's lines 198,340:  73.7%    -1.3 (give or take 0.6)
+  false breakout within 20 candles         any close beyond the line                                    5 minutes  13,734:  73.2%   nobody's lines 137,314:  74.5%    -1.4 (give or take 0.7)
+  false breakout within 20 candles         any close beyond the line                                    15 minutes  4,647:  71.1%   nobody's lines  46,525:  72.5%    -1.4 (give or take 1.2)
+  false breakout within 20 candles         any close beyond the line                                    1 hour      1,143:  68.8%   nobody's lines  11,385:  69.4%    -0.6 (give or take 2.0)
+  false breakout within 20 candles         any close beyond the line                                    4 hours       272:  72.1%   nobody's lines   2,772:  71.9%    +0.1 (give or take 4.6)
+  false breakout within 20 candles         any close beyond the line                                    1 day          35:  51.4%   nobody's lines     344:  52.0%    -0.6 (give or take 13.6)
+  false breakout within 20 candles         closed up to a quarter step beyond                           all         5,833:  85.3%   nobody's lines  65,098:  85.6%    -0.2 (give or take 0.7)
+  false breakout within 20 candles         closed a quarter to half a step beyond                       all         4,156:  80.6%   nobody's lines  42,506:  80.3%    +0.3 (give or take 1.3)
+  false breakout within 20 candles         closed half to one step beyond                               all         4,791:  72.3%   nobody's lines  46,361:  72.0%    +0.4 (give or take 1.3)
+  false breakout within 20 candles         closed one step or more beyond                               all         5,051:  50.7%   nobody's lines  44,375:  51.8%    -1.1 (give or take 1.2)
+  came back to the line within 20 candles  any close beyond the line                                    all        19,831:  82.1%   nobody's lines 198,340:  83.6%    -1.5 (give or take 0.6)
+  came back to the line within 20 candles  any close beyond the line                                    5 minutes  13,734:  83.0%   nobody's lines 137,314:  84.3%    -1.3 (give or take 0.6)
+  came back to the line within 20 candles  any close beyond the line                                    15 minutes  4,647:  80.8%   nobody's lines  46,525:  82.7%    -1.9 (give or take 1.1)
+  came back to the line within 20 candles  any close beyond the line                                    1 hour      1,143:  78.5%   nobody's lines  11,385:  80.3%    -1.8 (give or take 2.0)
+  came back to the line within 20 candles  any close beyond the line                                    4 hours       272:  80.1%   nobody's lines   2,772:  83.1%    -2.9 (give or take 4.4)
+  came back to the line within 20 candles  any close beyond the line                                    1 day          35:  62.9%   nobody's lines     344:  68.0%    -5.2 (give or take 14.3)
+  came back to the line within 20 candles  closed up to a quarter step beyond                           all         5,833:  95.2%   nobody's lines  65,098:  95.4%    -0.2 (give or take 0.5)
+  came back to the line within 20 candles  closed a quarter to half a step beyond                       all         4,156:  90.7%   nobody's lines  42,506:  90.9%    -0.2 (give or take 1.0)
+  came back to the line within 20 candles  closed half to one step beyond                               all         4,791:  82.4%   nobody's lines  46,361:  82.7%    -0.3 (give or take 1.2)
+  came back to the line within 20 candles  closed one step or more beyond                               all         5,051:  59.7%   nobody's lines  44,375:  60.3%    -0.6 (give or take 1.2)
+  went on                                  any close beyond the line                                    all        19,535:  48.8%   nobody's lines 195,564:  48.9%    -0.1 (give or take 0.7)
+  went on                                  any close beyond the line                                    5 minutes  13,468:  48.0%   nobody's lines 134,840:  48.1%    -0.2 (give or take 0.8)
+  went on                                  any close beyond the line                                    15 minutes  4,617:  50.3%   nobody's lines  46,224:  49.4%    +0.9 (give or take 1.3)
+  went on                                  any close beyond the line                                    1 hour      1,143:  51.8%   nobody's lines  11,384:  53.6%    -1.8 (give or take 2.6)
+  went on                                  any close beyond the line                                    4 hours       272:  50.7%   nobody's lines   2,772:  54.0%    -3.2 (give or take 5.2)
+  went on                                  any close beyond the line                                    1 day          35:  60.0%   nobody's lines     344:  63.1%    -3.1 (give or take 10.5)
+  went on                                  closed up to a quarter step beyond                           all         5,783:  49.5%   nobody's lines  64,496:  49.1%    +0.4 (give or take 1.4)
+  went on                                  closed a quarter to half a step beyond                       all         4,108:  48.8%   nobody's lines  42,049:  48.9%    -0.1 (give or take 1.4)
+  went on                                  closed half to one step beyond                               all         4,720:  49.0%   nobody's lines  45,773:  49.1%    -0.1 (give or take 1.5)
+  went on                                  closed one step or more beyond                               all         4,924:  47.8%   nobody's lines  43,246:  48.3%    -0.5 (give or take 1.1)
+  trade: order at the line, first test              all        19,850:  28.8% won, nobody's lines  31.0%,  -2.2 (give or take 0.7); average -0.044%, after fees -0.244%; nobody's -0.026%, -0.226%
+  trade: order at the line, first test              5 minutes  13,736:  29.3% won, nobody's lines  31.2%,  -1.8 (give or take 0.9); average -0.030%, after fees -0.230%; nobody's -0.019%, -0.219%
+  trade: order at the line, first test              15 minutes  4,651:  27.4% won, nobody's lines  30.9%,  -3.5 (give or take 1.2); average -0.064%, after fees -0.264%; nobody's -0.027%, -0.227%
+  trade: order at the line, first test              1 hour      1,147:  28.5% won, nobody's lines  29.2%,  -0.6 (give or take 2.2); average -0.078%, after fees -0.278%; nobody's -0.076%, -0.276%
+  trade: order at the line, first test              4 hours       278:  28.4% won, nobody's lines  32.5%,  -4.1 (give or take 5.5); average -0.137%, after fees -0.336%; nobody's -0.026%, -0.226%
+  trade: order at the line, first test              1 day          38:  23.7% won, nobody's lines  22.9%,  +0.8 (give or take 12.6); average -1.101%, after fees -1.298%; nobody's -1.012%, -1.210%
+  trade: order at a broken line, first return       all        18,906:  29.9% won, nobody's lines  30.5%,  -0.6 (give or take 0.7); average -0.058%, after fees -0.258%; nobody's -0.041%, -0.240%
+  trade: order at a broken line, first return       5 minutes  12,996:  30.2% won, nobody's lines  30.3%,  -0.1 (give or take 0.8); average -0.036%, after fees -0.236%; nobody's -0.034%, -0.233%
+  trade: order at a broken line, first return       15 minutes  4,524:  29.1% won, nobody's lines  31.0%,  -1.9 (give or take 1.4); average -0.087%, after fees -0.287%; nobody's -0.053%, -0.253%
+  trade: order at a broken line, first return       1 hour      1,100:  29.5% won, nobody's lines  30.8%,  -1.2 (give or take 2.5); average -0.125%, after fees -0.325%; nobody's -0.088%, -0.288%
+  trade: order at a broken line, first return       4 hours       255:  25.9% won, nobody's lines  30.2%,  -4.3 (give or take 4.2); average -0.380%, after fees -0.580%; nobody's -0.146%, -0.346%
+  trade: order at a broken line, first return       1 day          31:  35.5% won, nobody's lines  41.0%,  -5.5 (give or take 14.3); average +0.012%, after fees -0.188%; nobody's +1.326%, +1.124%
+  trade: order one step before the line             all        17,879:  33.3% won, nobody's lines  31.7%,  +1.6 (give or take 0.8); average -0.003%, after fees -0.203%; nobody's -0.020%, -0.220%
+  trade: order one step before the line             5 minutes  12,422:  32.8% won, nobody's lines  31.8%,  +1.0 (give or take 0.8); average -0.007%, after fees -0.207%; nobody's -0.014%, -0.214%
+  trade: order one step before the line             15 minutes  4,120:  35.0% won, nobody's lines  31.8%,  +3.3 (give or take 1.3); average +0.014%, after fees -0.186%; nobody's -0.018%, -0.218%
+  trade: order one step before the line             1 hour      1,041:  32.6% won, nobody's lines  30.1%,  +2.5 (give or take 3.0); average +0.010%, after fees -0.190%; nobody's -0.063%, -0.263%
+  trade: order one step before the line             4 hours       259:  32.4% won, nobody's lines  30.1%,  +2.3 (give or take 5.5); average -0.062%, after fees -0.262%; nobody's -0.157%, -0.356%
+  trade: order one step before the line             1 day          37:  27.0% won, nobody's lines  26.9%,  +0.2 (give or take 14.5); average -0.378%, after fees -0.578%; nobody's -0.434%, -0.633%
+  trade: order one step before the line, random lines short of the real one all        17,879:  33.3% won, nobody's lines  32.9%,  +0.4 (give or take 0.9); average -0.003%, after fees -0.203%; nobody's -0.013%, -0.213%
+  trade: order one step before the line, random lines beyond the real one all        17,879:  33.3% won, nobody's lines  30.7%,  +2.6 (give or take 0.8); average -0.003%, after fees -0.203%; nobody's -0.026%, -0.226%
+  trade: after a candle that turns, first test      all         1,717:  33.5% won, nobody's lines  34.4%,  -0.9 (give or take 2.1); average +0.040%, after fees -0.160%; nobody's +0.029%, -0.171%
+  trade: after a candle that turns, first test      5 minutes   1,089:  34.2% won, nobody's lines  34.7%,  -0.5 (give or take 2.6); average +0.004%, after fees -0.196%; nobody's +0.007%, -0.193%
+  trade: after a candle that turns, first test      15 minutes    474:  31.0% won, nobody's lines  34.3%,  -3.3 (give or take 4.1); average +0.006%, after fees -0.194%; nobody's +0.036%, -0.164%
+  trade: after a candle that turns, first test      1 hour        119:  36.1% won, nobody's lines  31.9%,  +4.2 (give or take 7.3); average +0.286%, after fees +0.086%; nobody's +0.089%, -0.111%
+  trade: after a candle that turns, first test      4 hours        33:  39.4% won, nobody's lines  35.9%,  +3.5 (give or take 16.1); average +0.722%, after fees +0.521%; nobody's +0.438%, +0.237%
+  trade: after a candle that turns, first test      1 day           2:  50.0% won, nobody's lines  47.4%,  +2.6 (give or take 64.0); average +2.087%, after fees +1.883%; nobody's +1.161%, +0.959%
+  trade: breakout                                   all        19,831:  33.2% won, nobody's lines  33.1%,  +0.2 (give or take 0.7); average +0.000%, after fees -0.200%; nobody's +0.007%, -0.193%
+  trade: breakout                                   5 minutes  13,734:  32.6% won, nobody's lines  32.3%,  +0.3 (give or take 0.8); average -0.010%, after fees -0.209%; nobody's -0.009%, -0.209%
+  trade: breakout                                   15 minutes  4,647:  34.4% won, nobody's lines  33.8%,  +0.6 (give or take 1.2); average +0.002%, after fees -0.198%; nobody's -0.005%, -0.205%
+  trade: breakout                                   1 hour      1,143:  35.9% won, nobody's lines  37.2%,  -1.3 (give or take 2.2); average +0.064%, after fees -0.136%; nobody's +0.098%, -0.102%
+  trade: breakout                                   4 hours       272:  33.5% won, nobody's lines  37.6%,  -4.1 (give or take 4.7); average +0.040%, after fees -0.160%; nobody's +0.287%, +0.086%
+  trade: breakout                                   1 day          35:  48.6% won, nobody's lines  55.8%,  -7.2 (give or take 10.7); average +1.114%, after fees +0.911%; nobody's +2.579%, +2.374%
+  trade: breakout, closed one step or more beyond   all         5,051:  33.0% won, nobody's lines  32.7%,  +0.2 (give or take 1.1); average -0.018%, after fees -0.218%; nobody's -0.021%, -0.220%
+  trade: breakout, closed one step or more beyond   5 minutes   3,488:  32.0% won, nobody's lines  31.3%,  +0.6 (give or take 1.2); average -0.033%, after fees -0.233%; nobody's -0.035%, -0.235%
+  trade: breakout, closed one step or more beyond   15 minutes  1,205:  34.7% won, nobody's lines  34.9%,  -0.2 (give or take 2.4); average -0.025%, after fees -0.225%; nobody's -0.033%, -0.232%
+  trade: breakout, closed one step or more beyond   1 hour        288:  35.8% won, nobody's lines  38.2%,  -2.4 (give or take 4.4); average +0.079%, after fees -0.121%; nobody's +0.117%, -0.084%
+  trade: breakout, closed one step or more beyond   4 hours        59:  37.3% won, nobody's lines  40.2%,  -2.9 (give or take 11.0); average +0.091%, after fees -0.110%; nobody's +0.258%, +0.057%
+  trade: breakout, closed one step or more beyond   1 day          11:  63.6% won, nobody's lines  55.4%,  +8.2 (give or take 10.3); average +2.292%, after fees +2.088%; nobody's +1.119%, +0.917%
+Pure chance
+  bounced                                  first test                                                   all        71,650:  47.9%   nobody's lines 716,515:  47.6%    +0.2 (give or take 0.4)
+  bounced                                  first test                                                   5 minutes  50,063:  47.5%   nobody's lines 500,531:  47.2%    +0.3 (give or take 0.4)
+  bounced                                  first test                                                   15 minutes 16,551:  48.5%   nobody's lines 165,515:  48.3%    +0.2 (give or take 0.7)
+  bounced                                  first test                                                   1 hour      3,959:  49.1%   nobody's lines  39,611:  49.4%    -0.3 (give or take 1.5)
+  bounced                                  first test                                                   4 hours       945:  51.9%   nobody's lines   9,464:  52.1%    -0.2 (give or take 3.1)
+  bounced                                  first test                                                   1 day         132:  50.8%   nobody's lines   1,394:  52.2%    -1.5 (give or take 7.1)
+  bounced                                  first test, support                                          all        35,730:  47.7%   nobody's lines 357,412:  47.8%    -0.1 (give or take 0.5)
+  bounced                                  first test, resistance                                       all        35,920:  48.1%   nobody's lines 359,103:  47.5%    +0.6 (give or take 0.5)
+  bounced                                  first test, random lines short of the real one               all        71,650:  47.9%   nobody's lines 360,520:  47.8%    +0.1 (give or take 0.4)
+  bounced                                  first test, random lines beyond the real one                 all        71,650:  47.9%   nobody's lines 355,995:  47.5%    +0.4 (give or take 0.4)
+  bounced                                  test 2                                                       all        33,968:  48.0%   nobody's lines 337,949:  48.0%    +0.0 (give or take 0.6)
+  bounced                                  test 3                                                       all        16,157:  48.6%   nobody's lines 160,660:  47.7%    +0.9 (give or take 0.8)
+  bounced                                  test 4                                                       all         7,775:  48.7%   nobody's lines  75,844:  48.1%    +0.6 (give or take 1.1)
+  bounced                                  test 5                                                       all         3,744:  48.8%   nobody's lines  36,147:  47.9%    +0.9 (give or take 1.5)
+  bounced                                  zone with no other turning points                            all        38,447:  48.0%   nobody's lines 329,241:  47.4%    +0.6 (give or take 0.6)
+  bounced                                  zone with 1 other turning points                             all        21,712:  48.0%   nobody's lines 237,129:  47.9%    +0.1 (give or take 0.8)
+  bounced                                  zone with 2 other turning points                             all         8,430:  47.4%   nobody's lines 105,008:  47.8%    -0.3 (give or take 1.0)
+  bounced                                  zone with 3 or more other turning points                     all         3,061:  47.1%   nobody's lines  45,137:  47.8%    -0.6 (give or take 1.7)
+  bounced                                  the price had gone less than 2 steps away                    all        24,851:  47.9%   nobody's lines 248,416:  47.7%    +0.2 (give or take 0.6)
+  bounced                                  the price had gone 2 to 4 steps away                         all        34,079:  47.9%   nobody's lines 340,674:  47.6%    +0.3 (give or take 0.5)
+  bounced                                  the price had gone 4 or more steps away                      all        12,720:  47.7%   nobody's lines 127,425:  47.7%    +0.1 (give or take 0.8)
+  bounced                                  yesterday                                                    1 hour      2,913:  48.7%   nobody's lines  29,197:  49.9%    -1.2 (give or take 1.7)
+  bounced                                  last week                                                    1 hour        420:  47.9%   nobody's lines   4,118:  50.0%    -2.2 (give or take 4.9)
+  held after a breakout                    broken line, first return                                    all        68,556:  47.8%   nobody's lines 686,186:  47.8%    +0.0 (give or take 0.4)
+  held after a breakout                    broken line, first return                                    5 minutes  48,160:  47.2%   nobody's lines 482,198:  47.3%    -0.1 (give or take 0.5)
+  held after a breakout                    broken line, first return                                    15 minutes 15,743:  49.0%   nobody's lines 157,615:  48.7%    +0.2 (give or take 0.7)
+  held after a breakout                    broken line, first return                                    1 hour      3,704:  50.7%   nobody's lines  36,831:  49.7%    +1.0 (give or take 1.7)
+  held after a breakout                    broken line, first return                                    4 hours       844:  48.0%   nobody's lines   8,454:  48.3%    -0.3 (give or take 3.2)
+  held after a breakout                    broken line, first return                                    1 day         105:  52.4%   nobody's lines   1,088:  50.6%    +1.8 (give or take 9.8)
+  turned back                              0.25 step before the line                                    all        71,236:  47.7%   nobody's lines 712,291:  47.7%    +0.0 (give or take 0.3)
+  turned back                              0.5 step before the line                                     all        69,882:  47.7%   nobody's lines 698,850:  47.6%    +0.1 (give or take 0.4)
+  turned back                              0.75 step before the line                                    all        67,619:  47.6%   nobody's lines 676,176:  47.7%    -0.1 (give or take 0.4)
+  turned back                              1 step before the line                                       all        64,741:  47.5%   nobody's lines 647,526:  47.7%    -0.2 (give or take 0.4)
+  turned back                              1.5 steps before the line                                    all        57,030:  47.7%   nobody's lines 570,296:  47.7%    -0.0 (give or take 0.4)
+  turned back                              2 steps before the line                                      all        47,652:  47.6%   nobody's lines 476,579:  47.7%    -0.1 (give or take 0.4)
+  turned back                              1 step before the line                                       5 minutes  45,169:  47.1%   nobody's lines 451,681:  47.4%    -0.3 (give or take 0.4)
+  turned back                              1 step before the line                                       15 minutes 14,968:  48.2%   nobody's lines 149,635:  48.2%    +0.0 (give or take 0.8)
+  turned back                              1 step before the line                                       1 hour      3,588:  49.3%   nobody's lines  35,988:  49.7%    -0.4 (give or take 1.8)
+  turned back                              1 step before the line                                       4 hours       881:  49.8%   nobody's lines   8,874:  51.5%    -1.6 (give or take 3.0)
+  turned back                              1 step before the line                                       1 day         135:  54.1%   nobody's lines   1,348:  49.4%    +4.7 (give or take 7.6)
+  turned back                              1 step before support                                        all        32,341:  47.7%   nobody's lines 323,358:  47.8%    -0.1 (give or take 0.5)
+  turned back                              1 step before resistance                                     all        32,400:  47.3%   nobody's lines 324,168:  47.7%    -0.4 (give or take 0.6)
+  turned back                              1 step before the line, random lines short of the real one   all        64,741:  47.5%   nobody's lines 292,235:  47.9%    -0.4 (give or take 0.5)
+  turned back                              1 step before the line, random lines beyond the real one     all        64,741:  47.5%   nobody's lines 355,291:  47.6%    -0.1 (give or take 0.5)
+  turned back                              1 step before a zone with no other turning points            all        34,740:  47.8%   nobody's lines 298,400:  47.7%    +0.1 (give or take 0.7)
+  turned back                              1 step before a zone with 1 other turning points             all        19,607:  47.2%   nobody's lines 213,701:  47.8%    -0.6 (give or take 0.8)
+  turned back                              1 step before a zone with 2 other turning points             all         7,603:  46.8%   nobody's lines  94,575:  47.9%    -1.1 (give or take 1.2)
+  turned back                              1 step before a zone with 3 or more other turning points     all         2,791:  48.5%   nobody's lines  40,850:  47.9%    +0.6 (give or take 2.0)
+  turned back                              1 step before: yesterday                                     1 hour      2,397:  51.0%   nobody's lines  23,986:  50.1%    +0.9 (give or take 1.9)
+  turned back                              1 step before: last week                                     1 hour        386:  48.7%   nobody's lines   3,842:  50.1%    -1.4 (give or take 5.3)
+  bounced                                  first test, after a candle that turns                        all         8,943:  50.1%   nobody's lines  90,323:  49.9%    +0.1 (give or take 1.1)
+  false breakout within 5 candles          any close beyond the line                                    all        71,423:  60.0%   nobody's lines 714,247:  60.1%    -0.1 (give or take 0.4)
+  false breakout within 5 candles          any close beyond the line                                    5 minutes  49,973:  60.0%   nobody's lines 499,668:  60.0%    -0.0 (give or take 0.4)
+  false breakout within 5 candles          any close beyond the line                                    15 minutes 16,477:  59.6%   nobody's lines 164,829:  59.9%    -0.3 (give or take 0.7)
+  false breakout within 5 candles          any close beyond the line                                    1 hour      3,920:  60.2%   nobody's lines  39,197:  60.9%    -0.7 (give or take 1.3)
+  false breakout within 5 candles          any close beyond the line                                    4 hours       925:  64.0%   nobody's lines   9,259:  64.1%    -0.1 (give or take 2.9)
+  false breakout within 5 candles          any close beyond the line                                    1 day         128:  59.4%   nobody's lines   1,294:  60.9%    -1.5 (give or take 8.9)
+  false breakout within 5 candles          closed up to a quarter step beyond                           all        30,625:  70.7%   nobody's lines 307,330:  70.8%    -0.1 (give or take 0.5)
+  false breakout within 5 candles          closed a quarter to half a step beyond                       all        19,699:  60.9%   nobody's lines 195,226:  60.8%    +0.1 (give or take 0.7)
+  false breakout within 5 candles          closed half to one step beyond                               all        16,983:  47.3%   nobody's lines 170,895:  47.5%    -0.2 (give or take 0.8)
+  false breakout within 5 candles          closed one step or more beyond                               all         4,116:  28.1%   nobody's lines  40,796:  28.5%    -0.4 (give or take 1.4)
+  false breakout within 20 candles         any close beyond the line                                    all        71,423:  78.8%   nobody's lines 714,247:  78.9%    -0.1 (give or take 0.3)
+  false breakout within 20 candles         any close beyond the line                                    5 minutes  49,973:  78.7%   nobody's lines 499,668:  78.7%    -0.0 (give or take 0.3)
+  false breakout within 20 candles         any close beyond the line                                    15 minutes 16,477:  78.7%   nobody's lines 164,829:  78.8%    -0.2 (give or take 0.5)
+  false breakout within 20 candles         any close beyond the line                                    1 hour      3,920:  80.4%   nobody's lines  39,197:  80.2%    +0.2 (give or take 1.1)
+  false breakout within 20 candles         any close beyond the line                                    4 hours       925:  82.2%   nobody's lines   9,259:  82.1%    +0.0 (give or take 2.2)
+  false breakout within 20 candles         any close beyond the line                                    1 day         128:  82.8%   nobody's lines   1,294:  82.5%    +0.4 (give or take 6.4)
+  false breakout within 20 candles         closed up to a quarter step beyond                           all        30,625:  84.9%   nobody's lines 307,330:  85.0%    -0.1 (give or take 0.4)
+  false breakout within 20 candles         closed a quarter to half a step beyond                       all        19,699:  79.3%   nobody's lines 195,226:  79.7%    -0.4 (give or take 0.6)
+  false breakout within 20 candles         closed half to one step beyond                               all        16,983:  72.2%   nobody's lines 170,895:  71.7%    +0.5 (give or take 0.7)
+  false breakout within 20 candles         closed one step or more beyond                               all         4,116:  58.4%   nobody's lines  40,796:  58.9%    -0.5 (give or take 1.6)
+  came back to the line within 20 candles  any close beyond the line                                    all        71,423:  88.6%   nobody's lines 714,247:  88.6%    +0.0 (give or take 0.2)
+  came back to the line within 20 candles  any close beyond the line                                    5 minutes  49,973:  88.3%   nobody's lines 499,668:  88.3%    +0.0 (give or take 0.2)
+  came back to the line within 20 candles  any close beyond the line                                    15 minutes 16,477:  88.9%   nobody's lines 164,829:  88.9%    -0.0 (give or take 0.4)
+  came back to the line within 20 candles  any close beyond the line                                    1 hour      3,920:  90.5%   nobody's lines  39,197:  90.3%    +0.2 (give or take 0.9)
+  came back to the line within 20 candles  any close beyond the line                                    4 hours       925:  92.5%   nobody's lines   9,259:  91.8%    +0.7 (give or take 1.6)
+  came back to the line within 20 candles  any close beyond the line                                    1 day         128:  93.8%   nobody's lines   1,294:  92.2%    +1.6 (give or take 4.8)
+  came back to the line within 20 candles  closed up to a quarter step beyond                           all        30,625:  95.8%   nobody's lines 307,330:  95.7%    +0.1 (give or take 0.2)
+  came back to the line within 20 candles  closed a quarter to half a step beyond                       all        19,699:  89.0%   nobody's lines 195,226:  89.1%    -0.1 (give or take 0.4)
+  came back to the line within 20 candles  closed half to one step beyond                               all        16,983:  80.7%   nobody's lines 170,895:  80.3%    +0.3 (give or take 0.6)
+  came back to the line within 20 candles  closed one step or more beyond                               all         4,116:  65.8%   nobody's lines  40,796:  66.8%    -1.0 (give or take 1.6)
+  went on                                  any close beyond the line                                    all        71,407:  49.8%   nobody's lines 714,099:  50.1%    -0.2 (give or take 0.4)
+  went on                                  any close beyond the line                                    5 minutes  49,957:  49.7%   nobody's lines 499,520:  50.1%    -0.4 (give or take 0.4)
+  went on                                  any close beyond the line                                    15 minutes 16,477:  50.4%   nobody's lines 164,829:  50.2%    +0.2 (give or take 0.8)
+  went on                                  any close beyond the line                                    1 hour      3,920:  50.1%   nobody's lines  39,197:  49.5%    +0.5 (give or take 1.5)
+  went on                                  any close beyond the line                                    4 hours       925:  43.9%   nobody's lines   9,259:  47.2%    -3.3 (give or take 3.1)
+  went on                                  any close beyond the line                                    1 day         128:  47.7%   nobody's lines   1,294:  52.2%    -4.5 (give or take 6.7)
+  went on                                  closed up to a quarter step beyond                           all        30,615:  49.8%   nobody's lines 307,239:  50.2%    -0.4 (give or take 0.7)
+  went on                                  closed a quarter to half a step beyond                       all        19,695:  49.6%   nobody's lines 195,184:  50.2%    -0.6 (give or take 0.8)
+  went on                                  closed half to one step beyond                               all        16,981:  50.0%   nobody's lines 170,880:  49.9%    +0.2 (give or take 0.7)
+  went on                                  closed one step or more beyond                               all         4,116:  50.4%   nobody's lines  40,796:  49.3%    +1.1 (give or take 1.6)
+  trade: order at the line, first test              all        71,671:  32.6% won, nobody's lines  32.3%,  +0.3 (give or take 0.3); average -0.006%, after fees -0.206%; nobody's -0.007%, -0.207%
+  trade: order at the line, first test              5 minutes  50,086:  32.6% won, nobody's lines  32.2%,  +0.4 (give or take 0.3); average -0.005%, after fees -0.205%; nobody's -0.008%, -0.208%
+  trade: order at the line, first test              15 minutes 16,550:  32.8% won, nobody's lines  32.6%,  +0.2 (give or take 0.7); average -0.006%, after fees -0.206%; nobody's -0.009%, -0.209%
+  trade: order at the line, first test              1 hour      3,958:  32.8% won, nobody's lines  33.2%,  -0.3 (give or take 1.3); average -0.013%, after fees -0.213%; nobody's -0.003%, -0.203%
+  trade: order at the line, first test              4 hours       945:  33.4% won, nobody's lines  34.6%,  -1.1 (give or take 3.2); average +0.015%, after fees -0.185%; nobody's +0.064%, -0.136%
+  trade: order at the line, first test              1 day         132:  30.3% won, nobody's lines  33.2%,  -2.9 (give or take 7.1); average -0.340%, after fees -0.539%; nobody's -0.024%, -0.224%
+  trade: order at a broken line, first return       all        68,566:  32.4% won, nobody's lines  32.3%,  +0.0 (give or take 0.4); average -0.007%, after fees -0.207%; nobody's -0.008%, -0.208%
+  trade: order at a broken line, first return       5 minutes  48,172:  32.2% won, nobody's lines  32.2%,  -0.1 (give or take 0.4); average -0.008%, after fees -0.208%; nobody's -0.007%, -0.207%
+  trade: order at a broken line, first return       15 minutes 15,742:  32.6% won, nobody's lines  32.5%,  +0.1 (give or take 0.7); average -0.008%, after fees -0.208%; nobody's -0.010%, -0.210%
+  trade: order at a broken line, first return       1 hour      3,704:  33.7% won, nobody's lines  32.8%,  +0.9 (give or take 1.5); average +0.009%, after fees -0.191%; nobody's -0.014%, -0.214%
+  trade: order at a broken line, first return       4 hours       843:  32.4% won, nobody's lines  32.5%,  -0.2 (give or take 2.9); average -0.042%, after fees -0.242%; nobody's -0.037%, -0.237%
+  trade: order at a broken line, first return       1 day         105:  37.1% won, nobody's lines  36.2%,  +1.0 (give or take 9.3); average +0.548%, after fees +0.347%; nobody's +0.393%, +0.193%
+  trade: order one step before the line             all        64,760:  32.1% won, nobody's lines  32.4%,  -0.3 (give or take 0.4); average -0.010%, after fees -0.210%; nobody's -0.007%, -0.207%
+  trade: order one step before the line             5 minutes  45,189:  32.0% won, nobody's lines  32.3%,  -0.3 (give or take 0.4); average -0.009%, after fees -0.209%; nobody's -0.007%, -0.207%
+  trade: order one step before the line             15 minutes 14,968:  32.3% won, nobody's lines  32.5%,  -0.3 (give or take 0.7); average -0.013%, after fees -0.213%; nobody's -0.010%, -0.210%
+  trade: order one step before the line             1 hour      3,588:  32.6% won, nobody's lines  33.1%,  -0.5 (give or take 1.6); average -0.017%, after fees -0.217%; nobody's -0.005%, -0.204%
+  trade: order one step before the line             4 hours       881:  33.8% won, nobody's lines  34.4%,  -0.6 (give or take 3.1); average +0.027%, after fees -0.173%; nobody's +0.059%, -0.141%
+  trade: order one step before the line             1 day         134:  32.1% won, nobody's lines  29.7%,  +2.4 (give or take 7.1); average -0.204%, after fees -0.403%; nobody's -0.459%, -0.658%
+  trade: order one step before the line, random lines short of the real one all        64,760:  32.1% won, nobody's lines  32.6%,  -0.4 (give or take 0.4); average -0.010%, after fees -0.210%; nobody's -0.006%, -0.206%
+  trade: order one step before the line, random lines beyond the real one all        64,760:  32.1% won, nobody's lines  32.3%,  -0.2 (give or take 0.5); average -0.010%, after fees -0.210%; nobody's -0.008%, -0.208%
+  trade: after a candle that turns, first test      all         8,944:  34.2% won, nobody's lines  33.9%,  +0.3 (give or take 1.1); average +0.004%, after fees -0.196%; nobody's +0.003%, -0.197%
+  trade: after a candle that turns, first test      5 minutes   6,300:  34.8% won, nobody's lines  33.9%,  +0.8 (give or take 1.2); average +0.009%, after fees -0.191%; nobody's +0.004%, -0.196%
+  trade: after a candle that turns, first test      15 minutes  2,020:  33.3% won, nobody's lines  34.1%,  -0.8 (give or take 2.0); average +0.000%, after fees -0.200%; nobody's +0.010%, -0.190%
+  trade: after a candle that turns, first test      1 hour        473:  31.7% won, nobody's lines  33.7%,  -2.0 (give or take 4.5); average -0.037%, after fees -0.237%; nobody's +0.011%, -0.189%
+  trade: after a candle that turns, first test      4 hours       135:  33.3% won, nobody's lines  31.8%,  +1.6 (give or take 8.5); average -0.014%, after fees -0.213%; nobody's -0.091%, -0.291%
+  trade: after a candle that turns, first test      1 day          16:  31.2% won, nobody's lines  29.5%,  +1.8 (give or take 20.8); average -0.458%, after fees -0.657%; nobody's -0.603%, -0.801%
+  trade: breakout                                   all        71,423:  33.9% won, nobody's lines  33.9%,  -0.0 (give or take 0.3); average +0.001%, after fees -0.199%; nobody's +0.002%, -0.198%
+  trade: breakout                                   5 minutes  49,973:  34.2% won, nobody's lines  34.2%,  +0.0 (give or take 0.4); average +0.006%, after fees -0.194%; nobody's +0.006%, -0.194%
+  trade: breakout                                   15 minutes 16,477:  34.0% won, nobody's lines  33.8%,  +0.2 (give or take 0.6); average +0.009%, after fees -0.191%; nobody's +0.006%, -0.194%
+  trade: breakout                                   1 hour      3,920:  31.7% won, nobody's lines  32.0%,  -0.3 (give or take 1.3); average -0.044%, after fees -0.243%; nobody's -0.036%, -0.236%
+  trade: breakout                                   4 hours       925:  27.4% won, nobody's lines  31.2%,  -3.9 (give or take 2.4); average -0.304%, after fees -0.504%; nobody's -0.108%, -0.308%
+  trade: breakout                                   1 day         128:  36.7% won, nobody's lines  34.9%,  +1.9 (give or take 6.9); average +0.436%, after fees +0.236%; nobody's +0.197%, -0.003%
+  trade: breakout, closed one step or more beyond   all         4,116:  34.1% won, nobody's lines  33.5%,  +0.6 (give or take 1.5); average +0.005%, after fees -0.195%; nobody's -0.004%, -0.204%
+  trade: breakout, closed one step or more beyond   5 minutes   3,025:  34.2% won, nobody's lines  33.9%,  +0.3 (give or take 1.8); average +0.006%, after fees -0.194%; nobody's +0.004%, -0.196%
+  trade: breakout, closed one step or more beyond   15 minutes    868:  35.1% won, nobody's lines  33.3%,  +1.9 (give or take 3.3); average +0.023%, after fees -0.177%; nobody's -0.001%, -0.201%
+  trade: breakout, closed one step or more beyond   1 hour        178:  30.9% won, nobody's lines  30.8%,  +0.1 (give or take 7.0); average -0.076%, after fees -0.276%; nobody's -0.066%, -0.266%
+  trade: breakout, closed one step or more beyond   4 hours        41:  14.6% won, nobody's lines  23.1%,  -8.5 (give or take 10.0); average -0.928%, after fees -1.126%; nobody's -0.515%, -0.714%
+  trade: breakout, closed one step or more beyond   1 day           4: 100.0% won, nobody's lines  41.5%, +58.5 (give or take 26.0); average +8.826%, after fees +8.608%; nobody's +1.104%, +0.902%

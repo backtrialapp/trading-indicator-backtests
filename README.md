@@ -2,7 +2,7 @@
 
 "Keep RSI at 14." "The silver bullet hour wins." "Ask ChatGPT for the best settings." We took advice like this and tested it on real prices.
 
-Here are eleven tests with everything they need: the programs, the results and the prices. You can run any of them again with one command. Each one was worked out twice, by two separate programs in Python and JavaScript, so that a mistake in one of them shows up. `printed.txt` next to each test holds everything it printed.
+Here are twelve tests with everything they need: the programs, the results and the prices. You can run any of them again with one command. Each one was worked out twice, by two separate programs in Python and JavaScript, so that a mistake in one of them shows up. `printed.txt` next to each test holds everything it printed.
 
 ![Ten trading indicators on 5-minute charts of Bitcoin and Ether. Bollinger Bands were right 53.6% of the time, RSI 53.2%, the Stochastic 53.1%, Ichimoku 49.2%, MACD 49.1%, the 9 and 21 EMA 49.0%, the golden cross 49.0%, Parabolic SAR 48.9%, Supertrend 48.2% and ADX 47.5%.](images/ten-indicators.png)
 
@@ -23,6 +23,7 @@ Wherever it says "made money", every order cost a fee of 0.1%.
 | [How often do ICT and SMC trades win?](https://backtrial.com/ict-smc-win-rate) | With the target twice as far away as the stop, fair value gaps won 36%, and order blocks and the silver bullet 35%. The same trades without a signal won 34% to 36%. | [ict-smc](tests/ict-smc) |
 | [ChatGPT or Claude for backtesting?](https://backtrial.com/chatgpt-vs-claude-for-trading) | With every rule written down, both coding tools were right to the cent, 10 times out of 10. Asked in everyday words, their answers opened differently. All 60 answers are here. | [chatgpt-vs-claude](tests/chatgpt-vs-claude) |
 | [Are DCA bots profitable?](https://backtrial.com/are-dca-bots-profitable) | Mostly not. We started 732 bots with 3Commas' ready-made settings, one on each coin every day for a year. A year after its start, 35% of them were in profit, although every deal they closed was a win. The loss sits in the deal that is still open. We also tried 600 settings: the best one of the first year lost money in the second, on both coins. | [dca-bots](tests/dca-bots) |
+| [Does support and resistance work?](https://backtrial.com/does-support-and-resistance-work) | No better than random lines. When the price came back to an old high or low, it turned there 43.9% of the time. At random lines it was 46.3%. 56% of breakouts were false within five candles, and 57.5% at random lines. None of six ways to trade the lines made money, all charts taken together. | [support-resistance](tests/support-resistance) |
 
 ## Run it yourself
 
