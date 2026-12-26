@@ -2,7 +2,7 @@
 
     python3 run.py                 lists the tests
     python3 run.py indicators      runs one
-    python3 run.py all             runs every one, one after the other (about ten minutes)
+    python3 run.py all             runs every one, one after the other (ten to fifteen minutes)
 
 Needs Python 3.9 or newer with numpy. If Node is installed too, the second program of each test runs as well.
 dca-bots is the other way round: its first program is in JavaScript, so it needs Node 20 or newer.
@@ -36,6 +36,8 @@ TESTS = {
     "dca-bots": ("Are DCA and martingale bots profitable?", CANDLES, ["check.py"], ["dca-bots.mjs"],
                  ["bots.csv", "chance.csv", "variants.csv", "crash.csv", "crash-moved.csv", "weather.csv", "settings.csv", "weekly.csv", "borrowed.csv", "doubling.csv", "deals.csv", "example.csv"]),
     "support-resistance": ("Does support and resistance work, compared with random lines?", CANDLES, ["levels.py", "variants.py"], ["check.mjs"], ["results.csv", "trades.csv", "variants.csv"]),
+    "fibonacci": ("Does Fibonacci retracement work, compared with lines nobody draws?", CANDLES, ["fibonacci.py", "touches.py"], ["check.mjs"],
+                  ["levels.csv", "ends.csv", "confirmed.csv", "stops.csv", "settings.csv", "targets.csv", "touches.csv"]),
 }
 NODE_FIRST = {"dca-bots"}  # here the program in JavaScript makes the results, and the one in Python checks them
 

@@ -1,0 +1,160 @@
+Every line, all charts together
+  Bitcoin and Ether: 47,944 drawings. In 63.3% of them the price got back to 0% before it fell through 100%
+     23.6%     2,130 trades, 77.2% won, by distance 76.4%, +0.8 (give or take 2.1); bounced 50.6% (give or take 2.3); average trade +0.006%, after fees -0.194%; already passed when the lines appear 91%
+       30% *   4,355 trades, 70.1% won, by distance 70.0%, +0.1 (give or take 1.5); bounced 49.9% (give or take 1.6); average trade -0.028%, after fees -0.228%; already passed when the lines appear 82%
+     38.2%     7,549 trades, 62.0% won, by distance 61.8%, +0.2 (give or take 1.3); bounced 48.5% (give or take 1.4); average trade -0.030%, after fees -0.230%; already passed when the lines appear 67%
+       44% *   9,763 trades, 56.0% won, by distance 56.0%, -0.0 (give or take 1.1); bounced 48.2% (give or take 1.5); average trade -0.026%, after fees -0.226%; already passed when the lines appear 56%
+       50%    11,876 trades, 50.3% won, by distance 50.0%, +0.3 (give or take 0.9); bounced 47.4% (give or take 1.2); average trade -0.007%, after fees -0.207%; already passed when the lines appear 45%
+       56% *  13,536 trades, 44.1% won, by distance 44.0%, +0.1 (give or take 0.9); bounced 46.8% (give or take 1.1); average trade -0.013%, after fees -0.213%; already passed when the lines appear 36%
+     61.8%    14,709 trades, 38.3% won, by distance 38.2%, +0.1 (give or take 0.8); bounced 46.8% (give or take 1.0); average trade -0.004%, after fees -0.204%; already passed when the lines appear 28%
+       65% *  15,217 trades, 35.4% won, by distance 35.0%, +0.4 (give or take 0.7); bounced 46.9% (give or take 1.0); average trade -0.011%, after fees -0.211%; already passed when the lines appear 25%
+       70% *  15,894 trades, 30.6% won, by distance 30.0%, +0.6 (give or take 0.7); bounced 46.7% (give or take 1.0); average trade -0.009%, after fees -0.209%; already passed when the lines appear 20%
+     78.6%    16,330 trades, 21.8% won, by distance 21.4%, +0.4 (give or take 0.6); bounced 48.1% (give or take 1.0); average trade -0.011%, after fees -0.210%; already passed when the lines appear 13%
+       85% *  16,322 trades, 15.2% won, by distance 15.0%, +0.2 (give or take 0.5); bounced 46.7% (give or take 1.0); average trade -0.004%, after fees -0.204%; already passed when the lines appear 9%
+    against the lines 3 to 8 points above and below: 23.6%: +0.6 (give or take 1.2), 38.2%: +0.1 (give or take 0.5), 50%: +0.2 (give or take 0.3), 61.8%: -0.2 (give or take 0.3), 78.6%: +0.0 (give or take 0.3)
+  Pure chance: 136,063 drawings. In 62.6% of them the price got back to 0% before it fell through 100%
+     23.6%     7,361 trades, 76.3% won, by distance 76.4%, -0.1 (give or take 1.0); bounced 47.1% (give or take 1.1); average trade +0.028%, after fees -0.172%; already passed when the lines appear 89%
+       30% *  13,085 trades, 70.0% won, by distance 70.0%, -0.0 (give or take 0.8); bounced 47.2% (give or take 0.8); average trade +0.024%, after fees -0.176%; already passed when the lines appear 80%
+     38.2%    21,066 trades, 61.6% won, by distance 61.8%, -0.2 (give or take 0.6); bounced 46.3% (give or take 0.8); average trade +0.003%, after fees -0.196%; already passed when the lines appear 66%
+       44% *  26,411 trades, 55.7% won, by distance 56.0%, -0.3 (give or take 0.6); bounced 46.3% (give or take 0.8); average trade +0.001%, after fees -0.199%; already passed when the lines appear 57%
+       50%    31,544 trades, 49.7% won, by distance 50.0%, -0.3 (give or take 0.5); bounced 45.5% (give or take 0.6); average trade +0.004%, after fees -0.196%; already passed when the lines appear 47%
+       56% *  35,961 trades, 43.7% won, by distance 44.0%, -0.3 (give or take 0.5); bounced 45.1% (give or take 0.6); average trade +0.005%, after fees -0.195%; already passed when the lines appear 38%
+     61.8%    39,290 trades, 37.8% won, by distance 38.2%, -0.4 (give or take 0.4); bounced 44.7% (give or take 0.5); average trade -0.001%, after fees -0.201%; already passed when the lines appear 31%
+       65% *  40,939 trades, 34.6% won, by distance 35.0%, -0.4 (give or take 0.4); bounced 44.5% (give or take 0.5); average trade -0.008%, after fees -0.208%; already passed when the lines appear 27%
+       70% *  42,969 trades, 29.7% won, by distance 30.0%, -0.3 (give or take 0.4); bounced 44.3% (give or take 0.6); average trade -0.004%, after fees -0.204%; already passed when the lines appear 22%
+     78.6%    45,210 trades, 21.3% won, by distance 21.4%, -0.1 (give or take 0.4); bounced 44.1% (give or take 0.5); average trade -0.001%, after fees -0.201%; already passed when the lines appear 15%
+       85% *  45,729 trades, 14.8% won, by distance 15.0%, -0.2 (give or take 0.3); bounced 44.0% (give or take 0.5); average trade +0.002%, after fees -0.198%; already passed when the lines appear 11%
+    against the lines 3 to 8 points above and below: 23.6%: -0.0 (give or take 0.5), 38.2%: +0.2 (give or take 0.3), 50%: -0.0 (give or take 0.2), 61.8%: -0.1 (give or take 0.2), 78.6%: +0.1 (give or take 0.2)
+  * nobody draws these, except that 65% ends the golden pocket
+
+The trade at 61.8%, chart by chart
+  Bitcoin and Ether, all       :  14,709 trades, 38.3% won, +0.1 (give or take 0.8), average trade -0.004%, after fees -0.204%; against the lines around it -0.2 (give or take 0.3)
+  Bitcoin and Ether, 5 minutes :  10,311 trades, 38.4% won, +0.2 (give or take 0.8), average trade -0.003%, after fees -0.203%; against the lines around it -0.4 (give or take 0.4)
+  Bitcoin and Ether, 15 minutes:   3,322 trades, 39.2% won, +1.0 (give or take 1.5), average trade +0.019%, after fees -0.181%; against the lines around it +0.4 (give or take 0.5)
+  Bitcoin and Ether, 1 hour    :     828 trades, 34.8% won, -3.4 (give or take 3.0), average trade -0.102%, after fees -0.301%; against the lines around it -0.1 (give or take 1.0)
+  Bitcoin and Ether, 4 hours   :     216 trades, 36.1% won, -2.1 (give or take 5.9), average trade +0.126%, after fees -0.074%; against the lines around it +1.2 (give or take 2.3)
+  Bitcoin and Ether, 1 day     :      32 trades, 34.4% won, -3.8 (give or take 16.2), average trade -1.067%, after fees -1.265%; against the lines around it +3.3 (give or take 5.4)
+  Pure chance, all       :  39,290 trades, 37.8% won, -0.4 (give or take 0.4), average trade -0.001%, after fees -0.201%; against the lines around it -0.1 (give or take 0.2)
+  Pure chance, 5 minutes :  27,295 trades, 37.5% won, -0.7 (give or take 0.5), average trade -0.007%, after fees -0.207%; against the lines around it -0.2 (give or take 0.2)
+  Pure chance, 15 minutes:   9,189 trades, 38.5% won, +0.3 (give or take 0.8), average trade +0.005%, after fees -0.194%; against the lines around it +0.2 (give or take 0.4)
+  Pure chance, 1 hour    :   2,176 trades, 38.0% won, -0.2 (give or take 1.6), average trade -0.019%, after fees -0.219%; against the lines around it +0.0 (give or take 0.7)
+  Pure chance, 4 hours   :     556 trades, 38.5% won, +0.3 (give or take 3.4), average trade +0.018%, after fees -0.182%; against the lines around it +0.8 (give or take 1.5)
+  Pure chance, 1 day     :      74 trades, 44.6% won, +6.4 (give or take 12.8), average trade +1.834%, after fees +1.630%; against the lines around it -2.0 (give or take 4.6)
+
+Where the pullbacks ended that turned before 100%
+  Bitcoin and Ether: 30,338, half of them within the first 52%
+    within 1.5 points of a line, as a multiple of the stretches next to it: 23.6%: 0.99 (give or take 0.08), 38.2%: 1.01 (give or take 0.06), 50%: 0.97 (give or take 0.06), 61.8%: 0.96 (give or take 0.06), 78.6%: 0.99 (give or take 0.07), 30%: 1.12 (give or take 0.07), 44%: 1.06 (give or take 0.06), 56%: 1.02 (give or take 0.06), 70%: 0.98 (give or take 0.07), 85%: 1.04 (give or take 0.09)
+    within 3 points of one of the five lines: 38.9%; the same with every line moved down by 6 points: 40.0%
+    of those that came this deep, turned in a zone as wide as the golden pocket: 55.2 to 58.4%: 4.6%, 58.6 to 61.8%: 4.4%, 61.8 to 65%: 4.3%, 65 to 68.2%: 4.3%, 68.2 to 71.4%: 4.2%
+  Pure chance: 85,192, half of them within the first 51%
+    within 1.5 points of a line, as a multiple of the stretches next to it: 23.6%: 1.05 (give or take 0.04), 38.2%: 1.05 (give or take 0.04), 50%: 1.04 (give or take 0.04), 61.8%: 1.02 (give or take 0.04), 78.6%: 1.02 (give or take 0.05), 30%: 1.03 (give or take 0.04), 44%: 1.00 (give or take 0.04), 56%: 1.00 (give or take 0.04), 70%: 0.98 (give or take 0.04), 85%: 0.98 (give or take 0.05)
+    within 3 points of one of the five lines: 38.9%; the same with every line moved down by 6 points: 37.5%
+    of those that came this deep, turned in a zone as wide as the golden pocket: 55.2 to 58.4%: 4.4%, 58.6 to 61.8%: 4.4%, 61.8 to 65%: 4.3%, 65 to 68.2%: 4.1%, 68.2 to 71.4%: 4.1%
+
+With something that confirms the line, all charts together, against the odds by distance
+  Bitcoin and Ether, an order at the line
+    nothing else         61.8%: 14,709 trades, 38.3% won, +0.1 (give or take 0.8); the five lines: 52,594 trades, 40.9% won, +0.3 (give or take 0.6); five lines nobody draws: 59,870 trades, 36.4% won, +0.2 (give or take 0.6)
+    with the trend       61.8%: 6,866 trades, 38.8% won, +0.6 (give or take 1.5); the five lines: 25,738 trades, 44.8% won, +0.8 (give or take 1.3); five lines nobody draws: 27,757 trades, 40.9% won, +0.7 (give or take 1.2)
+    old turning point    61.8%: 2,151 trades, 38.3% won, +0.1 (give or take 2.0); the five lines: 8,036 trades, 42.3% won, -0.2 (give or take 1.2); five lines nobody draws: 8,863 trades, 38.6% won, +0.1 (give or take 1.1)
+    RSI                  61.8%: 3,117 trades, 37.4% won, -0.8 (give or take 1.8); the five lines: 11,313 trades, 31.2% won, -0.4 (give or take 1.4); five lines nobody draws: 15,219 trades, 26.3% won, -0.5 (give or take 1.1)
+    fair value gap       61.8%: 3,370 trades, 39.0% won, +0.8 (give or take 1.9); the five lines: 11,002 trades, 45.4% won, +0.5 (give or take 1.3); five lines nobody draws: 11,006 trades, 43.3% won, -0.0 (give or take 1.1)
+    two or more of them  61.8%: 3,904 trades, 38.7% won, +0.5 (give or take 1.8); the five lines: 14,162 trades, 43.0% won, +0.4 (give or take 1.3); five lines nobody draws: 15,329 trades, 39.1% won, +0.2 (give or take 1.2)
+    none of them         61.8%: 4,005 trades, 37.9% won, -0.3 (give or take 1.9); the five lines: 13,528 trades, 39.3% won, -0.1 (give or take 1.4); five lines nobody draws: 15,322 trades, 35.8% won, +0.3 (give or take 1.3)
+  Bitcoin and Ether, after a candle that turns
+    nothing else         61.8%: 1,399 trades, 54.2% won, +1.0 (give or take 2.6); the five lines: 5,023 trades, 54.1% won, -0.4 (give or take 1.4); five lines nobody draws: 5,499 trades, 50.5% won, -1.0 (give or take 1.5)
+    with the trend       61.8%: 588 trades, 56.0% won, +3.3 (give or take 3.9); the five lines: 2,263 trades, 58.8% won, +1.0 (give or take 2.1); five lines nobody draws: 2,356 trades, 55.0% won, -0.2 (give or take 2.2)
+    old turning point    61.8%: 177 trades, 52.0% won, +1.9 (give or take 7.1); the five lines: 723 trades, 53.4% won, -2.5 (give or take 3.6); five lines nobody draws: 786 trades, 49.0% won, -2.6 (give or take 3.4)
+    RSI                  61.8%: 463 trades, 49.5% won, -0.2 (give or take 4.8); the five lines: 1,637 trades, 42.5% won, -1.5 (give or take 2.4); five lines nobody draws: 1,978 trades, 38.5% won, -2.2 (give or take 2.4)
+    fair value gap       61.8%: 294 trades, 58.8% won, +7.6 (give or take 6.3); the five lines: 963 trades, 59.9% won, +3.0 (give or take 3.3); five lines nobody draws: 975 trades, 55.6% won, -0.2 (give or take 3.4)
+    two or more of them  61.8%: 381 trades, 55.1% won, +5.3 (give or take 5.6); the five lines: 1,423 trades, 54.0% won, +0.8 (give or take 2.7); five lines nobody draws: 1,523 trades, 48.1% won, -1.9 (give or take 2.8)
+    none of them         61.8%: 359 trades, 54.9% won, -1.5 (give or take 5.0); the five lines: 1,151 trades, 56.8% won, -1.3 (give or take 3.4); five lines nobody draws: 1,235 trades, 55.5% won, -1.0 (give or take 2.9)
+  Pure chance, an order at the line
+    nothing else         61.8%: 39,290 trades, 37.8% won, -0.4 (give or take 0.4); the five lines: 144,471 trades, 40.7% won, -0.2 (give or take 0.3); five lines nobody draws: 164,155 trades, 36.0% won, -0.2 (give or take 0.3)
+    with the trend       61.8%: 18,058 trades, 38.1% won, -0.1 (give or take 0.8); the five lines: 74,027 trades, 46.4% won, +0.2 (give or take 0.6); five lines nobody draws: 77,636 trades, 42.6% won, +0.3 (give or take 0.6)
+    old turning point    61.8%: 6,276 trades, 38.8% won, +0.6 (give or take 1.3); the five lines: 23,851 trades, 43.5% won, +0.2 (give or take 0.7); five lines nobody draws: 26,609 trades, 39.0% won, -0.2 (give or take 0.6)
+    RSI                  61.8%: 8,349 trades, 38.4% won, +0.2 (give or take 1.1); the five lines: 31,672 trades, 32.1% won, +0.2 (give or take 0.7); five lines nobody draws: 43,129 trades, 26.9% won, +0.1 (give or take 0.6)
+    fair value gap       61.8%: 10,790 trades, 37.2% won, -1.0 (give or take 1.0); the five lines: 35,791 trades, 43.5% won, -0.2 (give or take 0.6); five lines nobody draws: 35,895 trades, 42.0% won, +0.1 (give or take 0.6)
+    two or more of them  61.8%: 11,694 trades, 38.4% won, +0.2 (give or take 0.9); the five lines: 44,960 trades, 43.7% won, +0.3 (give or take 0.6); five lines nobody draws: 48,764 trades, 40.1% won, +0.4 (give or take 0.6)
+    none of them         61.8%: 10,241 trades, 37.3% won, -0.9 (give or take 1.1); the five lines: 33,491 trades, 35.7% won, -1.0 (give or take 0.8); five lines nobody draws: 39,348 trades, 31.8% won, -0.8 (give or take 0.7)
+  Pure chance, after a candle that turns
+    nothing else         61.8%: 5,240 trades, 50.4% won, -0.2 (give or take 1.2); the five lines: 19,097 trades, 52.9% won, +0.1 (give or take 0.8); five lines nobody draws: 21,483 trades, 49.1% won, +0.3 (give or take 0.7)
+    with the trend       61.8%: 2,246 trades, 51.6% won, +0.7 (give or take 1.8); the five lines: 9,254 trades, 58.3% won, +0.4 (give or take 1.1); five lines nobody draws: 9,491 trades, 55.3% won, +0.7 (give or take 1.2)
+    old turning point    61.8%: 817 trades, 48.7% won, -0.1 (give or take 3.1); the five lines: 3,190 trades, 55.2% won, +1.1 (give or take 1.6); five lines nobody draws: 3,468 trades, 49.0% won, -0.8 (give or take 1.6)
+    RSI                  61.8%: 1,394 trades, 47.5% won, +1.3 (give or take 2.7); the five lines: 5,507 trades, 42.1% won, +1.0 (give or take 1.4); five lines nobody draws: 7,576 trades, 37.5% won, +0.6 (give or take 1.1)
+    fair value gap       61.8%: 1,452 trades, 49.4% won, -1.0 (give or take 2.3); the five lines: 4,760 trades, 55.3% won, +0.5 (give or take 1.4); five lines nobody draws: 4,806 trades, 53.6% won, +0.3 (give or take 1.4)
+    two or more of them  61.8%: 1,613 trades, 49.8% won, +1.2 (give or take 2.4); the five lines: 6,285 trades, 53.6% won, +0.9 (give or take 1.2); five lines nobody draws: 6,950 trades, 48.7% won, +0.2 (give or take 1.3)
+    none of them         61.8%: 1,345 trades, 50.2% won, -2.4 (give or take 2.9); the five lines: 4,122 trades, 51.3% won, -1.6 (give or take 1.6); five lines nobody draws: 4,561 trades, 50.0% won, -0.6 (give or take 1.6)
+
+Other stops and targets, all charts together
+  Bitcoin and Ether: in at 38.2%, stop at 50%, target at 0%: 7,554 trades, 23.6% won, by distance 23.6%, -0.0 (give or take 1.1), average -0.019%, after fees -0.219%
+  Bitcoin and Ether: in at 38.2%, stop at 50%, target at -27.2%: 7,550 trades, 15.7% won, by distance 15.3%, +0.5 (give or take 0.8), average -0.017%, after fees -0.217%
+  Bitcoin and Ether: in at 38.2%, stop at 50%, target at -61.8%: 7,550 trades, 10.9% won, by distance 10.6%, +0.3 (give or take 0.8), average -0.016%, after fees -0.216%
+  Bitcoin and Ether: in at 38.2%, stop at 100%, target at 0%: 7,549 trades, 62.0% won, by distance 61.8%, +0.2 (give or take 1.3), average -0.030%, after fees -0.230%
+  Bitcoin and Ether: in at 38.2%, stop at 100%, target at -27.2%: 7,538 trades, 49.9% won, by distance 48.6%, +1.4 (give or take 1.3), average +0.010%, after fees -0.190%
+  Bitcoin and Ether: in at 38.2%, stop at 100%, target at -61.8%: 7,537 trades, 39.3% won, by distance 38.2%, +1.1 (give or take 1.3), average +0.022%, after fees -0.178%
+  Bitcoin and Ether: in at 50%, stop at 61.8%, target at 0%: 11,884 trades, 18.8% won, by distance 19.1%, -0.3 (give or take 0.8), average -0.009%, after fees -0.209%
+  Bitcoin and Ether: in at 50%, stop at 61.8%, target at -27.2%: 11,883 trades, 13.4% won, by distance 13.3%, +0.1 (give or take 0.7), average +0.003%, after fees -0.197%
+  Bitcoin and Ether: in at 50%, stop at 61.8%, target at -61.8%: 11,883 trades, 9.6% won, by distance 9.5%, +0.1 (give or take 0.6), average +0.008%, after fees -0.192%
+  Bitcoin and Ether: in at 50%, stop at 100%, target at 0%: 11,876 trades, 50.3% won, by distance 50.0%, +0.3 (give or take 0.9), average -0.007%, after fees -0.207%
+  Bitcoin and Ether: in at 50%, stop at 100%, target at -27.2%: 11,873 trades, 40.6% won, by distance 39.3%, +1.3 (give or take 1.0), average +0.023%, after fees -0.177%
+  Bitcoin and Ether: in at 50%, stop at 100%, target at -61.8%: 11,873 trades, 32.3% won, by distance 30.9%, +1.4 (give or take 1.0), average +0.043%, after fees -0.157%
+  Bitcoin and Ether: in at 61.8%, stop at 78.6%, target at 0%: 14,717 trades, 21.0% won, by distance 21.4%, -0.3 (give or take 0.8), average +0.003%, after fees -0.197%
+  Bitcoin and Ether: in at 61.8%, stop at 78.6%, target at -27.2%: 14,716 trades, 15.8% won, by distance 15.9%, -0.1 (give or take 0.7), average +0.005%, after fees -0.195%
+  Bitcoin and Ether: in at 61.8%, stop at 78.6%, target at -61.8%: 14,716 trades, 12.1% won, by distance 12.0%, +0.1 (give or take 0.6), average +0.002%, after fees -0.198%
+  Bitcoin and Ether: in at 61.8%, stop at 100%, target at 0%: 14,709 trades, 38.3% won, by distance 38.2%, +0.1 (give or take 0.8), average -0.004%, after fees -0.204%
+  Bitcoin and Ether: in at 61.8%, stop at 100%, target at -27.2%: 14,706 trades, 31.0% won, by distance 30.0%, +1.0 (give or take 0.8), average +0.019%, after fees -0.181%
+  Bitcoin and Ether: in at 61.8%, stop at 100%, target at -61.8%: 14,706 trades, 24.8% won, by distance 23.6%, +1.2 (give or take 0.8), average +0.032%, after fees -0.168%
+  Bitcoin and Ether: in at 78.6%, stop at 100%, target at 0%: 16,330 trades, 21.8% won, by distance 21.4%, +0.4 (give or take 0.6), average -0.011%, after fees -0.210%
+  Bitcoin and Ether: in at 78.6%, stop at 100%, target at -27.2%: 16,328 trades, 17.8% won, by distance 16.8%, +1.0 (give or take 0.6), average +0.011%, after fees -0.189%
+  Bitcoin and Ether: in at 78.6%, stop at 100%, target at -61.8%: 16,327 trades, 14.1% won, by distance 13.2%, +0.9 (give or take 0.6), average +0.023%, after fees -0.177%
+  Pure chance: in at 38.2%, stop at 50%, target at 0%: 21,080 trades, 23.1% won, by distance 23.6%, -0.5 (give or take 0.6), average -0.008%, after fees -0.207%
+  Pure chance: in at 38.2%, stop at 50%, target at -27.2%: 21,080 trades, 15.0% won, by distance 15.3%, -0.3 (give or take 0.6), average -0.008%, after fees -0.208%
+  Pure chance: in at 38.2%, stop at 50%, target at -61.8%: 21,079 trades, 10.5% won, by distance 10.6%, -0.1 (give or take 0.5), average -0.009%, after fees -0.209%
+  Pure chance: in at 38.2%, stop at 100%, target at 0%: 21,066 trades, 61.6% won, by distance 61.8%, -0.2 (give or take 0.6), average +0.003%, after fees -0.196%
+  Pure chance: in at 38.2%, stop at 100%, target at -27.2%: 21,061 trades, 48.5% won, by distance 48.6%, -0.1 (give or take 0.7), average +0.000%, after fees -0.200%
+  Pure chance: in at 38.2%, stop at 100%, target at -61.8%: 21,050 trades, 38.2% won, by distance 38.2%, +0.0 (give or take 0.8), average +0.003%, after fees -0.197%
+  Pure chance: in at 50%, stop at 61.8%, target at 0%: 31,558 trades, 18.9% won, by distance 19.1%, -0.2 (give or take 0.4), average +0.002%, after fees -0.198%
+  Pure chance: in at 50%, stop at 61.8%, target at -27.2%: 31,558 trades, 13.2% won, by distance 13.3%, -0.1 (give or take 0.4), average +0.003%, after fees -0.197%
+  Pure chance: in at 50%, stop at 61.8%, target at -61.8%: 31,556 trades, 9.4% won, by distance 9.5%, -0.2 (give or take 0.3), average -0.001%, after fees -0.200%
+  Pure chance: in at 50%, stop at 100%, target at 0%: 31,544 trades, 49.7% won, by distance 50.0%, -0.3 (give or take 0.5), average +0.004%, after fees -0.196%
+  Pure chance: in at 50%, stop at 100%, target at -27.2%: 31,537 trades, 39.1% won, by distance 39.3%, -0.2 (give or take 0.6), average +0.004%, after fees -0.196%
+  Pure chance: in at 50%, stop at 100%, target at -61.8%: 31,527 trades, 30.8% won, by distance 30.9%, -0.1 (give or take 0.6), average +0.002%, after fees -0.198%
+  Pure chance: in at 61.8%, stop at 78.6%, target at 0%: 39,298 trades, 20.8% won, by distance 21.4%, -0.6 (give or take 0.4), average -0.005%, after fees -0.205%
+  Pure chance: in at 61.8%, stop at 78.6%, target at -27.2%: 39,295 trades, 15.4% won, by distance 15.9%, -0.5 (give or take 0.3), average -0.010%, after fees -0.209%
+  Pure chance: in at 61.8%, stop at 78.6%, target at -61.8%: 39,290 trades, 11.8% won, by distance 12.0%, -0.2 (give or take 0.3), average -0.003%, after fees -0.203%
+  Pure chance: in at 61.8%, stop at 100%, target at 0%: 39,290 trades, 37.8% won, by distance 38.2%, -0.4 (give or take 0.4), average -0.001%, after fees -0.201%
+  Pure chance: in at 61.8%, stop at 100%, target at -27.2%: 39,283 trades, 29.8% won, by distance 30.0%, -0.3 (give or take 0.4), average -0.004%, after fees -0.204%
+  Pure chance: in at 61.8%, stop at 100%, target at -61.8%: 39,274 trades, 23.6% won, by distance 23.6%, -0.0 (give or take 0.4), average +0.001%, after fees -0.198%
+  Pure chance: in at 78.6%, stop at 100%, target at 0%: 45,210 trades, 21.3% won, by distance 21.4%, -0.1 (give or take 0.4), average -0.001%, after fees -0.201%
+  Pure chance: in at 78.6%, stop at 100%, target at -27.2%: 45,207 trades, 16.8% won, by distance 16.8%, -0.0 (give or take 0.4), average +0.000%, after fees -0.200%
+  Pure chance: in at 78.6%, stop at 100%, target at -61.8%: 45,204 trades, 13.3% won, by distance 13.2%, +0.1 (give or take 0.3), average -0.001%, after fees -0.201%
+
+Targets beyond the old high or low: how often the price got there before it fell back to where the pullback had ended
+  Bitcoin and Ether: 110%: 82.7% of 29,784, by distance 82.1%; moves that ended within 2 points of it: 0.98 times as many as next to it
+  Bitcoin and Ether: 120%: 70.5% of 29,784, by distance 70.2%; moves that ended within 2 points of it: 0.95 times as many as next to it
+  Bitcoin and Ether: 127.2%: 64.1% of 29,784, by distance 63.7%; moves that ended within 2 points of it: 1.01 times as many as next to it
+  Bitcoin and Ether: 135%: 58.3% of 29,784, by distance 58.0%; moves that ended within 2 points of it: 1.07 times as many as next to it
+  Bitcoin and Ether: 141.4%: 54.5% of 29,784, by distance 54.1%; moves that ended within 2 points of it: 0.90 times as many as next to it
+  Bitcoin and Ether: 150%: 50.1% of 29,784, by distance 49.6%; moves that ended within 2 points of it: 1.09 times as many as next to it
+  Bitcoin and Ether: 161.8%: 45.0% of 29,784, by distance 44.6%; moves that ended within 2 points of it: 1.14 times as many as next to it
+  Bitcoin and Ether: 175%: 40.2% of 29,784, by distance 40.1%; moves that ended within 2 points of it: 0.96 times as many as next to it
+  Bitcoin and Ether: 200%: 33.8% of 29,784, by distance 33.7%; moves that ended within 2 points of it: 1.12 times as many as next to it
+  Bitcoin and Ether: 230%: 28.5% of 29,784, by distance 28.3%; moves that ended within 2 points of it: 1.03 times as many as next to it
+  Bitcoin and Ether: 261.8%: 24.3% of 29,784, by distance 24.2%; moves that ended within 2 points of it: 1.04 times as many as next to it
+  Bitcoin and Ether: 300%: 20.6% of 29,784, by distance 20.6%; moves that ended within 2 points of it: 0.82 times as many as next to it
+  Pure chance: 110%: 79.6% of 82,772, by distance 81.2%; moves that ended within 2 points of it: 0.96 times as many as next to it
+  Pure chance: 120%: 67.7% of 82,772, by distance 69.2%; moves that ended within 2 points of it: 1.01 times as many as next to it
+  Pure chance: 127.2%: 61.2% of 82,772, by distance 62.7%; moves that ended within 2 points of it: 0.94 times as many as next to it
+  Pure chance: 135%: 55.5% of 82,772, by distance 57.0%; moves that ended within 2 points of it: 0.96 times as many as next to it
+  Pure chance: 141.4%: 51.6% of 82,772, by distance 53.1%; moves that ended within 2 points of it: 1.01 times as many as next to it
+  Pure chance: 150%: 47.1% of 82,772, by distance 48.6%; moves that ended within 2 points of it: 0.98 times as many as next to it
+  Pure chance: 161.8%: 42.1% of 82,772, by distance 43.6%; moves that ended within 2 points of it: 0.95 times as many as next to it
+  Pure chance: 175%: 37.7% of 82,772, by distance 39.2%; moves that ended within 2 points of it: 1.00 times as many as next to it
+  Pure chance: 200%: 31.4% of 82,772, by distance 32.9%; moves that ended within 2 points of it: 0.93 times as many as next to it
+  Pure chance: 230%: 25.9% of 82,772, by distance 27.6%; moves that ended within 2 points of it: 1.03 times as many as next to it
+  Pure chance: 261.8%: 21.9% of 82,772, by distance 23.6%; moves that ended within 2 points of it: 1.01 times as many as next to it
+  Pure chance: 300%: 18.3% of 82,772, by distance 20.1%; moves that ended within 2 points of it: 0.90 times as many as next to it
+
+Other settings of the drawing, the trade at 61.8%
+  Bitcoin and Ether: 68 settings with 30 trades or more; 8 won more often than luck explains, 3 less often; 15 made money after fees
+  Pure chance: 70 settings with 30 trades or more; 0 won more often than luck explains, 9 less often; 13 made money after fees
