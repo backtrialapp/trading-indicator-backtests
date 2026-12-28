@@ -1,0 +1,291 @@
+Bots started on every day, 0.1% per order. In brackets: where 95 of 100 made-up histories lie
+  Bitcoin    Usual bot    30 days, all      : 694 bots, 70.7% in profit (chance 62.0%, 45% to 80%), grid profit above zero 100.0%; result -0.38% (chance -0.67%, -3.4% to 1.9%), worst -29.9%; grid profit 2.25%; first buy kept 0.72%, trades added -1.10% (chance -0.60%, -2.2% to 0.8%); holding 1.55%, 53.3% in profit, beaten by 64.3%; outside 21.3% of the time, 41.1% at the end; moves 0.0
+  Bitcoin    Usual bot    30 days, same bots: 359 bots, 78.6% in profit (chance 62.7%, 37% to 85%), grid profit above zero 100.0%; result 1.86% (chance -0.49%, -4.9% to 2.7%), worst -13.7%; grid profit 2.52%; first buy kept 2.39%, trades added -0.53% (chance -0.60%, -2.8% to 1.2%); holding 5.16%, 58.2% in profit, beaten by 58.2%; outside 19.5% of the time, 35.4% at the end; moves 0.0
+  Bitcoin    Usual bot    90 days, all      : 634 bots, 53.2% in profit (chance 62.6%, 33% to 91%), grid profit above zero 100.0%; result -2.66% (chance -1.28%, -10.3% to 6.0%), worst -36.0%; grid profit 4.38%; first buy kept -0.18%, trades added -2.48% (chance -1.26%, -6.5% to 3.3%); holding -0.38%, 43.1% in profit, beaten by 64.2%; outside 47.8% of the time, 76.0% at the end; moves 0.0
+  Bitcoin    Usual bot    90 days, same bots: 359 bots, 72.4% in profit (chance 64.9%, 23% to 98%), grid profit above zero 100.0%; result 1.53% (chance -0.68%, -13.2% to 7.1%), worst -20.6%; grid profit 5.16%; first buy kept 2.86%, trades added -1.33% (chance -1.20%, -9.5% to 4.9%); holding 6.17%, 56.3% in profit, beaten by 54.6%; outside 42.0% of the time, 68.5% at the end; moves 0.0
+  Bitcoin    Usual bot   180 days, all      : 544 bots, 52.9% in profit (chance 59.7%, 14% to 100%), grid profit above zero 100.0%; result -4.49% (chance -2.40%, -23.0% to 10.9%), worst -43.8%; grid profit 6.72%; first buy kept -1.62%, trades added -2.86% (chance -2.05%, -13.3% to 7.1%); holding -3.51%, 47.4% in profit, beaten by 66.0%; outside 59.9% of the time, 87.5% at the end; moves 0.0
+  Bitcoin    Usual bot   180 days, same bots: 359 bots, 63.2% in profit (chance 62.0%, 4% to 100%), grid profit above zero 100.0%; result -0.51% (chance -1.61%, -25.6% to 13.3%), worst -38.3%; grid profit 7.53%; first buy kept 1.33%, trades added -1.84% (chance -1.96%, -15.5% to 9.1%); holding 2.87%, 59.6% in profit, beaten by 57.1%; outside 57.1% of the time, 88.9% at the end; moves 0.0
+  Bitcoin    Usual bot   365 days, all      : 359 bots, 35.4% in profit (chance 57.1%, 0% to 100%), grid profit above zero 100.0%; result -9.02% (chance -3.56%, -48.7% to 20.9%), worst -43.7%; grid profit 10.67%; first buy kept -7.38%, trades added -1.64% (chance -3.14%, -31.3% to 15.3%); holding -15.91%, 12.5% in profit, beaten by 90.3%; outside 70.2% of the time, 84.1% at the end; moves 0.0
+  Bitcoin    Usual bot   365 days, same bots: 359 bots, 35.4% in profit (chance 57.1%, 0% to 100%), grid profit above zero 100.0%; result -9.02% (chance -3.56%, -48.7% to 20.9%), worst -43.7%; grid profit 10.67%; first buy kept -7.38%, trades added -1.64% (chance -3.14%, -31.3% to 15.3%); holding -15.91%, 12.5% in profit, beaten by 90.3%; outside 70.2% of the time, 84.1% at the end; moves 0.0
+  Bitcoin    Wide bot     30 days, all      : 694 bots, 61.8% in profit (chance 55.3%, 39% to 73%), grid profit above zero 99.7%; result 0.40% (chance -0.15%, -2.4% to 2.3%), worst -24.4%; grid profit 1.37%; first buy kept 0.69%, trades added -0.29% (chance -0.08%, -1.0% to 0.6%); holding 1.55%, 53.3% in profit, beaten by 55.0%; outside 1.3% of the time, 4.6% at the end; moves 0.0
+  Bitcoin    Wide bot     30 days, same bots: 359 bots, 67.7% in profit (chance 56.3%, 31% to 81%), grid profit above zero 100.0%; result 2.19% (chance 0.05%, -3.8% to 3.1%), worst -9.9%; grid profit 1.52%; first buy kept 2.29%, trades added -0.10% (chance -0.06%, -1.4% to 0.8%); holding 5.16%, 58.2% in profit, beaten by 50.4%; outside 2.3% of the time, 8.4% at the end; moves 0.0
+  Bitcoin    Wide bot     90 days, all      : 634 bots, 51.7% in profit (chance 59.6%, 31% to 89%), grid profit above zero 100.0%; result -0.30% (chance -0.17%, -8.4% to 7.0%), worst -29.4%; grid profit 3.69%; first buy kept -0.17%, trades added -0.13% (chance -0.15%, -4.4% to 2.5%); holding -0.38%, 43.1% in profit, beaten by 63.6%; outside 5.5% of the time, 11.7% at the end; moves 0.0
+  Bitcoin    Wide bot     90 days, same bots: 359 bots, 69.6% in profit (chance 61.9%, 19% to 96%), grid profit above zero 100.0%; result 2.84% (chance 0.41%, -11.5% to 7.8%), worst -16.0%; grid profit 3.94%; first buy kept 2.74%, trades added 0.10% (chance -0.09%, -5.7% to 3.4%); holding 6.17%, 56.3% in profit, beaten by 53.5%; outside 8.5% of the time, 15.3% at the end; moves 0.0
+  Bitcoin    Wide bot    180 days, all      : 544 bots, 53.1% in profit (chance 59.9%, 15% to 100%), grid profit above zero 100.0%; result -1.24% (chance -0.69%, -20.5% to 13.0%), worst -37.2%; grid profit 6.46%; first buy kept -1.56%, trades added 0.31% (chance -0.36%, -10.7% to 6.0%); holding -3.51%, 47.4% in profit, beaten by 65.8%; outside 14.1% of the time, 31.6% at the end; moves 0.0
+  Bitcoin    Wide bot    180 days, same bots: 359 bots, 63.0% in profit (chance 62.0%, 2% to 100%), grid profit above zero 100.0%; result 2.01% (chance 0.02%, -20.6% to 12.9%), worst -35.0%; grid profit 6.84%; first buy kept 1.27%, trades added 0.74% (chance -0.31%, -12.5% to 6.9%); holding 2.87%, 59.6% in profit, beaten by 57.1%; outside 15.2% of the time, 33.1% at the end; moves 0.0
+  Bitcoin    Wide bot    365 days, all      : 359 bots, 47.4% in profit (chance 60.5%, 0% to 100%), grid profit above zero 100.0%; result -5.20% (chance -1.20%, -45.2% to 20.1%), worst -38.6%; grid profit 10.77%; first buy kept -7.07%, trades added 1.86% (chance -0.81%, -25.4% to 14.1%); holding -15.91%, 12.5% in profit, beaten by 90.3%; outside 29.1% of the time, 40.4% at the end; moves 0.0
+  Bitcoin    Wide bot    365 days, same bots: 359 bots, 47.4% in profit (chance 60.5%, 0% to 100%), grid profit above zero 100.0%; result -5.20% (chance -1.20%, -45.2% to 20.1%), worst -38.6%; grid profit 10.77%; first buy kept -7.07%, trades added 1.86% (chance -0.81%, -25.4% to 14.1%); holding -15.91%, 12.5% in profit, beaten by 90.3%; outside 29.1% of the time, 40.4% at the end; moves 0.0
+  Bitcoin    7-day bot    30 days, all      : 694 bots, 69.2% in profit (chance 59.5%, 43% to 79%), grid profit above zero 97.7%; result -1.46% (chance -1.71%, -4.6% to 1.1%), worst -29.2%; grid profit 1.73%; first buy kept 0.48%, trades added -1.93% (chance -1.65%, -3.0% to -0.2%); holding 1.55%, 53.3% in profit, beaten by 62.4%; outside 50.5% of the time, 63.8% at the end; moves 0.0
+  Bitcoin    7-day bot    30 days, same bots: 359 bots, 76.6% in profit (chance 60.5%, 35% to 85%), grid profit above zero 97.5%; result 0.77% (chance -1.54%, -6.1% to 2.2%), worst -15.8%; grid profit 1.88%; first buy kept 1.91%, trades added -1.14% (chance -1.68%, -3.7% to 0.2%); holding 5.16%, 58.2% in profit, beaten by 56.0%; outside 51.0% of the time, 62.7% at the end; moves 0.0
+  Bitcoin    7-day bot    90 days, all      : 634 bots, 49.1% in profit (chance 58.5%, 25% to 88%), grid profit above zero 98.4%; result -4.69% (chance -3.13%, -12.3% to 4.3%), worst -38.1%; grid profit 3.05%; first buy kept -0.33%, trades added -4.36% (chance -3.12%, -8.0% to 1.0%); holding -0.38%, 43.1% in profit, beaten by 60.1%; outside 70.8% of the time, 94.5% at the end; moves 0.0
+  Bitcoin    7-day bot    90 days, same bots: 359 bots, 65.7% in profit (chance 60.7%, 15% to 96%), grid profit above zero 97.5%; result -0.88% (chance -2.59%, -14.6% to 5.5%), worst -26.5%; grid profit 3.44%; first buy kept 2.10%, trades added -2.97% (chance -3.10%, -10.4% to 2.3%); holding 6.17%, 56.3% in profit, beaten by 48.2%; outside 69.6% of the time, 94.2% at the end; moves 0.0
+  Bitcoin    7-day bot   180 days, all      : 544 bots, 51.7% in profit (chance 55.6%, 10% to 99%), grid profit above zero 98.3%; result -7.43% (chance -5.00%, -25.9% to 8.5%), worst -43.3%; grid profit 4.44%; first buy kept -1.93%, trades added -5.49% (chance -4.58%, -13.6% to 3.5%); holding -3.51%, 47.4% in profit, beaten by 60.8%; outside 79.5% of the time, 94.9% at the end; moves 0.0
+  Bitcoin    7-day bot   180 days, same bots: 359 bots, 62.1% in profit (chance 57.8%, 2% to 100%), grid profit above zero 97.5%; result -3.75% (chance -4.39%, -28.0% to 9.3%), worst -42.5%; grid profit 4.86%; first buy kept 0.76%, trades added -4.51% (chance -4.68%, -15.9% to 4.7%); holding 2.87%, 59.6% in profit, beaten by 51.0%; outside 79.0% of the time, 95.0% at the end; moves 0.0
+  Bitcoin    7-day bot   365 days, all      : 359 bots, 31.5% in profit (chance 52.4%, 0% to 100%), grid profit above zero 97.5%; result -13.24% (chance -7.43%, -50.3% to 15.7%), worst -45.3%; grid profit 6.71%; first buy kept -6.91%, trades added -6.33% (chance -6.77%, -32.3% to 10.1%); holding -15.91%, 12.5% in profit, beaten by 88.9%; outside 86.0% of the time, 93.9% at the end; moves 0.0
+  Bitcoin    7-day bot   365 days, same bots: 359 bots, 31.5% in profit (chance 52.4%, 0% to 100%), grid profit above zero 97.5%; result -13.24% (chance -7.43%, -50.3% to 15.7%), worst -45.3%; grid profit 6.71%; first buy kept -6.91%, trades added -6.33% (chance -6.77%, -32.3% to 10.1%); holding -15.91%, 12.5% in profit, beaten by 88.9%; outside 86.0% of the time, 93.9% at the end; moves 0.0
+  Bitcoin    Moving bot   30 days, all      : 694 bots, 57.9% in profit (chance 48.2%, 32% to 65%), grid profit above zero 100.0%; result -0.49% (chance -1.06%, -3.8% to 1.3%), worst -26.8%; grid profit 3.28%; first buy kept 0.72%, trades added -1.21% (chance -0.99%, -2.0% to -0.2%); holding 1.55%, 53.3% in profit, beaten by 51.0%; outside 0.0% of the time, 0.0% at the end; moves 1.5 OUTSIDE CHANCE: grid_profit
+  Bitcoin    Moving bot   30 days, same bots: 359 bots, 63.8% in profit (chance 49.0%, 27% to 71%), grid profit above zero 100.0%; result 1.63% (chance -0.88%, -4.7% to 2.6%), worst -14.9%; grid profit 3.51%; first buy kept 2.39%, trades added -0.76% (chance -0.99%, -2.2% to 0.3%); holding 5.16%, 58.2% in profit, beaten by 44.8%; outside 0.0% of the time, 0.0% at the end; moves 1.4
+  Bitcoin    Moving bot   90 days, all      : 634 bots, 38.3% in profit (chance 40.9%, 12% to 76%), grid profit above zero 100.0%; result -3.86% (chance -3.05%, -11.0% to 4.8%), worst -31.6%; grid profit 9.55%; first buy kept -0.18%, trades added -3.68% (chance -3.03%, -5.8% to -0.2%); holding -0.38%, 43.1% in profit, beaten by 49.5%; outside 0.0% of the time, 0.0% at the end; moves 4.9
+  Bitcoin    Moving bot   90 days, same bots: 359 bots, 51.8% in profit (chance 42.8%, 6% to 81%), grid profit above zero 100.0%; result -0.22% (chance -2.53%, -13.0% to 7.3%), worst -23.2%; grid profit 10.08%; first buy kept 2.86%, trades added -3.08% (chance -3.06%, -6.5% to 0.6%); holding 6.17%, 56.3% in profit, beaten by 37.3%; outside 0.0% of the time, 0.0% at the end; moves 4.8
+  Bitcoin    Moving bot  180 days, all      : 544 bots, 32.0% in profit (chance 34.4%, 0% to 82%), grid profit above zero 100.0%; result -8.75% (chance -6.38%, -22.4% to 11.5%), worst -38.1%; grid profit 18.24%; first buy kept -1.62%, trades added -7.13% (chance -6.03%, -11.4% to 0.1%); holding -3.51%, 47.4% in profit, beaten by 47.1%; outside 0.0% of the time, 0.0% at the end; moves 9.8
+  Bitcoin    Moving bot  180 days, same bots: 359 bots, 40.7% in profit (chance 35.6%, 0% to 88%), grid profit above zero 100.0%; result -5.64% (chance -5.70%, -22.9% to 14.6%), worst -38.1%; grid profit 18.83%; first buy kept 1.33%, trades added -6.98% (chance -6.05%, -12.2% to 1.7%); holding 2.87%, 59.6% in profit, beaten by 37.6%; outside 0.0% of the time, 0.0% at the end; moves 9.7
+  Bitcoin    Moving bot  365 days, all      : 359 bots, 9.5% in profit (chance 27.2%, 0% to 98%), grid profit above zero 100.0%; result -20.83% (chance -12.23%, -43.0% to 27.1%), worst -41.0%; grid profit 34.05%; first buy kept -7.38%, trades added -13.45% (chance -11.82%, -23.6% to 1.4%); holding -15.91%, 12.5% in profit, beaten by 40.9%; outside 0.0% of the time, 0.0% at the end; moves 19.2
+  Bitcoin    Moving bot  365 days, same bots: 359 bots, 9.5% in profit (chance 27.2%, 0% to 98%), grid profit above zero 100.0%; result -20.83% (chance -12.23%, -43.0% to 27.1%), worst -41.0%; grid profit 34.05%; first buy kept -7.38%, trades added -13.45% (chance -11.82%, -23.6% to 1.4%); holding -15.91%, 12.5% in profit, beaten by 40.9%; outside 0.0% of the time, 0.0% at the end; moves 19.2
+  Ether      Usual bot    30 days, all      : 694 bots, 63.8% in profit (chance 62.4%, 47% to 79%), grid profit above zero 100.0%; result -2.51% (chance -1.01%, -5.0% to 2.5%), worst -41.5%; grid profit 3.26%; first buy kept 1.07%, trades added -3.59% (chance -0.97%, -3.5% to 1.0%); holding 2.32%, 50.0% in profit, beaten by 62.8%; outside 38.3% of the time, 62.0% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit, trades_added
+  Ether      Usual bot    30 days, same bots: 359 bots, 65.5% in profit (chance 63.1%, 38% to 83%), grid profit above zero 100.0%; result -1.41% (chance -0.90%, -7.2% to 4.0%), worst -29.2%; grid profit 3.51%; first buy kept 3.18%, trades added -4.59% (chance -1.04%, -4.4% to 1.8%); holding 6.85%, 50.1% in profit, beaten by 60.2%; outside 43.1% of the time, 68.8% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit, trades_added, better_than_first_buy
+  Ether      Usual bot    90 days, all      : 634 bots, 46.5% in profit (chance 60.5%, 32% to 86%), grid profit above zero 100.0%; result -9.06% (chance -1.79%, -12.6% to 8.6%), worst -54.4%; grid profit 5.23%; first buy kept 1.24%, trades added -10.30% (chance -1.85%, -10.8% to 4.8%); holding 2.67%, 41.6% in profit, beaten by 64.7%; outside 67.2% of the time, 90.5% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit, better_than_first_buy
+  Ether      Usual bot    90 days, same bots: 359 bots, 61.0% in profit (chance 61.7%, 25% to 94%), grid profit above zero 100.0%; result -7.22% (chance -1.19%, -19.2% to 11.4%), worst -54.4%; grid profit 5.58%; first buy kept 6.01%, trades added -13.22% (chance -1.78%, -13.9% to 7.1%); holding 12.96%, 53.8% in profit, beaten by 51.3%; outside 71.0% of the time, 89.4% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit, better_than_first_buy
+  Ether      Usual bot   180 days, all      : 544 bots, 46.5% in profit (chance 57.0%, 15% to 97%), grid profit above zero 100.0%; result -11.21% (chance -2.99%, -26.5% to 16.8%), worst -54.6%; grid profit 7.48%; first buy kept 1.46%, trades added -12.67% (chance -2.47%, -20.4% to 11.1%); holding 3.15%, 40.8% in profit, beaten by 62.3%; outside 78.3% of the time, 92.8% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit
+  Ether      Usual bot   180 days, same bots: 359 bots, 53.8% in profit (chance 58.7%, 8% to 100%), grid profit above zero 100.0%; result -7.40% (chance -1.98%, -33.2% to 18.8%), worst -54.6%; grid profit 7.82%; first buy kept 7.48%, trades added -14.88% (chance -2.06%, -26.5% to 13.9%); holding 16.15%, 49.6% in profit, beaten by 53.8%; outside 80.8% of the time, 93.9% at the end; moves 0.0
+  Ether      Usual bot   365 days, all      : 359 bots, 57.1% in profit (chance 53.6%, 0% to 100%), grid profit above zero 100.0%; result -2.65% (chance -3.91%, -54.7% to 32.2%), worst -52.3%; grid profit 15.02%; first buy kept -5.10%, trades added 2.45% (chance -2.69%, -58.7% to 22.7%); holding -11.01%, 28.1% in profit, beaten by 81.1%; outside 82.5% of the time, 84.1% at the end; moves 0.0
+  Ether      Usual bot   365 days, same bots: 359 bots, 57.1% in profit (chance 53.6%, 0% to 100%), grid profit above zero 100.0%; result -2.65% (chance -3.91%, -54.7% to 32.2%), worst -52.3%; grid profit 15.02%; first buy kept -5.10%, trades added 2.45% (chance -2.69%, -58.7% to 22.7%); holding -11.01%, 28.1% in profit, beaten by 81.1%; outside 82.5% of the time, 84.1% at the end; moves 0.0
+  Ether      Wide bot     30 days, all      : 694 bots, 60.2% in profit (chance 57.2%, 41% to 74%), grid profit above zero 100.0%; result -0.51% (chance -0.17%, -3.7% to 3.4%), worst -37.8%; grid profit 2.62%; first buy kept 1.03%, trades added -1.54% (chance -0.14%, -1.8% to 1.1%); holding 2.32%, 50.0% in profit, beaten by 57.1%; outside 7.3% of the time, 18.7% at the end; moves 0.0
+  Ether      Wide bot     30 days, same bots: 359 bots, 60.7% in profit (chance 58.5%, 35% to 79%), grid profit above zero 100.0%; result 0.99% (chance 0.01%, -5.7% to 4.7%), worst -20.7%; grid profit 3.07%; first buy kept 3.04%, trades added -2.05% (chance -0.13%, -2.5% to 1.6%); holding 6.85%, 50.1% in profit, beaten by 58.2%; outside 9.2% of the time, 24.2% at the end; moves 0.0
+  Ether      Wide bot     90 days, all      : 634 bots, 47.5% in profit (chance 61.1%, 34% to 88%), grid profit above zero 100.0%; result -4.69% (chance -0.13%, -10.1% to 9.2%), worst -47.5%; grid profit 5.66%; first buy kept 1.19%, trades added -5.88% (chance -0.19%, -7.5% to 4.7%); holding 2.67%, 41.6% in profit, beaten by 66.1%; outside 29.2% of the time, 50.0% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit, better_than_first_buy, time_outside, gone_with_5x
+  Ether      Wide bot     90 days, same bots: 359 bots, 63.0% in profit (chance 62.9%, 27% to 94%), grid profit above zero 100.0%; result -2.80% (chance 0.52%, -15.7% to 11.3%), worst -47.5%; grid profit 6.30%; first buy kept 5.75%, trades added -8.55% (chance -0.04%, -10.1% to 6.3%); holding 12.96%, 53.8% in profit, beaten by 54.0%; outside 38.2% of the time, 63.2% at the end; moves 0.0 OUTSIDE CHANCE: better_than_first_buy, time_outside
+  Ether      Wide bot    180 days, all      : 544 bots, 49.4% in profit (chance 60.0%, 18% to 99%), grid profit above zero 100.0%; result -5.52% (chance -0.58%, -23.0% to 17.4%), worst -49.7%; grid profit 9.28%; first buy kept 1.40%, trades added -6.92% (chance -0.09%, -16.3% to 11.3%); holding 3.15%, 40.8% in profit, beaten by 65.8%; outside 43.0% of the time, 58.3% at the end; moves 0.0
+  Ether      Wide bot    180 days, same bots: 359 bots, 57.9% in profit (chance 61.7%, 10% to 100%), grid profit above zero 100.0%; result -1.41% (chance 0.39%, -28.9% to 19.2%), worst -49.7%; grid profit 10.00%; first buy kept 7.17%, trades added -8.58% (chance 0.31%, -21.9% to 14.1%); holding 16.15%, 49.6% in profit, beaten by 57.9%; outside 49.2% of the time, 56.3% at the end; moves 0.0
+  Ether      Wide bot    365 days, all      : 359 bots, 66.3% in profit (chance 57.3%, 0% to 100%), grid profit above zero 100.0%; result 5.05% (chance -0.67%, -52.1% to 33.3%), worst -50.0%; grid profit 19.25%; first buy kept -4.89%, trades added 9.94% (chance 0.50%, -50.1% to 23.7%); holding -11.01%, 28.1% in profit, beaten by 82.5%; outside 50.1% of the time, 45.7% at the end; moves 0.0
+  Ether      Wide bot    365 days, same bots: 359 bots, 66.3% in profit (chance 57.3%, 0% to 100%), grid profit above zero 100.0%; result 5.05% (chance -0.67%, -52.1% to 33.3%), worst -50.0%; grid profit 19.25%; first buy kept -4.89%, trades added 9.94% (chance 0.50%, -50.1% to 23.7%); holding -11.01%, 28.1% in profit, beaten by 82.5%; outside 50.1% of the time, 45.7% at the end; moves 0.0
+  Ether      7-day bot    30 days, all      : 694 bots, 61.4% in profit (chance 60.1%, 45% to 77%), grid profit above zero 99.3%; result -3.44% (chance -1.68%, -5.6% to 1.9%), worst -39.7%; grid profit 2.68%; first buy kept 0.60%, trades added -4.05% (chance -1.66%, -3.7% to 0.1%); holding 2.32%, 50.0% in profit, beaten by 61.2%; outside 53.1% of the time, 73.6% at the end; moves 0.0 OUTSIDE CHANCE: trades_added
+  Ether      7-day bot    30 days, same bots: 359 bots, 63.2% in profit (chance 60.9%, 37% to 79%), grid profit above zero 99.4%; result -2.37% (chance -1.53%, -8.5% to 3.4%), worst -30.8%; grid profit 2.83%; first buy kept 2.32%, trades added -4.69% (chance -1.72%, -4.7% to 1.1%); holding 6.85%, 50.1% in profit, beaten by 59.3%; outside 55.9% of the time, 75.8% at the end; moves 0.0
+  Ether      7-day bot    90 days, all      : 634 bots, 46.1% in profit (chance 58.4%, 30% to 86%), grid profit above zero 99.8%; result -9.94% (chance -2.93%, -14.3% to 7.6%), worst -52.4%; grid profit 4.35%; first buy kept 1.28%, trades added -11.21% (chance -3.02%, -10.3% to 2.9%); holding 2.67%, 41.6% in profit, beaten by 65.1%; outside 74.9% of the time, 91.3% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit, trades_added, better_than_first_buy
+  Ether      7-day bot    90 days, same bots: 359 bots, 60.4% in profit (chance 59.9%, 21% to 92%), grid profit above zero 100.0%; result -7.98% (chance -2.29%, -20.6% to 10.9%), worst -52.4%; grid profit 4.59%; first buy kept 5.42%, trades added -13.41% (chance -2.93%, -13.6% to 6.0%); holding 12.96%, 53.8% in profit, beaten by 52.1%; outside 77.5% of the time, 90.0% at the end; moves 0.0 OUTSIDE CHANCE: better_than_first_buy
+  Ether      7-day bot   180 days, all      : 544 bots, 46.7% in profit (chance 54.9%, 12% to 97%), grid profit above zero 100.0%; result -12.32% (chance -4.47%, -27.9% to 14.9%), worst -53.8%; grid profit 6.20%; first buy kept 2.72%, trades added -15.04% (chance -4.02%, -21.1% to 9.8%); holding 3.15%, 40.8% in profit, beaten by 61.8%; outside 82.8% of the time, 95.2% at the end; moves 0.0
+  Ether      7-day bot   180 days, same bots: 359 bots, 54.6% in profit (chance 56.5%, 4% to 100%), grid profit above zero 100.0%; result -8.34% (chance -3.57%, -34.6% to 17.3%), worst -53.8%; grid profit 6.47%; first buy kept 9.18%, trades added -17.52% (chance -3.77%, -26.1% to 11.7%); holding 16.15%, 49.6% in profit, beaten by 52.9%; outside 84.6% of the time, 95.5% at the end; moves 0.0
+  Ether      7-day bot   365 days, all      : 359 bots, 52.9% in profit (chance 51.8%, 0% to 100%), grid profit above zero 100.0%; result -4.91% (chance -6.09%, -56.7% to 30.0%), worst -47.9%; grid profit 12.47%; first buy kept -4.09%, trades added -0.82% (chance -4.90%, -60.8% to 18.9%); holding -11.01%, 28.1% in profit, beaten by 81.3%; outside 86.3% of the time, 88.0% at the end; moves 0.0
+  Ether      7-day bot   365 days, same bots: 359 bots, 52.9% in profit (chance 51.8%, 0% to 100%), grid profit above zero 100.0%; result -4.91% (chance -6.09%, -56.7% to 30.0%), worst -47.9%; grid profit 12.47%; first buy kept -4.09%, trades added -0.82% (chance -4.90%, -60.8% to 18.9%); holding -11.01%, 28.1% in profit, beaten by 81.3%; outside 86.3% of the time, 88.0% at the end; moves 0.0
+  Ether      Moving bot   30 days, all      : 694 bots, 41.8% in profit (chance 43.5%, 27% to 60%), grid profit above zero 100.0%; result -3.40% (chance -1.98%, -5.6% to 1.9%), worst -29.4%; grid profit 6.53%; first buy kept 1.07%, trades added -4.47% (chance -1.94%, -3.3% to -0.5%); holding 2.32%, 50.0% in profit, beaten by 36.3%; outside 0.0% of the time, 0.0% at the end; moves 3.8 OUTSIDE CHANCE: trades_added, better_than_first_buy, time_outside, gone_with_5x
+  Ether      Moving bot   30 days, same bots: 359 bots, 40.4% in profit (chance 44.0%, 23% to 67%), grid profit above zero 100.0%; result -2.48% (chance -1.91%, -7.5% to 3.3%), worst -29.4%; grid profit 7.61%; first buy kept 3.18%, trades added -5.65% (chance -2.06%, -4.1% to -0.3%); holding 6.85%, 50.1% in profit, beaten by 29.8%; outside 0.1% of the time, 0.0% at the end; moves 4.4 OUTSIDE CHANCE: trades_added, better_than_first_buy, time_outside
+  Ether      Moving bot   90 days, all      : 634 bots, 29.7% in profit (chance 35.4%, 11% to 64%), grid profit above zero 100.0%; result -10.97% (chance -5.67%, -15.7% to 6.0%), worst -45.1%; grid profit 18.82%; first buy kept 1.24%, trades added -12.20% (chance -5.73%, -9.8% to -1.5%); holding 2.67%, 41.6% in profit, beaten by 43.5%; outside 0.0% of the time, 0.0% at the end; moves 11.3 OUTSIDE CHANCE: trades_added, better_than_first_buy, gone_with_5x
+  Ether      Moving bot   90 days, same bots: 359 bots, 38.7% in profit (chance 35.7%, 6% to 71%), grid profit above zero 100.0%; result -8.92% (chance -5.57%, -20.1% to 9.8%), worst -45.1%; grid profit 21.81%; first buy kept 6.01%, trades added -14.93% (chance -6.16%, -12.0% to -0.7%); holding 12.96%, 53.8% in profit, beaten by 29.2%; outside 0.1% of the time, 0.0% at the end; moves 13.0 OUTSIDE CHANCE: trades_added, better_than_first_buy, gone_with_3x
+  Ether      Moving bot  180 days, all      : 544 bots, 17.6% in profit (chance 27.9%, 0% to 72%), grid profit above zero 100.0%; result -19.49% (chance -11.65%, -31.9% to 16.3%), worst -53.6%; grid profit 35.93%; first buy kept 1.46%, trades added -20.95% (chance -11.13%, -19.9% to -2.9%); holding 3.15%, 40.8% in profit, beaten by 33.6%; outside 0.0% of the time, 0.0% at the end; moves 22.2 OUTSIDE CHANCE: trades_added
+  Ether      Moving bot  180 days, same bots: 359 bots, 24.5% in profit (chance 28.3%, 0% to 77%), grid profit above zero 100.0%; result -16.66% (chance -11.59%, -36.6% to 16.3%), worst -53.6%; grid profit 40.29%; first buy kept 7.48%, trades added -24.14% (chance -11.68%, -22.4% to -0.1%); holding 16.15%, 49.6% in profit, beaten by 19.5%; outside 0.0% of the time, 0.0% at the end; moves 24.3 OUTSIDE CHANCE: trades_added
+  Ether      Moving bot  365 days, all      : 359 bots, 0.0% in profit (chance 18.1%, 0% to 88%), grid profit above zero 100.0%; result -37.18% (chance -22.33%, -54.9% to 34.1%), worst -56.5%; grid profit 68.33%; first buy kept -5.10%, trades added -32.07% (chance -21.11%, -41.9% to -2.1%); holding -11.01%, 28.1% in profit, beaten by 10.6%; outside 0.0% of the time, 0.0% at the end; moves 44.3
+  Ether      Moving bot  365 days, same bots: 359 bots, 0.0% in profit (chance 18.1%, 0% to 88%), grid profit above zero 100.0%; result -37.18% (chance -22.33%, -54.9% to 34.1%), worst -56.5%; grid profit 68.33%; first buy kept -5.10%, trades added -32.07% (chance -21.11%, -41.9% to -2.1%); holding -11.01%, 28.1% in profit, beaten by 10.6%; outside 0.0% of the time, 0.0% at the end; moves 44.3
+  Both coins Usual bot    30 days, all      : 1388 bots, 67.3% in profit (chance 62.2%, 48% to 80%), grid profit above zero 100.0%; result -1.45% (chance -0.84%, -4.1% to 2.1%), worst -41.5%; grid profit 2.75%; first buy kept 0.90%, trades added -2.34% (chance -0.79%, -2.7% to 0.8%); holding 1.93%, 51.7% in profit, beaten by 63.5%; outside 29.8% of the time, 51.5% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit
+  Both coins Usual bot    30 days, same bots: 718 bots, 72.0% in profit (chance 62.9%, 41% to 84%), grid profit above zero 100.0%; result 0.23% (chance -0.70%, -6.0% to 3.1%), worst -29.2%; grid profit 3.01%; first buy kept 2.78%, trades added -2.56% (chance -0.82%, -3.2% to 1.1%); holding 6.01%, 54.2% in profit, beaten by 59.2%; outside 31.3% of the time, 52.1% at the end; moves 0.0
+  Both coins Usual bot    90 days, all      : 1268 bots, 49.8% in profit (chance 61.6%, 34% to 87%), grid profit above zero 100.0%; result -5.86% (chance -1.54%, -10.0% to 7.2%), worst -54.4%; grid profit 4.81%; first buy kept 0.53%, trades added -6.39% (chance -1.55%, -8.1% to 3.1%); holding 1.14%, 42.4% in profit, beaten by 64.4%; outside 57.5% of the time, 83.3% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit, better_than_first_buy
+  Both coins Usual bot    90 days, same bots: 718 bots, 66.7% in profit (chance 63.3%, 28% to 93%), grid profit above zero 100.0%; result -2.84% (chance -0.94%, -15.2% to 8.8%), worst -54.4%; grid profit 5.37%; first buy kept 4.43%, trades added -7.28% (chance -1.49%, -10.5% to 5.1%); holding 9.56%, 55.0% in profit, beaten by 52.9%; outside 56.5% of the time, 79.0% at the end; moves 0.0
+  Both coins Usual bot   180 days, all      : 1088 bots, 49.7% in profit (chance 58.4%, 19% to 98%), grid profit above zero 100.0%; result -7.85% (chance -2.69%, -23.7% to 13.3%), worst -54.6%; grid profit 7.10%; first buy kept -0.08%, trades added -7.77% (chance -2.26%, -15.8% to 7.6%); holding -0.18%, 44.1% in profit, beaten by 64.2%; outside 69.1% of the time, 90.2% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit
+  Both coins Usual bot   180 days, same bots: 718 bots, 58.5% in profit (chance 60.4%, 12% to 100%), grid profit above zero 100.0%; result -3.95% (chance -1.80%, -28.1% to 14.4%), worst -54.6%; grid profit 7.67%; first buy kept 4.41%, trades added -8.36% (chance -2.01%, -19.4% to 10.0%); holding 9.51%, 54.6% in profit, beaten by 55.4%; outside 68.9% of the time, 91.4% at the end; moves 0.0
+  Both coins Usual bot   365 days, all      : 718 bots, 46.2% in profit (chance 55.4%, 0% to 100%), grid profit above zero 100.0%; result -5.84% (chance -3.73%, -47.0% to 23.9%), worst -52.3%; grid profit 12.84%; first buy kept -6.24%, trades added 0.40% (chance -2.92%, -47.5% to 17.6%); holding -13.46%, 20.3% in profit, beaten by 85.7%; outside 76.4% of the time, 84.1% at the end; moves 0.0
+  Both coins Usual bot   365 days, same bots: 718 bots, 46.2% in profit (chance 55.4%, 0% to 100%), grid profit above zero 100.0%; result -5.84% (chance -3.73%, -47.0% to 23.9%), worst -52.3%; grid profit 12.84%; first buy kept -6.24%, trades added 0.40% (chance -2.92%, -47.5% to 17.6%); holding -13.46%, 20.3% in profit, beaten by 85.7%; outside 76.4% of the time, 84.1% at the end; moves 0.0
+  Both coins Wide bot     30 days, all      : 1388 bots, 61.0% in profit (chance 56.2%, 41% to 73%), grid profit above zero 99.9%; result -0.05% (chance -0.16%, -2.8% to 2.6%), worst -37.8%; grid profit 2.00%; first buy kept 0.86%, trades added -0.91% (chance -0.11%, -1.3% to 0.8%); holding 1.93%, 51.7% in profit, beaten by 56.1%; outside 4.3% of the time, 11.7% at the end; moves 0.0
+  Both coins Wide bot     30 days, same bots: 718 bots, 64.2% in profit (chance 57.4%, 34% to 79%), grid profit above zero 100.0%; result 1.59% (chance 0.03%, -4.7% to 3.7%), worst -20.7%; grid profit 2.29%; first buy kept 2.67%, trades added -1.08% (chance -0.10%, -1.7% to 1.0%); holding 6.01%, 54.2% in profit, beaten by 54.3%; outside 5.8% of the time, 16.3% at the end; moves 0.0
+  Both coins Wide bot     90 days, all      : 1268 bots, 49.6% in profit (chance 60.3%, 33% to 88%), grid profit above zero 100.0%; result -2.50% (chance -0.15%, -7.9% to 8.1%), worst -47.5%; grid profit 4.68%; first buy kept 0.51%, trades added -3.00% (chance -0.17%, -5.3% to 3.1%); holding 1.14%, 42.4% in profit, beaten by 64.8%; outside 17.3% of the time, 30.8% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit
+  Both coins Wide bot     90 days, same bots: 718 bots, 66.3% in profit (chance 62.4%, 26% to 90%), grid profit above zero 100.0%; result 0.02% (chance 0.47%, -11.8% to 9.5%), worst -47.5%; grid profit 5.12%; first buy kept 4.25%, trades added -4.23% (chance -0.06%, -7.2% to 4.1%); holding 9.56%, 55.0% in profit, beaten by 53.8%; outside 23.3% of the time, 39.3% at the end; moves 0.0
+  Both coins Wide bot    180 days, all      : 1088 bots, 51.3% in profit (chance 60.0%, 19% to 98%), grid profit above zero 100.0%; result -3.38% (chance -0.64%, -19.8% to 15.4%), worst -49.7%; grid profit 7.87%; first buy kept -0.08%, trades added -3.30% (chance -0.22%, -12.5% to 7.8%); holding -0.18%, 44.1% in profit, beaten by 65.8%; outside 28.6% of the time, 44.9% at the end; moves 0.0
+  Both coins Wide bot    180 days, same bots: 718 bots, 60.4% in profit (chance 61.9%, 13% to 100%), grid profit above zero 100.0%; result 0.30% (chance 0.21%, -23.3% to 16.0%), worst -49.7%; grid profit 8.42%; first buy kept 4.22%, trades added -3.92% (chance 0.00%, -15.6% to 9.0%); holding 9.51%, 54.6% in profit, beaten by 57.5%; outside 32.2% of the time, 44.7% at the end; moves 0.0
+  Both coins Wide bot    365 days, all      : 718 bots, 56.8% in profit (chance 58.9%, 0% to 100%), grid profit above zero 100.0%; result -0.08% (chance -0.94%, -44.3% to 25.2%), worst -50.0%; grid profit 15.01%; first buy kept -5.98%, trades added 5.90% (chance -0.15%, -40.4% to 17.5%); holding -13.46%, 20.3% in profit, beaten by 86.4%; outside 39.6% of the time, 43.0% at the end; moves 0.0
+  Both coins Wide bot    365 days, same bots: 718 bots, 56.8% in profit (chance 58.9%, 0% to 100%), grid profit above zero 100.0%; result -0.08% (chance -0.94%, -44.3% to 25.2%), worst -50.0%; grid profit 15.01%; first buy kept -5.98%, trades added 5.90% (chance -0.15%, -40.4% to 17.5%); holding -13.46%, 20.3% in profit, beaten by 86.4%; outside 39.6% of the time, 43.0% at the end; moves 0.0
+  Both coins 7-day bot    30 days, all      : 1388 bots, 65.3% in profit (chance 59.8%, 45% to 76%), grid profit above zero 98.5%; result -2.45% (chance -1.70%, -5.1% to 1.5%), worst -39.7%; grid profit 2.20%; first buy kept 0.54%, trades added -2.99% (chance -1.66%, -3.4% to -0.1%); holding 1.93%, 51.7% in profit, beaten by 61.8%; outside 51.8% of the time, 68.7% at the end; moves 0.0
+  Both coins 7-day bot    30 days, same bots: 718 bots, 69.9% in profit (chance 60.7%, 37% to 83%), grid profit above zero 98.5%; result -0.80% (chance -1.54%, -7.2% to 2.2%), worst -30.8%; grid profit 2.36%; first buy kept 2.11%, trades added -2.91% (chance -1.70%, -4.1% to 0.4%); holding 6.01%, 54.2% in profit, beaten by 57.7%; outside 53.4% of the time, 69.2% at the end; moves 0.0
+  Both coins 7-day bot    90 days, all      : 1268 bots, 47.6% in profit (chance 58.5%, 30% to 86%), grid profit above zero 99.1%; result -7.31% (chance -3.03%, -11.8% to 6.3%), worst -52.4%; grid profit 3.70%; first buy kept 0.47%, trades added -7.79% (chance -3.07%, -8.7% to 1.0%); holding 1.14%, 42.4% in profit, beaten by 62.6%; outside 72.9% of the time, 92.9% at the end; moves 0.0 OUTSIDE CHANCE: grid_profit, better_than_first_buy, outside_at_end
+  Both coins 7-day bot    90 days, same bots: 718 bots, 63.1% in profit (chance 60.3%, 24% to 91%), grid profit above zero 98.7%; result -4.43% (chance -2.44%, -16.4% to 7.2%), worst -52.4%; grid profit 4.02%; first buy kept 3.76%, trades added -8.19% (chance -3.02%, -10.6% to 2.9%); holding 9.56%, 55.0% in profit, beaten by 50.1%; outside 73.6% of the time, 92.1% at the end; moves 0.0
+  Both coins 7-day bot   180 days, all      : 1088 bots, 49.2% in profit (chance 55.3%, 14% to 97%), grid profit above zero 99.2%; result -9.87% (chance -4.74%, -25.7% to 11.5%), worst -53.8%; grid profit 5.32%; first buy kept 0.39%, trades added -10.27% (chance -4.30%, -16.1% to 5.1%); holding -0.18%, 44.1% in profit, beaten by 61.3%; outside 81.2% of the time, 95.0% at the end; moves 0.0
+  Both coins 7-day bot   180 days, same bots: 718 bots, 58.4% in profit (chance 57.2%, 9% to 100%), grid profit above zero 98.7%; result -6.04% (chance -3.98%, -30.0% to 12.0%), worst -53.8%; grid profit 5.67%; first buy kept 4.97%, trades added -11.01% (chance -4.22%, -20.9% to 6.2%); holding 9.51%, 54.6% in profit, beaten by 51.9%; outside 81.8% of the time, 95.3% at the end; moves 0.0
+  Both coins 7-day bot   365 days, all      : 718 bots, 42.2% in profit (chance 52.1%, 0% to 100%), grid profit above zero 98.7%; result -9.07% (chance -6.76%, -49.1% to 20.8%), worst -47.9%; grid profit 9.59%; first buy kept -5.50%, trades added -3.58% (chance -5.84%, -45.9% to 12.1%); holding -13.46%, 20.3% in profit, beaten by 85.1%; outside 86.2% of the time, 90.9% at the end; moves 0.0
+  Both coins 7-day bot   365 days, same bots: 718 bots, 42.2% in profit (chance 52.1%, 0% to 100%), grid profit above zero 98.7%; result -9.07% (chance -6.76%, -49.1% to 20.8%), worst -47.9%; grid profit 9.59%; first buy kept -5.50%, trades added -3.58% (chance -5.84%, -45.9% to 12.1%); holding -13.46%, 20.3% in profit, beaten by 85.1%; outside 86.2% of the time, 90.9% at the end; moves 0.0
+  Both coins Moving bot   30 days, all      : 1388 bots, 49.9% in profit (chance 45.9%, 31% to 62%), grid profit above zero 100.0%; result -1.95% (chance -1.52%, -4.7% to 1.5%), worst -29.4%; grid profit 4.91%; first buy kept 0.90%, trades added -2.84% (chance -1.47%, -2.5% to -0.5%); holding 1.93%, 51.7% in profit, beaten by 43.7%; outside 0.0% of the time, 0.0% at the end; moves 2.6 OUTSIDE CHANCE: trades_added, gone_with_5x
+  Both coins Moving bot   30 days, same bots: 718 bots, 52.1% in profit (chance 46.5%, 26% to 67%), grid profit above zero 100.0%; result -0.42% (chance -1.40%, -6.3% to 2.9%), worst -29.4%; grid profit 5.56%; first buy kept 2.78%, trades added -3.21% (chance -1.53%, -3.0% to -0.2%); holding 6.01%, 54.2% in profit, beaten by 37.3%; outside 0.0% of the time, 0.0% at the end; moves 2.9 OUTSIDE CHANCE: trades_added
+  Both coins Moving bot   90 days, all      : 1268 bots, 34.0% in profit (chance 38.2%, 14% to 69%), grid profit above zero 100.0%; result -7.41% (chance -4.36%, -13.1% to 5.2%), worst -45.1%; grid profit 14.19%; first buy kept 0.53%, trades added -7.94% (chance -4.38%, -7.4% to -1.4%); holding 1.14%, 42.4% in profit, beaten by 46.5%; outside 0.0% of the time, 0.0% at the end; moves 8.1 OUTSIDE CHANCE: trades_added
+  Both coins Moving bot   90 days, same bots: 718 bots, 45.3% in profit (chance 39.2%, 11% to 74%), grid profit above zero 100.0%; result -4.57% (chance -4.05%, -14.6% to 8.5%), worst -45.1%; grid profit 15.95%; first buy kept 4.43%, trades added -9.01% (chance -4.61%, -8.6% to -0.3%); holding 9.56%, 55.0% in profit, beaten by 33.3%; outside 0.0% of the time, 0.0% at the end; moves 8.9 OUTSIDE CHANCE: trades_added
+  Both coins Moving bot  180 days, all      : 1088 bots, 24.8% in profit (chance 31.1%, 3% to 79%), grid profit above zero 100.0%; result -14.12% (chance -9.01%, -26.1% to 12.3%), worst -53.6%; grid profit 27.08%; first buy kept -0.08%, trades added -14.04% (chance -8.58%, -15.1% to -2.4%); holding -0.18%, 44.1% in profit, beaten by 40.3%; outside 0.0% of the time, 0.0% at the end; moves 16.0
+  Both coins Moving bot  180 days, same bots: 718 bots, 32.6% in profit (chance 32.0%, 0% to 85%), grid profit above zero 100.0%; result -11.15% (chance -8.64%, -29.0% to 15.8%), worst -53.6%; grid profit 29.56%; first buy kept 4.41%, trades added -15.56% (chance -8.86%, -16.2% to -1.5%); holding 9.51%, 54.6% in profit, beaten by 28.6%; outside 0.0% of the time, 0.0% at the end; moves 17.0
+  Both coins Moving bot  365 days, all      : 718 bots, 4.7% in profit (chance 22.6%, 0% to 93%), grid profit above zero 100.0%; result -29.00% (chance -17.28%, -47.5% to 28.5%), worst -56.5%; grid profit 51.19%; first buy kept -6.24%, trades added -22.76% (chance -16.46%, -32.1% to -2.9%); holding -13.46%, 20.3% in profit, beaten by 25.8%; outside 0.0% of the time, 0.0% at the end; moves 31.7
+  Both coins Moving bot  365 days, same bots: 718 bots, 4.7% in profit (chance 22.6%, 0% to 93%), grid profit above zero 100.0%; result -29.00% (chance -17.28%, -47.5% to 28.5%), worst -56.5%; grid profit 51.19%; first buy kept -6.24%, trades added -22.76% (chance -16.46%, -32.1% to -2.9%); holding -13.46%, 20.3% in profit, beaten by 25.8%; outside 0.0% of the time, 0.0% at the end; moves 31.7
+
+Bots of 90 days by what the coin did in the same days
+  Usual bot   coin fell by more than 10%  636 bots, 5.0% in profit, result -17.7%, holding -24.8%, first buy -11.5%, grid profit 4.8%
+  Usual bot   coin between                211 bots, 84.8% in profit, result 5.3%, holding 0.2%, first buy 0.1%, grid profit 6.0%
+  Usual bot   coin rose by more than 10%  421 bots, 100.0% in profit, result 6.4%, holding 40.8%, first buy 18.9%, grid profit 4.2%
+  Wide bot    coin fell by more than 10%  636 bots, 4.6% in profit, result -13.2%, holding -24.8%, first buy -11.0%, grid profit 4.7%
+  Wide bot    coin between                211 bots, 84.8% in profit, result 4.6%, holding 0.2%, first buy 0.1%, grid profit 4.8%
+  Wide bot    coin rose by more than 10%  421 bots, 100.0% in profit, result 10.1%, holding 40.8%, first buy 18.1%, grid profit 4.6%
+  7-day bot   coin fell by more than 10%  636 bots, 3.9% in profit, result -19.0%, holding -24.8%, first buy -11.2%, grid profit 3.9%
+  7-day bot   coin between                211 bots, 74.4% in profit, result 2.5%, holding 0.2%, first buy -0.1%, grid profit 3.8%
+  7-day bot   coin rose by more than 10%  421 bots, 100.0% in profit, result 5.4%, holding 40.8%, first buy 18.4%, grid profit 3.3%
+  Moving bot  coin fell by more than 10%  636 bots, 0.0% in profit, result -20.6%, holding -24.8%, first buy -11.5%, grid profit 14.1%
+  Moving bot  coin between                211 bots, 26.5% in profit, result -4.4%, holding 0.2%, first buy 0.1%, grid profit 11.6%
+  Moving bot  coin rose by more than 10%  421 bots, 89.1% in profit, result 11.0%, holding 40.8%, first buy 18.9%, grid profit 15.7%
+
+The same bots with borrowed money: share whose money was gone within the time
+  Bitcoin    Usual bot  90 days 2x: 0.0% (chance 0.3%)
+  Bitcoin    Usual bot  90 days 3x: 0.0% (chance 4.7%)
+  Bitcoin    Usual bot  90 days 5x: 18.7% (chance 20.0%)
+  Bitcoin    Usual bot  90 days 10x: 36.2% (chance 43.7%)
+  Bitcoin    Usual bot  365 days 2x: 0.0% (chance 9.8%)
+  Bitcoin    Usual bot  365 days 3x: 37.0% (chance 28.0%)
+  Bitcoin    Usual bot  365 days 5x: 61.3% (chance 46.5%)
+  Bitcoin    Usual bot  365 days 10x: 82.2% (chance 65.8%)
+  Bitcoin    Wide bot   90 days 2x: 0.0% (chance 0.1%)
+  Bitcoin    Wide bot   90 days 3x: 0.0% (chance 2.7%)
+  Bitcoin    Wide bot   90 days 5x: 4.7% (chance 12.8%)
+  Bitcoin    Wide bot   90 days 10x: 31.8% (chance 36.2%)
+  Bitcoin    Wide bot   365 days 2x: 0.0% (chance 7.0%)
+  Bitcoin    Wide bot   365 days 3x: 29.0% (chance 23.1%)
+  Bitcoin    Wide bot   365 days 5x: 47.1% (chance 41.2%)
+  Bitcoin    Wide bot   365 days 10x: 81.6% (chance 61.3%)
+  Bitcoin    7-day bot  90 days 2x: 0.0% (chance 0.4%)
+  Bitcoin    7-day bot  90 days 3x: 0.0% (chance 5.6%)
+  Bitcoin    7-day bot  90 days 5x: 18.4% (chance 23.7%)
+  Bitcoin    7-day bot  90 days 10x: 43.2% (chance 49.6%)
+  Bitcoin    7-day bot  365 days 2x: 1.9% (chance 11.9%)
+  Bitcoin    7-day bot  365 days 3x: 47.1% (chance 32.0%)
+  Bitcoin    7-day bot  365 days 5x: 63.8% (chance 52.3%)
+  Bitcoin    7-day bot  365 days 10x: 86.1% (chance 72.1%)
+  Bitcoin    Moving bot 90 days 2x: 0.0% (chance 0.0%)
+  Bitcoin    Moving bot 90 days 3x: 0.0% (chance 1.3%)
+  Bitcoin    Moving bot 90 days 5x: 18.1% (chance 14.0%)
+  Bitcoin    Moving bot 90 days 10x: 45.1% (chance 48.1%)
+  Bitcoin    Moving bot 365 days 2x: 0.0% (chance 3.8%)
+  Bitcoin    Moving bot 365 days 3x: 40.4% (chance 28.5%)
+  Bitcoin    Moving bot 365 days 5x: 82.2% (chance 59.5%)
+  Bitcoin    Moving bot 365 days 10x: 93.6% (chance 82.2%)
+  Ether      Usual bot  90 days 2x: 8.9% (chance 2.8%)
+  Ether      Usual bot  90 days 3x: 30.6% (chance 16.5%)
+  Ether      Usual bot  90 days 5x: 51.3% (chance 37.7%)
+  Ether      Usual bot  90 days 10x: 64.6% (chance 59.6%)
+  Ether      Usual bot  365 days 2x: 29.8% (chance 21.4%)
+  Ether      Usual bot  365 days 3x: 58.5% (chance 40.9%)
+  Ether      Usual bot  365 days 5x: 85.5% (chance 59.2%)
+  Ether      Usual bot  365 days 10x: 91.4% (chance 76.0%)
+  Ether      Wide bot   90 days 2x: 1.7% (chance 1.8%)
+  Ether      Wide bot   90 days 3x: 24.0% (chance 11.2%)
+  Ether      Wide bot   90 days 5x: 45.4% (chance 30.8%)
+  Ether      Wide bot   90 days 10x: 60.4% (chance 54.0%)
+  Ether      Wide bot   365 days 2x: 22.0% (chance 18.0%)
+  Ether      Wide bot   365 days 3x: 52.1% (chance 36.3%)
+  Ether      Wide bot   365 days 5x: 69.6% (chance 54.2%)
+  Ether      Wide bot   365 days 10x: 88.6% (chance 71.6%)
+  Ether      7-day bot  90 days 2x: 9.7% (chance 3.4%)
+  Ether      7-day bot  90 days 3x: 35.1% (chance 18.1%)
+  Ether      7-day bot  90 days 5x: 52.1% (chance 39.7%)
+  Ether      7-day bot  90 days 10x: 64.1% (chance 61.9%)
+  Ether      7-day bot  365 days 2x: 34.0% (chance 23.5%)
+  Ether      7-day bot  365 days 3x: 69.6% (chance 43.3%)
+  Ether      7-day bot  365 days 5x: 87.2% (chance 61.6%)
+  Ether      7-day bot  365 days 10x: 91.1% (chance 77.9%)
+  Ether      Moving bot 90 days 2x: 0.0% (chance 0.4%)
+  Ether      Moving bot 90 days 3x: 33.7% (chance 9.5%)
+  Ether      Moving bot 90 days 5x: 55.7% (chance 38.4%)
+  Ether      Moving bot 90 days 10x: 74.9% (chance 71.0%)
+  Ether      Moving bot 365 days 2x: 30.6% (chance 23.2%)
+  Ether      Moving bot 365 days 3x: 94.4% (chance 56.5%)
+  Ether      Moving bot 365 days 5x: 100.0% (chance 80.1%)
+  Ether      Moving bot 365 days 10x: 100.0% (chance 91.4%)
+  Both coins Usual bot  90 days 2x: 4.5% (chance 1.6%)
+  Both coins Usual bot  90 days 3x: 15.3% (chance 10.6%)
+  Both coins Usual bot  90 days 5x: 35.0% (chance 28.8%)
+  Both coins Usual bot  90 days 10x: 50.4% (chance 51.7%)
+  Both coins Usual bot  365 days 2x: 14.9% (chance 15.6%)
+  Both coins Usual bot  365 days 3x: 47.8% (chance 34.5%)
+  Both coins Usual bot  365 days 5x: 73.4% (chance 52.8%)
+  Both coins Usual bot  365 days 10x: 86.8% (chance 70.9%)
+  Both coins Wide bot   90 days 2x: 0.8% (chance 0.9%)
+  Both coins Wide bot   90 days 3x: 12.0% (chance 6.9%)
+  Both coins Wide bot   90 days 5x: 25.1% (chance 21.8%)
+  Both coins Wide bot   90 days 10x: 46.1% (chance 45.1%)
+  Both coins Wide bot   365 days 2x: 11.0% (chance 12.5%)
+  Both coins Wide bot   365 days 3x: 40.5% (chance 29.7%)
+  Both coins Wide bot   365 days 5x: 58.4% (chance 47.7%)
+  Both coins Wide bot   365 days 10x: 85.1% (chance 66.5%)
+  Both coins 7-day bot  90 days 2x: 4.9% (chance 1.9%)
+  Both coins 7-day bot  90 days 3x: 17.5% (chance 11.9%)
+  Both coins 7-day bot  90 days 5x: 35.2% (chance 31.7%)
+  Both coins 7-day bot  90 days 10x: 53.6% (chance 55.8%)
+  Both coins 7-day bot  365 days 2x: 18.0% (chance 17.7%)
+  Both coins 7-day bot  365 days 3x: 58.4% (chance 37.6%)
+  Both coins 7-day bot  365 days 5x: 75.5% (chance 56.9%)
+  Both coins 7-day bot  365 days 10x: 88.6% (chance 75.0%)
+  Both coins Moving bot 90 days 2x: 0.0% (chance 0.2%)
+  Both coins Moving bot 90 days 3x: 16.9% (chance 5.4%)
+  Both coins Moving bot 90 days 5x: 36.9% (chance 26.2%)
+  Both coins Moving bot 90 days 10x: 60.0% (chance 59.5%)
+  Both coins Moving bot 365 days 2x: 15.3% (chance 13.5%)
+  Both coins Moving bot 365 days 3x: 67.4% (chance 42.5%)
+  Both coins Moving bot 365 days 5x: 91.1% (chance 69.8%)
+  Both coins Moving bot 365 days 10x: 96.8% (chance 86.8%)
+
+72 settings, bots of 90 days
+  bitcoin result: first year -8.3% to 7.8%, 62 above zero; second year -18.2% to -3.3%, 0 above zero; best of the first: 0.5 10 same distance 7.8%, then -5.2%, place 16
+  bitcoin trades_added: first year -15.3% to 2.3%, 11 above zero; second year -13.8% to 0.1%, 1 above zero; best of the first: 0.5 5 same percentage 2.3%, then -1.0%, place 20
+  ether result: first year -15.8% to 5.7%, 14 above zero; second year -22.6% to -5.0%, 0 above zero; best of the first: 0.5 5 same distance 5.7%, then -7.0%, place 12
+  ether trades_added: first year -26.0% to -0.5%, 0 above zero; second year -17.4% to -0.6%, 0 above zero; best of the first: 0.5 5 same percentage -0.5%, then -2.5%, place 18
+
+Small changes, after a year
+  other bot: range 5% and 10 grids                               44.3% in profit, -6.89%, grid profit 12.79%, trades added -1.42%, holding -13.46%
+  other bot: range 5% and 20 grids                               37.9% in profit, -10.17%, grid profit 9.15%, trades added -4.03%, holding -13.46%
+  other bot: range 5% and 50 grids                               24.9% in profit, -17.45%, grid profit 0.01%, trades added -10.90%, holding -13.46%
+  other bot: range 10% and 10 grids                              49.7% in profit, -3.71%, grid profit 15.04%, trades added 1.85%, holding -13.46%
+  other bot: range 10% and 50 grids                              38.2% in profit, -10.56%, grid profit 7.51%, trades added -4.19%, holding -13.46%
+  other bot: range 20% and 10 grids                              54.9% in profit, -0.12%, grid profit 16.60%, trades added 5.66%, holding -13.46%
+  other bot: range 20% and 20 grids                              53.1% in profit, -2.00%, grid profit 14.89%, trades added 3.74%, holding -13.46%
+  other bot: range 20% and 50 grids                              48.7% in profit, -4.97%, grid profit 11.74%, trades added 1.32%, holding -13.46%
+  other bot: range 30% and 10 grids                              59.2% in profit, 1.62%, grid profit 16.46%, trades added 7.65%, holding -13.46%
+  other bot: range 30% and 20 grids                              56.8% in profit, -0.08%, grid profit 15.01%, trades added 5.90%, holding -13.46%
+  other bot: range 30% and 50 grids                              53.1% in profit, -2.31%, grid profit 12.79%, trades added 3.94%, holding -13.46%
+  other bot: range 50% and 10 grids                              58.1% in profit, 3.09%, grid profit 14.83%, trades added 8.15%, holding -13.46%
+  other bot: range 50% and 20 grids                              56.0% in profit, 2.07%, grid profit 14.22%, trades added 7.88%, holding -13.46%
+  other bot: range 50% and 50 grids                              52.9% in profit, 0.14%, grid profit 12.44%, trades added 6.06%, holding -13.46%
+  usual bot: 0.05% per order                                     49.0% in profit, -4.17%, grid profit 14.45%, trades added 2.03%, holding -13.37%
+  usual bot: 0.02% per order                                     50.7% in profit, -3.17%, grid profit 15.41%, trades added 3.00%, holding -13.32%
+  usual bot: range 9.0%                                          45.0% in profit, -6.45%, grid profit 12.39%, trades added -0.23%, holding -13.46%
+  usual bot: range 9.1%                                          45.1% in profit, -6.38%, grid profit 12.45%, trades added -0.16%, holding -13.46%
+  usual bot: range 9.2%                                          45.5% in profit, -6.31%, grid profit 12.49%, trades added -0.09%, holding -13.46%
+  usual bot: range 9.3%                                          45.3% in profit, -6.27%, grid profit 12.52%, trades added -0.05%, holding -13.46%
+  usual bot: range 9.4%                                          45.3% in profit, -6.21%, grid profit 12.57%, trades added 0.02%, holding -13.46%
+  usual bot: range 9.5%                                          45.5% in profit, -6.14%, grid profit 12.63%, trades added 0.09%, holding -13.46%
+  usual bot: range 9.6%                                          46.0% in profit, -6.08%, grid profit 12.66%, trades added 0.15%, holding -13.46%
+  usual bot: range 9.7%                                          46.1% in profit, -6.02%, grid profit 12.71%, trades added 0.22%, holding -13.46%
+  usual bot: range 9.8%                                          46.2% in profit, -5.96%, grid profit 12.74%, trades added 0.27%, holding -13.46%
+  usual bot: range 9.9%                                          46.5% in profit, -5.90%, grid profit 12.79%, trades added 0.33%, holding -13.46%
+  usual bot: range 10.0%                                         46.2% in profit, -5.84%, grid profit 12.84%, trades added 0.40%, holding -13.46%
+  usual bot: range 10.1%                                         46.5% in profit, -5.77%, grid profit 12.89%, trades added 0.47%, holding -13.46%
+  usual bot: range 10.2%                                         46.9% in profit, -5.72%, grid profit 12.92%, trades added 0.53%, holding -13.46%
+  usual bot: range 10.3%                                         46.9% in profit, -5.65%, grid profit 12.96%, trades added 0.60%, holding -13.46%
+  usual bot: range 10.4%                                         47.1% in profit, -5.59%, grid profit 13.00%, trades added 0.65%, holding -13.46%
+  usual bot: range 10.5%                                         47.2% in profit, -5.55%, grid profit 13.03%, trades added 0.70%, holding -13.46%
+  usual bot: range 10.6%                                         47.2% in profit, -5.50%, grid profit 13.06%, trades added 0.76%, holding -13.46%
+  usual bot: range 10.7%                                         47.4% in profit, -5.44%, grid profit 13.10%, trades added 0.81%, holding -13.46%
+  usual bot: range 10.8%                                         47.4% in profit, -5.38%, grid profit 13.14%, trades added 0.88%, holding -13.46%
+  usual bot: range 10.9%                                         47.8% in profit, -5.33%, grid profit 13.18%, trades added 0.93%, holding -13.46%
+  usual bot: range 11.0%                                         47.6% in profit, -5.28%, grid profit 13.21%, trades added 0.98%, holding -13.46%
+  usual bot: 18 grids                                            47.5% in profit, -5.43%, grid profit 13.27%, trades added 0.74%, holding -13.46%
+  usual bot: 19 grids                                            47.1% in profit, -5.63%, grid profit 13.06%, trades added 0.93%, holding -13.46%
+  usual bot: 21 grids                                            45.7% in profit, -6.02%, grid profit 12.64%, trades added -0.08%, holding -13.46%
+  usual bot: 22 grids                                            45.5% in profit, -6.22%, grid profit 12.43%, trades added 0.08%, holding -13.46%
+  usual bot: 5% down and 15% up                                  42.9% in profit, -6.53%, grid profit 12.86%, trades added 2.97%, holding -13.46%
+  usual bot: 15% down and 5% up                                  49.6% in profit, -4.42%, grid profit 12.63%, trades added -1.54%, holding -13.46%
+  usual bot: lines evenly spaced                                 45.7% in profit, -5.91%, grid profit 12.85%, trades added 1.01%, holding -13.46%
+  usual bot: grids may trade several times in a candle           46.1% in profit, -6.05%, grid profit 12.88%, trades added 0.19%, holding -13.46%
+  usual bot: started at noon                                     45.8% in profit, -5.84%, grid profit 12.85%, trades added 0.45%, holding -13.58%
+  usual bot: prices as the pools gave them                       45.0% in profit, -6.70%, grid profit 11.99%, trades added -0.46%, holding -13.46%
+  usual bot: deep crash                                          46.2% in profit, -5.71%, grid profit 12.90%, trades added 0.53%, holding -13.46%
+  usual bot: deeper crash                                        46.2% in profit, -5.80%, grid profit 12.85%, trades added 0.44%, holding -13.46%
+  usual bot: mild crash                                          46.2% in profit, -5.93%, grid profit 12.80%, trades added 0.31%, holding -13.46%
+  usual bot: sells everything below its range and stops          27.3% in profit, -2.67%, grid profit 4.41%, trades added 3.57%, holding -13.46%
+  wide bot: lines evenly spaced                                  55.2% in profit, -0.68%, grid profit 15.05%, trades added 6.65%, holding -13.46%
+  wide bot: grids may trade several times in a candle            56.8% in profit, -0.11%, grid profit 15.01%, trades added 5.87%, holding -13.46%
+  wide bot: started at noon                                      57.4% in profit, -0.02%, grid profit 15.09%, trades added 6.01%, holding -13.58%
+  wide bot: prices as the pools gave them                        56.5% in profit, -0.42%, grid profit 14.67%, trades added 5.55%, holding -13.46%
+  wide bot: deep crash                                           57.4% in profit, 0.02%, grid profit 15.11%, trades added 6.00%, holding -13.46%
+  wide bot: deeper crash                                         57.4% in profit, -0.10%, grid profit 14.99%, trades added 5.88%, holding -13.46%
+  wide bot: mild crash                                           56.8% in profit, -0.18%, grid profit 14.90%, trades added 5.79%, holding -13.46%
+  wide bot: sells everything below its range and stops           27.9% in profit, -7.34%, grid profit 9.73%, trades added -1.36%, holding -13.46%
+  7-day bot: lines evenly spaced                                 42.3% in profit, -9.13%, grid profit 9.58%, trades added -3.49%, holding -13.46%
+  7-day bot: grids may trade several times in a candle           41.8% in profit, -9.61%, grid profit 9.68%, trades added -4.11%, holding -13.46%
+  7-day bot: started at noon                                     42.6% in profit, -9.13%, grid profit 9.57%, trades added -3.51%, holding -13.58%
+  7-day bot: prices as the pools gave them                       40.9% in profit, -10.13%, grid profit 8.61%, trades added -4.63%, holding -13.46%
+  7-day bot: deep crash                                          42.5% in profit, -8.94%, grid profit 9.62%, trades added -3.44%, holding -13.46%
+  7-day bot: deeper crash                                        42.2% in profit, -9.05%, grid profit 9.58%, trades added -3.55%, holding -13.46%
+  7-day bot: mild crash                                          41.8% in profit, -9.20%, grid profit 9.57%, trades added -3.70%, holding -13.46%
+  7-day bot: sells everything below its range and stops          15.6% in profit, -2.45%, grid profit 2.08%, trades added 3.05%, holding -13.46%
+  moving bot: lines evenly spaced                                4.7% in profit, -28.93%, grid profit 51.62%, trades added -22.01%, holding -13.46%
+  moving bot: grids may trade several times in a candle          4.6% in profit, -29.70%, grid profit 51.07%, trades added -23.46%, holding -13.46%
+  moving bot: started at noon                                    4.7% in profit, -29.15%, grid profit 51.14%, trades added -22.86%, holding -13.58%
+  moving bot: prices as the pools gave them                      4.5% in profit, -31.90%, grid profit 46.41%, trades added -25.66%, holding -13.46%
+  moving bot: deep crash                                         4.7% in profit, -26.98%, grid profit 51.54%, trades added -20.74%, holding -13.46%
+  moving bot: deeper crash                                       4.9% in profit, -26.42%, grid profit 52.42%, trades added -20.18%, holding -13.46%
+  moving bot: mild crash                                         4.9% in profit, -25.99%, grid profit 52.34%, trades added -19.75%, holding -13.46%

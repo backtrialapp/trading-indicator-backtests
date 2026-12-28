@@ -2,7 +2,7 @@
 
 "Keep RSI at 14." "The silver bullet hour wins." "Ask ChatGPT for the best settings." We took advice like this and tested it on real prices.
 
-Here are thirteen tests with everything they need: the programs, the results and the prices. You can run any of them again with one command. Each one was worked out twice, by two separate programs in Python and JavaScript, so that a mistake in one of them shows up. `printed.txt` next to each test holds everything it printed.
+Here are fourteen tests with everything they need: the programs, the results and the prices. You can run any of them again with one command. Each one was worked out twice, by two separate programs in Python and JavaScript, so that a mistake in one of them shows up. `printed.txt` next to each test holds everything it printed.
 
 ![Ten trading indicators on 5-minute charts of Bitcoin and Ether. Bollinger Bands were right 53.6% of the time, RSI 53.2%, the Stochastic 53.1%, Ichimoku 49.2%, MACD 49.1%, the 9 and 21 EMA 49.0%, the golden cross 49.0%, Parabolic SAR 48.9%, Supertrend 48.2% and ADX 47.5%.](images/ten-indicators.png)
 
@@ -25,6 +25,7 @@ Wherever it says "made money", every order cost a fee of 0.1%.
 | [Are DCA bots profitable?](https://backtrial.com/are-dca-bots-profitable) | Mostly not. We started 732 bots with 3Commas' ready-made settings, one on each coin every day for a year. A year after its start, 35% of them were in profit, although every deal they closed was a win. The loss sits in the deal that is still open. We also tried 600 settings: the best one of the first year lost money in the second, on both coins. | [dca-bots](tests/dca-bots) |
 | [Does support and resistance work?](https://backtrial.com/does-support-and-resistance-work) | No better than random lines. When the price came back to an old high or low, it turned there 43.9% of the time. At random lines it was 46.3%. 56% of breakouts were false within five candles, and 57.5% at random lines. None of six ways to trade the lines made money, all charts taken together. | [support-resistance](tests/support-resistance) |
 | [Does Fibonacci retracement work?](https://backtrial.com/does-fibonacci-retracement-work) | No better than any other line. An order at the 61.8% level won 38.3% of 14,709 trades, and pure chance gives 38.2%. The price bounced there in 46.8% of cases, and just as often at 56%, a line nobody draws. We tried 82 levels between 20% and 95%: none beat chance by more than luck explains, and after fees all of them lost money. | [fibonacci](tests/fibonacci) |
+| [Are grid bots profitable?](https://backtrial.com/are-grid-bots-profitable) | Not on average. We started 718 usual bots, 20 grids from 10% below the price to 10% above it, one on each coin every day for a year. A year after its start, every one of them showed a "grid profit", 12.8% on average, but only 46.2% had made money, and the average bot lost 5.8%. Holding the coin lost 13.5%. On made-up prices that move by pure chance, 55.4% of the bots end in profit, so one year can't show whether they are better or worse than chance. | [grid-bots](tests/grid-bots) |
 
 ## Run it yourself
 
@@ -43,7 +44,7 @@ indicators: Which of ten indicators is right most often?
 Everything matches.
 ```
 
-`python3 run.py` lists the tests, and `python3 run.py all` runs them one after the other, which takes ten to fifteen minutes. It needs Python 3.9 or newer. With Node installed, the second program runs too. The test of DCA bots needs Node 20 or newer, because there the first program is in JavaScript.
+`python3 run.py` lists the tests, and `python3 run.py all` runs them one after the other, which takes fifteen to thirty minutes. It needs Python 3.9 or newer. With Node installed, the second program runs too. The tests of DCA bots and grid bots need Node 20 or newer, because there the first program is in JavaScript.
 
 To test your own idea, copy a program from `tests`, put it next to the price files and change the rule.
 

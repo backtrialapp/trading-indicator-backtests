@@ -2,10 +2,10 @@
 
     python3 run.py                 lists the tests
     python3 run.py indicators      runs one
-    python3 run.py all             runs every one, one after the other (ten to fifteen minutes)
+    python3 run.py all             runs every one, one after the other (fifteen to thirty minutes)
 
 Needs Python 3.9 or newer with numpy. If Node is installed too, the second program of each test runs as well.
-dca-bots is the other way round: its first program is in JavaScript, so it needs Node 20 or newer.
+dca-bots and grid-bots are the other way round: their first program is in JavaScript, so they need Node 20 or newer.
 Nothing in this folder is changed: everything happens in a temporary copy.
 """
 import csv
@@ -38,8 +38,10 @@ TESTS = {
     "support-resistance": ("Does support and resistance work, compared with random lines?", CANDLES, ["levels.py", "variants.py"], ["check.mjs"], ["results.csv", "trades.csv", "variants.csv"]),
     "fibonacci": ("Does Fibonacci retracement work, compared with lines nobody draws?", CANDLES, ["fibonacci.py", "touches.py"], ["check.mjs"],
                   ["levels.csv", "ends.csv", "confirmed.csv", "stops.csv", "settings.csv", "targets.csv", "touches.csv"]),
+    "grid-bots": ("Are grid bots profitable, compared with holding and with chance?", CANDLES, ["check.py"], ["grid-bots.mjs"],
+                  ["bots.csv", "chance.csv", "variants.csv", "weather.csv", "settings.csv", "borrowed.csv", "example.csv"]),
 }
-NODE_FIRST = {"dca-bots"}  # here the program in JavaScript makes the results, and the one in Python checks them
+NODE_FIRST = {"dca-bots", "grid-bots"}  # here the program in JavaScript makes the results, and the one in Python checks them
 
 
 def same(ours, theirs):
