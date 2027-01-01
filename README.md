@@ -2,7 +2,7 @@
 
 "Keep RSI at 14." "The silver bullet hour wins." "Ask ChatGPT for the best settings." We took advice like this and tested it on real prices.
 
-Here are fourteen tests with everything they need: the programs, the results and the prices. You can run any of them again with one command. Each one was worked out twice, by two separate programs in Python and JavaScript, so that a mistake in one of them shows up. `printed.txt` next to each test holds everything it printed.
+Here are fifteen tests with everything they need: the programs, the results and the prices. You can run any of them again with one command. Each one was worked out twice, by two separate programs in Python and JavaScript, so that a mistake in one of them shows up. `printed.txt` next to each test holds everything it printed.
 
 ![Ten trading indicators on 5-minute charts of Bitcoin and Ether. Bollinger Bands were right 53.6% of the time, RSI 53.2%, the Stochastic 53.1%, Ichimoku 49.2%, MACD 49.1%, the 9 and 21 EMA 49.0%, the golden cross 49.0%, Parabolic SAR 48.9%, Supertrend 48.2% and ADX 47.5%.](images/ten-indicators.png)
 
@@ -26,6 +26,7 @@ Wherever it says "made money", every order cost a fee of 0.1%.
 | [Does support and resistance work?](https://backtrial.com/does-support-and-resistance-work) | No better than random lines. When the price came back to an old high or low, it turned there 43.9% of the time. At random lines it was 46.3%. 56% of breakouts were false within five candles, and 57.5% at random lines. None of six ways to trade the lines made money, all charts taken together. | [support-resistance](tests/support-resistance) |
 | [Does Fibonacci retracement work?](https://backtrial.com/does-fibonacci-retracement-work) | No better than any other line. An order at the 61.8% level won 38.3% of 14,709 trades, and pure chance gives 38.2%. The price bounced there in 46.8% of cases, and just as often at 56%, a line nobody draws. We tried 82 levels between 20% and 95%: none beat chance by more than luck explains, and after fees all of them lost money. | [fibonacci](tests/fibonacci) |
 | [Are grid bots profitable?](https://backtrial.com/are-grid-bots-profitable) | Not on average. We started 718 usual bots, 20 grids from 10% below the price to 10% above it, one on each coin every day for a year. A year after its start, every one of them showed a "grid profit", 12.8% on average, but only 46.2% had made money, and the average bot lost 5.8%. Holding the coin lost 13.5%. On made-up prices that move by pure chance, 55.4% of the bots end in profit, so one year can't show whether they are better or worse than chance. | [grid-bots](tests/grid-bots) |
+| [Is crypto scalping profitable?](https://backtrial.com/is-crypto-scalping-profitable) | Even with the direction known in advance, only 14.1% of 419,498 five-minute Bitcoin and Ether moves left a profit after a 0.1% fee each way. After a move of at least 0.5%, that rose to 55.9% of 8,062 moves. Could the last move tell us which way to go? Following it lost $1.97 per $1,000 on average, reversing it lost $2.03 and a coin toss lost $2.00. | [scalping](tests/scalping) |
 
 ## Run it yourself
 

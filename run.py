@@ -40,6 +40,7 @@ TESTS = {
                   ["levels.csv", "ends.csv", "confirmed.csv", "stops.csv", "settings.csv", "targets.csv", "touches.csv"]),
     "grid-bots": ("Are grid bots profitable, compared with holding and with chance?", CANDLES, ["check.py"], ["grid-bots.mjs"],
                   ["bots.csv", "chance.csv", "variants.csv", "weather.csv", "settings.csv", "borrowed.csv", "example.csv"]),
+    "scalping": ("Is crypto scalping profitable after fees?", CANDLES, ["scalping.py"], ["check.mjs"], ["results.csv"]),
 }
 NODE_FIRST = {"dca-bots", "grid-bots"}  # here the program in JavaScript makes the results, and the one in Python checks them
 

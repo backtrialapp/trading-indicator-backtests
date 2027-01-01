@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use these tests or prices, please cite them or link to the page of the test."
 type: dataset
-title: "Popular trading advice, tested in the open: fourteen tests of trading indicators, win rates, Fibonacci levels, support and resistance, DCA bots, grid bots and AI backtests"
-abstract: "Fourteen open tests of popular trading indicators, strategies, Fibonacci levels, support and resistance, DCA bots, grid bots and AI backtests, with programs in Python and JavaScript, all results, and two years of Bitcoin and Ether candles read from the Ethereum blockchain."
+title: "Popular trading advice, tested in the open: fifteen tests of trading indicators, win rates, Fibonacci levels, support and resistance, DCA bots, grid bots, scalping and AI backtests"
+abstract: "Fifteen open tests of popular trading indicators, strategies, Fibonacci levels, support and resistance, DCA bots, grid bots, scalping and AI backtests, with programs in Python and JavaScript, all results, and two years of Bitcoin and Ether candles read from the Ethereum blockchain."
 authors:
   - name: "Backtrial"
     website: "https://backtrial.com"
 url: "https://backtrial.com/guides"
 license: CC0-1.0
-version: "1.4"
-date-released: "2026-12-28"
+version: "1.5"
+date-released: "2027-01-01"
 keywords:
   - backtesting
   - technical analysis
@@ -27,6 +27,7 @@ keywords:
   - martingale
   - grid bot
   - grid trading
+  - scalping
   - Bitcoin
   - Ether
   - ChatGPT
